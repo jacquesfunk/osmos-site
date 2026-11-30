@@ -93,6 +93,26 @@
       "siteUrl": "https://planet.emacslife.com/",
       "articles": [
         {
+          "id": "https://sachachua.com/blog/2026/11/emacsconf-adding-check-in-instructions-and-a-title-pdf/",
+          "author": null,
+          "description": "EmacsConf: recording and re-recording introductions, I decided to make some slides with check-in instructions and a title slide so that we have something to look at on screen before the speaker shares their window, instead of the default BigBlueButton slide.\n\n\n\nIt's just a PDF, so there's no dynamic time translation or count-down timer.\nWhere we've noted the speaker's time zone, we can use that for local time translation.\nWe'll just show the conference time zone and the speaker's time zone, and then everyone else can convert based on UTC.\n\n\n\nThe idea is that we'll go through the first slide with the speaker behind the scenes. Here's an example:\n\n\n\n\n\n\n\n\n\nAnd then we'll move to the second slide when they're ready:\n\n\n\n\n\n\n\n\n\nHere's the template file:\n\n\n\n\n\\documentclass[tikz, border=0pt]{standa…",
+          "link": "https://sachachua.com/blog/2026/11/emacsconf-adding-check-in-instructions-and-a-title-pdf/",
+          "publishedOn": "2026-11-29T22:00:42.000Z",
+          "wordCount": 955,
+          "title": "Sacha Chua: EmacsConf: Adding check-in instructions and a title PDF",
+          "imageUrl": null
+        },
+        {
+          "id": "https://randyridenour.net/posts/2026-11-29-org-export-with-burnish.html",
+          "author": null,
+          "description": "Casual Suite. He  recently announced a new package called Burnish that I’m finding to be quite useful as well. Burnish automates exporting an Org file and viewing the result. I’ve been achieving this with some functions and shell scripts that I cobbled together, but Burnish is much more elegant.\n\n\n\nI have moved from years of using LaTeX to Typst and make my lecture slides with a Typst slide package called Mosaic. The Typst package for Emacs doesn’t quite work the way I like, so I have custom exporters for both Typst and Mosaic. So, I needed to tweak a few things to make Burnish work for me, but that was incredibly easy to do.\n\n\n\nI started with installing Burnish and customizing burnish-export-functions to include my custom exporters:\n\n\n\n(use-package burnish\n  :custom\n  (burnish-export-func…",
+          "link": "https://randyridenour.net/posts/2026-11-29-org-export-with-burnish.html",
+          "publishedOn": "2026-11-29T21:19:00.000Z",
+          "wordCount": 548,
+          "title": "Randy Ridenour: Org Export with Burnish",
+          "imageUrl": null
+        },
+        {
           "id": "https://donovan-ratefison.mg/2026/11/29/Meet-Rary/",
           "author": null,
           "description": "Since the Emacs Carnival of August, I keep saying how great it would be to have something like Excalidraw inside Emacs.\nAnd people are cooking interesting stuff with the canvas: excali-mode (Excalidraw inside Emacs 32), Pale and emacs-reader.\nIt makes me want more. I crave visual novelty in Emacs, and I said so on Reddit, in a thread about what is left of Emacs for heavy LLM users. I explained that I went down the path of building a custom control room, because I need something visual that I can grasp at a glance. And I wondered if we could just tell the agent to draw dashboards, cockpits and control rooms on the canvas.\nOne of the reasons I built Vakana was my need for a visual tool. And with the rapid surge of LLMs, my brain wants something other than text all day long.\nI went far away from Emacs, my preferred tool, and built a custom tool that is more visual and close to my workflow (more on that in a future article).\nI was planning to let things happen naturally, and to wait for someone to build a framework around the Emacs canvas first. But I couldn’t take it anymore. So I started to build something that I (and maybe others) can build different things on.\nMeet Rary:\nRary is a node canvas for Emacs, similar to React Flow: boards of cards and edges that you move, link and zoom. The scene, the interactions and the undo are in Emacs Lisp. A Rust module draws the board, with Cairo and Pango, into the canvas image type of Emacs 32.\nSource code: github.com/donovan-ratefison/rary, under the GPL-3.0-or-later license\nStatus: experimental. Only GNU/Linux was tested.",
@@ -308,7 +328,7 @@
           "description": "A couple days ago I started typing a new Emacs mode for really fast image viewing and triage.  (Click the link to read the rationale behind all this.)  But after working with it for some hours, I realised that the layout just wasn’t ideal:\n\nIf we’re doing a line based layout, you have to have really small thumbnails — otherwise you get so little information density in a screenful.\nAnd then I realised that the file names have very little interest.  The size is only interesting if it’s zero — that’s a broken image, but a missing thumbnail would also tell me that.  The date is the most interesting thing, but since I’m sorting by date, it’s not that vital anyway.\nSo:\n\nA grid!  Well, duh.\nThe package can do both layouts, but defaults to using a grid now.\nThe image details are still available, both as tooltips, via a command, and shown automatically when walking through the images with TAB:\n\nI think that’s kinda usable?  Gives you an overview while tabbing through images.  Fast.  Vroom vroom.\nYou can find the code on Microsoft Github.",
           "link": "https://lars.ingebrigtsen.no/2026/11/25/a-grid-display-for-emacs-image-triage/",
           "publishedOn": "2026-11-25T12:04:09.000Z",
-          "wordCount": 1193,
+          "wordCount": 1190,
           "title": "Lars Ingebrigtsen: A grid display for Emacs image triage",
           "imageUrl": "https://lars.ingebrigtsen.no/wp-content/uploads/2026/11/2026-11-25-1.jpeg"
         },
@@ -318,9 +338,9 @@
           "description": "finding files globally. I tend to work with lots of small projects instead of mainly with one at a time. When I use find-file I have to switch folders quite often. If I've already opened the file I can use switch-to-buffer, but then I have to remember whether I have the file open. If I've opened it recently I can use recentf. If I'm opening something in the same project I can use project-find-file. But a lot of times it's easier to use something based on locate, like icicle-locate or consult-locate. But locate is too broad. I want to find one of my files, not one of the files on my disk. I essentially want to treat my home folder as one big project.\n\n\n\nIn 2014 I was using helm; in 2016 I had switched to ivy; now I use the vertico+marginalia stack. I'm posting the updated code here:\n\n\n\n\n  \n…",
           "link": "https://amitp.blogspot.com/2026/11/find-files-anywhere-updated-for-2026.html",
           "publishedOn": "2026-11-25T00:03:56.785Z",
-          "wordCount": 1707,
+          "wordCount": null,
           "title": "Amit Patel: Find files anywhere, updated for 2026",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgvG0cRbfGqyvIekQx6Z-lI0wCjCs-93nZtEtFsGgaBciJy68EkeQzNB4yTArnTD5EnFoBvEvzT5DeZGAkHlYsvK5-GnuC__i0o5jdm9KSJI78ASwp5P4GvKdEzHDeXzFy0v8UXRPgMF6Yx9QVvF2sC1zh-pSVyxiBf1o7avR4znpJ8CzIThDxD/w1200-h630-p-k-no-nu/emacs-find-files-anywhere-2026.png"
+          "imageUrl": null
         },
         {
           "id": "https://ray-on-emacs.blogspot.com/2026/11/follow-up-to-windmove.html",
@@ -328,9 +348,9 @@
           "description": "1  I described the way the windmove\nfunctions facilitate moving point among windows, as well as deleting\nwindows.  But I didn't mention that you can specify the window that\nwill display a buffer.\n\n\n\nIn the simplest scenario, I might be writing about an Emacs feature\nand have a single window open.  I'd like to visit my init file in\nanother window.  Typically I'd press C-x 4 f, which runs the command\nfind-file-other-window, and then\nenter ~/.emacs at the prompt.  Emacs creates a new window\nand fills the buffer with the .emacs file.\n\n\n\nWhere does this window appear?  It depends on the size of the frame.\nGenerally if the frame is taller than it is wide, the frame will be\nsplit horizontally, and the visited file will be placed in the lower\nwindow.  Otherwise, the split is vertical and the visit…",
           "link": "https://ray-on-emacs.blogspot.com/2026/11/follow-up-to-windmove.html",
           "publishedOn": "2026-11-24T19:36:58.573Z",
-          "wordCount": 3063,
+          "wordCount": null,
           "title": "Raymond Zeitler: Follow up to windmove",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgu1v-zUM5bv3nAgigDNI3U-4zjyPleHp4xFO0lsAfBs5N5Bi7Sh9XSYjQWda-PTMyRUg6fvcqckXyI3GHbDxXUP0c95C3CF_XTQBBGu2U0HHLF2TrcNg-FZyCac24yBZGZXbYjfHv_xKYNCIBuAepyTfEYGsImCm_toRgt26zn-oCcC7SjH4BrwVNbeWA/w1200-h630-p-k-no-nu/wmd-find-file.gif"
+          "imageUrl": null
         },
         {
           "id": "https://irreal.org/blog/?p=14238",
@@ -340,16 +360,6 @@
           "publishedOn": "2026-11-24T14:47:29.000Z",
           "wordCount": 1336,
           "title": "Irreal: Magit Tour",
-          "imageUrl": null
-        },
-        {
-          "id": "https://mbork.pl/2026-11-23_Improving_support_for_named_frames_in_Emacs",
-          "author": null,
-          "description": "At my day job, I use multiple Emacs frames a lot. I often work on two or sometimes even more projects in parallel, and the way I don’t get lost is that I keep every project in a separate frame. Moving between them with other-frame (C-x 5 0, which I also bound to M-) is sometimes slightly clunky – especially that from time to time I’d like to be able to see the list of all my frames and possibly select one of them. (Before you tell me that my window manager could do that, let me explain that I use terminal Emacs inside a virtual machine, so I only see one frame at a time.)",
-          "link": "https://mbork.pl/2026-11-23_Improving_support_for_named_frames_in_Emacs",
-          "publishedOn": "2026-11-23T20:44:48.000Z",
-          "wordCount": 494,
-          "title": "Marcin Borkowski: Improving support for named frames in Emacs",
           "imageUrl": null
         },
         {
@@ -368,7 +378,7 @@
           "description": "One thing that’s annoyed me for yonks is how slow Emacs is when displaying images.  Emacs has never been fast on this point, exactly, and has gotten better over the years — but at the same time, image sizes have exploded.  In the bad old days, images were just a couple of megabytes, but with modern cameras, images can be 25MB, easily.\nSo now it’s really painful to page through directories of images:\n\nIt takes half a second for each image, and if you don’t find that annoying, you’re way more patient than I am.\nThose are from my camera, and I’ve adjusted the image size down to “just” 10MB — because it’s just too painful to deal with 25MB images all around.  For instance, when posting a 25MB file to WordPress, it uses about half a minute to scale it down to various sizes.  Not fun.\nThe Emacs …",
           "link": "https://lars.ingebrigtsen.no/2026/11/23/a-new-faster-emacs-package-to-do-image-triage/",
           "publishedOn": "2026-11-23T19:13:31.000Z",
-          "wordCount": 2107,
+          "wordCount": 2104,
           "title": "Lars Ingebrigtsen: A new, faster Emacs package to do image triage",
           "imageUrl": "https://lars.ingebrigtsen.no/wp-content/uploads/2026/11/2026-11-23-1.jpeg"
         },
@@ -408,7 +418,7 @@
           "description": "0\n\n\n\n  Recently I came across the windmove functions1.  This discovery\ncaused me to lose interest in bookmarks; now bookmarks are a mere\ncuriosity.\n\n\n\nThe windmove functions allow you to \"operate\" on a window; the\ntarget window is given as a direction relative to point.\nOperations include:\n\n\nselection, like next-window, but direction overrides window order\ndeletion, like delete-window, but direction indicates the window\nto delete\nbuffer display (not yet in use by the author)\nS-<left>, S-<right>, \nS-<up>, S-<down> for window\nselection.  For example, you can activate the window on the left with\nwindmove-left or S-<left>.\n\n\n\nOrg users already press S-<left>\n(and S-<right>) on a heading to change TODO status.\nAs well, we press S-<up>\n(and S-<down>) to increase (decrease) a heading's\npriority.  Luckily, it's easy to specify a different modifier key.  I\nconfigured my system to make windmove-dir respond to\nM-s-<dir>2 with the following statement:\n\n\n\n(windmove-default-keybindings '(meta super))\n\nwindmove-delete-left.  I've\ndefined C-M-s-<dir>3 for the\nwindmove-delete-dir functions by adding this to my init file:\n\n\n\n(windmove-delete-default-keybindings '(control meta super))\n\nother-window (C-x o), sometimes\n\"overshooting\" the desired window, or I'd resort to using the mouse\nto click in it.  Now with this intuitive method of selecting\nwindows, I can keep my hands on the keyboard and spend less time\nfiguring out how to get around.\n\n\n\nTry it out!\n\n\n\n  0 See: https://ray-on-emacs.blogspot.com/2026/11/emacs-carnival-november-2026.html\n\n\n\n  1 Emacs windmove help page\n\n\n\n  2 On Windows, I hold down the Alt and Win keys while pressing an\narrow key.\n\n\n\n  3 As above, but additionally with the Control key.  It's\nsurprisingly easy, in fact.",
           "link": "https://ray-on-emacs.blogspot.com/2026/11/emacs-windows-management-with-windmove.html",
           "publishedOn": "2026-11-21T16:12:27.484Z",
-          "wordCount": 3667,
+          "wordCount": null,
           "title": "Raymond Zeitler: Emacs Windows Management With windmove",
           "imageUrl": null
         },
@@ -421,16 +431,6 @@
           "wordCount": 1423,
           "title": "Irreal: Manual Dired Search",
           "imageUrl": null
-        },
-        {
-          "id": "https://taonaw.com/2026/11/20/dired-classic-technique-for-manualvisual.html",
-          "author": null,
-          "description": "Here’s a Dired thing that most Emacs veterans know well, but only clicked for me yesterday: searching for specific words and terms in different files while narrowing the results down until you find exactly what you need.\nThere are many ways to do this, some in Emacs and some outside, but I find that the manual-visual process in the middle makes this especially powerful, as you get to see the files selected each time and decide what to keep as you keep narrowing down your search.\nLet’s say you want to find journal entries where you wrote about a vacation that involved going out of state, and maybe get an idea of where you stayed, say a hotel vs. an Airbnb.\nIn Dired, go to the folder where the words are (say your journal notes directory) and enter % g for a regex search for term 1 — in our c…",
-          "link": "https://taonaw.com/2026/11/20/dired-classic-technique-for-manualvisual.html",
-          "publishedOn": "2026-11-20T15:06:23.000Z",
-          "wordCount": 1123,
-          "title": "TAONAW - Emacs and Org Mode: Dired: Classic Technique for Manual-Visual Search",
-          "imageUrl": "https://s3.amazonaws.com/micro.blog/opengraph/2026/11/20/6076389.png"
         }
       ]
     },
@@ -465,7 +465,7 @@
           "description": "Maybe you live alone. Maybe you live with roommates, or your family. Maybe you have a pet or two. But I guarantee you that's not everyone living in your home. Maybe if the census were more thorough, they might ask you to account for everyone, human and non-human, dwelling in your domicile, hopefully in harmony.\nA group of 63 researchers has attempted to take some version of this census in a new paper published in Ecology. Although the word ecology might conjure an image of some wild habitat, some dense green forest or rushing river, it refers more simply to the study of how living organisms interact with each other and their physical environment. A home—and your home, specifically—is as good a physical environment as any, and one that is probably more biodiverse than you'd like to admit. \nUnder the admittedly ominous sounding project called Never Home Alone, the researchers solicited people in the United States and Canada to submit photos of any wildlife (meaning no pets or houseplants) found living inside their home or other indoors space (anything scaling an outside wall or a gazebo didn't count). A team of naturalists then reviewed these photos and identified each organism as specifically as possible. Their final data set contained nearly 24,000 observations of creatures that represent nearly 2,100 unique species—likely the largest survey of indoor biodiversity ever taken. And the actual number of unique species is probably much higher, as 44 percent of the observations could not be identified to a species level.",
           "link": "https://defector.com/who-else-is-living-in-your-house",
           "publishedOn": "2026-11-29T16:55:29.000Z",
-          "wordCount": 6379,
+          "wordCount": 6403,
           "title": "Who Else Is Living In Your House?",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/11/LepismaSaccharina.jpg"
         },
@@ -485,7 +485,7 @@
           "description": "This year's slate of Thanksgiving games couldn't have unfolded much better from the perspective of a neutral fan. It was hard not to feel stuffed after just the first game, a 39-35 Bears win over the Lions that featured some of the season's most entertaining football, being played by two of the league's most entertaining teams. How could a game like that possibly be topped? Perhaps with a game that was just as thrilling, featured a 21-point comeback, and provided a healthy dose of schadenfreude. That is what the Eagles and Cowboys delivered in the second game of the day: a purely delightful viewing experience.\nI am always left with a slight sickly feeling at the end of a game like Bears-Lions, only because it feels unfair for a game so good to have to produce a loser. It just doesn't seem right that Jahmyr Gibbs can carry the ball 21 times for 205 yards and three touchdowns, and not get to spend today as the biggest story in the NFL. This is why the Cowboys are such a valuable presence in the league: They could come out on the losing end of the greatest game of all time, and not one person, save for some number of degenerates, would be forced to feel an ounce of sympathy for them. Reasons to delight in the suffering of this franchise are so myriad that everyone can find their own for doing so (I choose this one).\nThe Dallas Cowboys of recent vintage have become especially adept at delivering the goods to their true constituents, the nation's haters. A team with this purpose must maintain a delicate balance. They can't be so bad as to make all of their games unwatchable, but they can't be good enough to find steady competence. They have to be both an entertaining watch and a squad of self-sabotaging dopes. For a while there, we all had to wait until the playoffs for the Cowboys to make their face-first landing, but now the team has been fine-tuned to meet their true purpose. We can watch the Cowboys eat shit in inventive, entertaining ways just about every week now.",
           "link": "https://defector.com/we-must-always-remain-thankful-for-the-dallas-cowboys",
           "publishedOn": "2026-11-27T15:55:32.000Z",
-          "wordCount": 5339,
+          "wordCount": 5268,
           "title": "We Must Always Remain Thankful For The Dallas Cowboys",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/11/GettyImages-2307062494.jpg"
         },
@@ -495,7 +495,7 @@
           "description": "Thanksgiving Day has been a fully owned subsidiary of the National Football League since the 1960s, and a feature of the schedule since the early '20s, but there is an American tradition older than the Dayton Triangles and Frankford Yellow Jackets, and that's turning on your boss.\nIn other words, Aaron Rodgers stole the weekend before it even started, and thoughtfully if coincidentally, the three teams that Rodgers claimed Mike McCarthy inflicted his narcoleptic cruelties upon, the Green Bay Packers, Dallas Cowboys and Pittsburgh Steelers, featured heavily.\nNow under normal circumstances, three games like Thursday's would \\ stand alone as brilliant entertainments. The three games—Chicago over Detroit, 39-35; Philadelphia over Dallas, 39-38; and Buffalo over Kansas City, 13-10—were decided on a spectacular touchdown catch with three seconds left, a 59-yard field goal with two seconds left to cap a three-touchdown comeback, and a blocked punt that led to a 57-yard field goal in a driving freezing rainstorm with none seconds left. If that doesn't make you forget about your woes, you're just not into ball.",
           "link": "https://defector.com/after-the-feast",
           "publishedOn": "2026-11-27T14:16:48.000Z",
-          "wordCount": 5464,
+          "wordCount": 5393,
           "title": "After The Feast",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/11/GettyImages-2307047335.jpg"
         },
@@ -505,7 +505,7 @@
           "description": "Welcome to the Defector College Football Watch Guide, where Israel Daramola and Ray Ratto will tell you which of the weekend’s college football games are worth giving a crap about.\nRay: It's seeds-and-stems time in the college football season, and if that only means something for you older stoners, a glimpse at the schedule should tell you just how desirable that is. It's Rivalry Week for those schools that have a natural rival, and plain old Week The Last for everyone else. But even the rivalry games don't burn the way they used to. Indiana is now light years ahead of Purdue, Michigan vs. Ohio State feels unusually trivial and bleak this season, and South Carolina-Clemson is just a meaningless referendum on Dabo Swinney you didn't need or ask for.\nIn other news, the NCAA is running a test on the 24-team playoff on Sunday with the announcement of the FCS playoff bracket, which is to say the Dakotas/Montanas Range War. The FCS champion in 12 of the past 15 years has been absorbed by those FBS ghouls, and since most of those champions have been North Dakota State (now an FBS operation; they won 10 of those titles), South Dakota State, and most recently Montana State, it seems safe to say the FCS trophy route runs roughly in parallel to I-90. But that's tomorrow's apocalypse. Saturday's opening round includes Harvard at Monmouth at noon ET, Idaho State at North Dakota at 1 p.m., and Incarnate Word at Montana at 8 p.m. The first two are on ESPN+, and UIW-Montana is on ESPNU, which is good news for you small-school psychos.",
           "link": "https://defector.com/rivalry-week-is-here-to-ruin-some-postseason-plans",
           "publishedOn": "2026-11-26T15:11:14.000Z",
-          "wordCount": 8457,
+          "wordCount": 8349,
           "title": "Rivalry Week Is Here To Ruin Some Postseason Plans",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/11/GettyImages-107173964.jpg"
         },
@@ -593,31 +593,11 @@
       "siteUrl": "https://www.sfgate.com/author/drew-magary/",
       "articles": [
         {
-          "id": "https://www.sfgate.com/food/article/anthony-bourdain-burger-22403433.php-full",
-          "author": null,
-          "description": "This is not the correct time for me to be visiting Sam’s Burgers. It’s the middle of the afternoon here in North Beach, and finding a spot inside Sam’s tight confines isn’t much of a problem. If I were to walk in here 12 hours from now, just before the bars close and after patrons of all the nearby strip clubs have no more rain to make … well then, I probably wouldn’t be able to walk in here at all. There would probably be a line going outside the door. There would probably be an ass parked in every bright red leather stool at the counter and in the scant number of booths lining the wall. There would probably be dozens of hungry partiers, some of them quite famous, crowding into the place to eat a cheeseburger at the proper time to be eating a cheeseburger.\n\nThat’s when Anthony Bourdain wo…",
-          "link": "https://www.sfgate.com/food/article/anthony-bourdain-burger-22403433.php",
-          "publishedOn": "2026-11-29T22:28:09.309Z",
-          "wordCount": 177,
-          "title": "Anthony Bourdain loved this San Francisco burger and so do I",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php-full",
-          "author": null,
-          "description": "Quick: name the best croissant filling. If you’re a basic American like me, you only encounter basic croissant flavors: chocolate, almond, and ham and cheese. These are the norm, and they do the job well if you’re hungry and want to feel 10% more French. But surely, you’ve thought, there must be room for more fillings than that in the American croissant repertoire. Surely there must be a, like, fourth thing we can put into one. \n\nReader, I’m pleased to report that I have found one such worthy croissant filling, and it’s nothing you’d guess off the top of your head. But take one bite of it, and you’ll know I’m right. \n\nThe croissant in question is dubbed “brown butter cornmeal twice-baked,” and the bakery that sells it is San Francisco’s Butter & Crumble, owned by chef and self-dubbed “girl…",
-          "link": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php",
-          "publishedOn": "2026-11-29T22:28:09.308Z",
-          "wordCount": 177,
-          "title": "I found one of America's best croissants in San Francisco",
-          "imageUrl": null
-        },
-        {
           "id": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php-full",
           "author": null,
           "description": "I am not a rock star, although I like to imagine myself as one. I imagine it so, so hard: packed stadiums, crowds numbering five figures going wild as I take my shirt off, shady managers hanging out backstage ready to ply me with Hefty bags full of pharmaceutical cocaine. But it’s too late for me, on the cusp of 50, to actually become a rock star — it certainly couldn’t be a skill or charisma issue, no sir — which is why there’s a tiny slice of the hospitality industry that exists to make patrons like me FEEL like rock stars, if only for a brief moment. \n\nThis is where the legendary Phoenix Hotel, plopped down on Eddy Street right in the middle of San Francisco’s Tenderloin neighborhood, comes in.\n\nI have stayed at many hotels in San Francisco, but all of them were hotel hotels. Elevator b…",
           "link": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php",
-          "publishedOn": "2026-11-29T22:28:09.307Z",
+          "publishedOn": "2026-11-30T06:16:13.112Z",
           "wordCount": 177,
           "title": "San Francisco's best hotel cannot be killed",
           "imageUrl": null
@@ -627,59 +607,19 @@
           "author": null,
           "description": "Come with me now to Palo Alto. We’re hopping in the car to make the more than 30-mile drive south of San Francisco to the bucolic campus of Stanford University, where former NFL star Andrew Luck awaits us. The Stanford campus remains as gorgeous, and sheltered, as ever. This is the ideal setting for gifted minds to construct their own realities, and Luck remains one of the more gifted minds that the sport of football has ever produced. Smart enough to read the most complicated defenses at a glance, and smart enough to leave the NFL when he realized that the life of a pro quarterback was making both him, and his wife Nicole, miserable. You could argue that Andrew Luck was too smart for the NFL. But is he smart enough to turn Stanford football into a national powerhouse? That’s what I’m here…",
           "link": "https://www.sfgate.com/collegesports/article/andrew-luck-stanford-bureaucrat-22414827.php",
-          "publishedOn": "2026-11-29T22:28:09.307Z",
+          "publishedOn": "2026-11-30T06:16:13.111Z",
           "wordCount": 177,
           "title": "Andrew Luck is just another bureaucrat now",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php-full",
+          "id": "https://www.sfgate.com/food/article/anthony-bourdain-burger-22403433.php-full",
           "author": null,
-          "description": "There’s a good chance you’ve heard of Tadich Grill, given that the restaurant is older than San Francisco itself. It’s existed in one form or another since 1849, when it opened under the name Coffee Stand. That was one year before the city of San Francisco was formally incorporated, and 118 years before the restaurant moved to its current location on California Street in the Financial District. Tadich has been doling out fresh seafood and mesquite-grilled slabs of meat to patrons through a lifespan that has included multiple earthquakes, two world wars, Prohibition and multiple pandemics. It’s not merely the oldest restaurant in San Francisco, but in all of California. An eternal landmark. I only needed to walk through its doors on an early evening this August to understand why.\n\nActually,…",
-          "link": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php",
-          "publishedOn": "2026-11-29T22:28:09.306Z",
+          "description": "This is not the correct time for me to be visiting Sam’s Burgers. It’s the middle of the afternoon here in North Beach, and finding a spot inside Sam’s tight confines isn’t much of a problem. If I were to walk in here 12 hours from now, just before the bars close and after patrons of all the nearby strip clubs have no more rain to make … well then, I probably wouldn’t be able to walk in here at all. There would probably be a line going outside the door. There would probably be an ass parked in every bright red leather stool at the counter and in the scant number of booths lining the wall. There would probably be dozens of hungry partiers, some of them quite famous, crowding into the place to eat a cheeseburger at the proper time to be eating a cheeseburger.\n\nThat’s when Anthony Bourdain wo…",
+          "link": "https://www.sfgate.com/food/article/anthony-bourdain-burger-22403433.php",
+          "publishedOn": "2026-11-30T06:16:13.111Z",
           "wordCount": 177,
-          "title": "I tried the $60 cioppino at San Francisco's oldest restaurant",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php-full",
-          "author": null,
-          "description": "You have heard about the two Anthropic employees who, this week, publicly informed America that artificial intelligence could eradicate the whole of humanity within a decade, which is less time than it takes for your average Seamless order to arrive. If these gentlemen, Jacob Coxon and Evan Hubinger, are correct in their assessment, the beginning of our destruction may well have commenced a month ago right here in San Francisco.\n\nThe first shot fired in this looming war happened at a seemingly innocuous Cow Hollow storefront known as Andon Market. Back in August, Luna, the AI bot that serves as that store’s manager, fired one of its own employees. The employee in question was dinged by their virtual boss for being late to work, abandoning their post once they got there, and charging snacks…",
-          "link": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php",
-          "publishedOn": "2026-11-29T22:28:09.305Z",
-          "wordCount": 177,
-          "title": "SF's AI-run store is losing money fast. After a visit, I'm not surprised.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/49ers/article/why-49ers-suck-2026-22375619.php-full",
-          "author": null,
-          "description": "This story was originally published on Defector, an independent employee-owned media company and another of Drew’s employers. Subscribe at Defector.\n\nSome people are fans of the San Francisco 49ers. But many, many more people are NOT fans of the San Francisco 49ers. This 2026 Defector NFL team preview is for those in the latter group. Read all the previews so far at Defector.\n\nYour team: San Francisco 49ers.\n\n\nAdvertisement\nArticle continues below this ad\n\n\nYour 2025 record: 12-5. You wanna get to the part about the owner being too horny for the law, so I’ll blow through this section as fast as is responsible. The 2025 49ers were a shining example of how a football team can prosper in the face of adversity. And by “adversity,” I mean half its roster tearing a ACL, its highest paid receiver…",
-          "link": "https://www.sfgate.com/49ers/article/why-49ers-suck-2026-22375619.php",
-          "publishedOn": "2026-11-29T22:28:09.305Z",
-          "wordCount": 177,
-          "title": "Why Your Team Sucks 2026: San Francisco 49ers",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php-full",
-          "author": null,
-          "description": "There’s a midterm election coming on Nov. 3, which includes a race here in California to determine who will replace Gov. Gavin Newsom. On the blue side of the ticket is unremarkable Democrat Xavier Becerra, whose chief positive attribute is that he is not a Republican. On the red side is Steve Hilton, an immigrant from the U.K. who gained U.S. citizenship in 2021. Hilton’s most high-profile political experience came back in the early 2010s, when he served as an adviser to then-U.K. prime minister and alleged porcine enthusiast David Cameron. But that experience, plus a lengthy stint as a commentator for Fox News, was enough to convince Hilton that he not only should run for governor, but that he WILL be the state’s next governor.\n\nOn the surface, he makes for an attractive candidate. Hilto…",
-          "link": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php",
-          "publishedOn": "2026-11-29T22:28:08.986Z",
-          "wordCount": 177,
-          "title": "Steve Hilton is convinced he's going to win. Hahahaha.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php-full",
-          "author": null,
-          "description": "If you’re an American man of a certain age, the pedigree behind “The Further Mis-Adventures of Cliff Booth” (which opens theatrically this week before streaming on Netflix in late December) had you downing Big Kahuna Burgers in celebration before the trailer had even dropped. Here’s a movie directed by the legendary David Fincher, who was also behind the camera for “Fight Club,” one of the defining bro movies of my generation. Better yet, this movie was scripted by Quentin Tarantino, who wrote and directed every other defining bro movie of my generation: “Reservoir Dogs,” “Pulp Fiction,” the “Kill Bill” saga, and on and on. Tarantino rarely lets other directors shoot his credited scripts. One previous example, 1993’s “True Romance,” just happens to be one of my favorite movies of all time.…",
-          "link": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php",
-          "publishedOn": "2026-11-29T22:28:08.985Z",
-          "wordCount": 177,
-          "title": "Quentin Tarantino goes back to his bad old habits in his new sequel",
+          "title": "Anthony Bourdain loved this San Francisco burger and so do I",
           "imageUrl": null
         },
         {
@@ -687,19 +627,79 @@
           "author": null,
           "description": "Come with me to Amy Tan’s house for a brief moment, won’t you? We won’t be there long; just enough to time to sit down with the author of “The Joy Luck Club” and have a deeply enlightening chat that leaves you and me spiritually revived.\n\nIt’s not an arduous journey to Tan’s home. She lives just across the Golden Gate bridge in Sausalito, along a tight hillside road that feels a bit more LA than San Francisco. Tan and her husband Lou moved here after living in San Francisco proper for over 30 years. Here on a steep hillside overlooking the bay, the couple built a house that looks nothing like the custom-built McMansions the average celebrity is likely to erect in their own honor. The Tan home feels like a home, all warm woods, open-air architecture, and an array of elaborate bird feeders t…",
           "link": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php",
-          "publishedOn": "2026-11-29T22:28:08.985Z",
+          "publishedOn": "2026-11-30T06:16:13.110Z",
           "wordCount": 177,
           "title": "A visit to author Amy Tan’s gorgeous Sausalito home",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/food/article/californios-review-22484061.php-full",
+          "id": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php-full",
           "author": null,
-          "description": "There is exactly one three-starred Michelin-rated Mexican restaurant in the world, and somewhat rudely, it’s not in Mexico. It’s Californios, a $450 prix fixe gastronomic temple tucked away on 11th Street in the SoMa neighborhood of San Francisco. \n\nYou already know this kind of restaurant simply from the price point (which rose $50 since my visit, from $325 to $375 before tax/tip/drinks), and from the fact that it got the notice of the fabled Michelin judges this year, who went so far as to declare it the best Mexican restaurant in the world. Is this the kind of place custom made for its patrons to boast about having dined there? Of course. Does the 12-course tasting menu include fantasy novel ingredients such as “chickweed”? You bet it does. Do certain dishes come with tweezers? Bitch, y…",
-          "link": "https://www.sfgate.com/food/article/californios-review-22484061.php",
-          "publishedOn": "2026-11-29T22:28:08.984Z",
+          "description": "There’s a good chance you’ve heard of Tadich Grill, given that the restaurant is older than San Francisco itself. It’s existed in one form or another since 1849, when it opened under the name Coffee Stand. That was one year before the city of San Francisco was formally incorporated, and 118 years before the restaurant moved to its current location on California Street in the Financial District. Tadich has been doling out fresh seafood and mesquite-grilled slabs of meat to patrons through a lifespan that has included multiple earthquakes, two world wars, Prohibition and multiple pandemics. It’s not merely the oldest restaurant in San Francisco, but in all of California. An eternal landmark. I only needed to walk through its doors on an early evening this August to understand why.\n\nActually,…",
+          "link": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php",
+          "publishedOn": "2026-11-30T06:16:13.110Z",
           "wordCount": 177,
-          "title": "The 'best Mexican restaurant in the world' is in SF. It only cost me $500.",
+          "title": "I tried the $60 cioppino at San Francisco's oldest restaurant",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php-full",
+          "author": null,
+          "description": "Joy. Joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy.\n\nCan you feel the joy, dear reader? I can. Tuesday night, voters nationwide handed the Democratic Party decisive power in both chambers of Congress. Democrats won in California, as they always do. But they also won in Michigan, and Georgia, and Wisconsin, and Texas. They might even win in Mississippi once all of the ballots are tallied. Mississippi! I didn’t even know they HAD voting in Mississippi! Holy crap! I wanna kiss all of you on the mouth, I’m so happy!\n\nNow, what happened Tuesday night doesn’t au…",
+          "link": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php",
+          "publishedOn": "2026-11-30T06:16:13.109Z",
+          "wordCount": 177,
+          "title": "I've got some demands for our new woke overlords",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php-full",
+          "author": null,
+          "description": "Quick: name the best croissant filling. If you’re a basic American like me, you only encounter basic croissant flavors: chocolate, almond, and ham and cheese. These are the norm, and they do the job well if you’re hungry and want to feel 10% more French. But surely, you’ve thought, there must be room for more fillings than that in the American croissant repertoire. Surely there must be a, like, fourth thing we can put into one. \n\nReader, I’m pleased to report that I have found one such worthy croissant filling, and it’s nothing you’d guess off the top of your head. But take one bite of it, and you’ll know I’m right. \n\nThe croissant in question is dubbed “brown butter cornmeal twice-baked,” and the bakery that sells it is San Francisco’s Butter & Crumble, owned by chef and self-dubbed “girl…",
+          "link": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php",
+          "publishedOn": "2026-11-30T06:16:13.109Z",
+          "wordCount": 177,
+          "title": "I found one of America's best croissants in San Francisco",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/49ers/article/why-49ers-suck-2026-22375619.php-full",
+          "author": null,
+          "description": "This story was originally published on Defector, an independent employee-owned media company and another of Drew’s employers. Subscribe at Defector.\n\nSome people are fans of the San Francisco 49ers. But many, many more people are NOT fans of the San Francisco 49ers. This 2026 Defector NFL team preview is for those in the latter group. Read all the previews so far at Defector.\n\nYour team: San Francisco 49ers.\n\n\nAdvertisement\nArticle continues below this ad\n\n\nYour 2025 record: 12-5. You wanna get to the part about the owner being too horny for the law, so I’ll blow through this section as fast as is responsible. The 2025 49ers were a shining example of how a football team can prosper in the face of adversity. And by “adversity,” I mean half its roster tearing a ACL, its highest paid receiver…",
+          "link": "https://www.sfgate.com/49ers/article/why-49ers-suck-2026-22375619.php",
+          "publishedOn": "2026-11-30T06:16:13.109Z",
+          "wordCount": 177,
+          "title": "Why Your Team Sucks 2026: San Francisco 49ers",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php-full",
+          "author": null,
+          "description": "If you’re an American man of a certain age, the pedigree behind “The Further Mis-Adventures of Cliff Booth” (which opens theatrically this week before streaming on Netflix in late December) had you downing Big Kahuna Burgers in celebration before the trailer had even dropped. Here’s a movie directed by the legendary David Fincher, who was also behind the camera for “Fight Club,” one of the defining bro movies of my generation. Better yet, this movie was scripted by Quentin Tarantino, who wrote and directed every other defining bro movie of my generation: “Reservoir Dogs,” “Pulp Fiction,” the “Kill Bill” saga, and on and on. Tarantino rarely lets other directors shoot his credited scripts. One previous example, 1993’s “True Romance,” just happens to be one of my favorite movies of all time.…",
+          "link": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php",
+          "publishedOn": "2026-11-30T06:16:13.108Z",
+          "wordCount": 177,
+          "title": "Quentin Tarantino goes back to his bad old habits in his new sequel",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php-full",
+          "author": null,
+          "description": "You have heard about the two Anthropic employees who, this week, publicly informed America that artificial intelligence could eradicate the whole of humanity within a decade, which is less time than it takes for your average Seamless order to arrive. If these gentlemen, Jacob Coxon and Evan Hubinger, are correct in their assessment, the beginning of our destruction may well have commenced a month ago right here in San Francisco.\n\nThe first shot fired in this looming war happened at a seemingly innocuous Cow Hollow storefront known as Andon Market. Back in August, Luna, the AI bot that serves as that store’s manager, fired one of its own employees. The employee in question was dinged by their virtual boss for being late to work, abandoning their post once they got there, and charging snacks…",
+          "link": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php",
+          "publishedOn": "2026-11-30T06:16:13.108Z",
+          "wordCount": 177,
+          "title": "SF's AI-run store is losing money fast. After a visit, I'm not surprised.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php-full",
+          "author": null,
+          "description": "NOTE: This review contains spoilers for “You Can See Everything.”\n\nSometimes the best journalists are people who don’t even purport to be journalists. The late Anthony Bourdain was one such accidental herald, as was “Borat” star Sacha Baron Cohen before the gonzo comedian became recognizably famous no matter his alter ego. Let’s go ahead and add writer/performer Nathan Fielder to the list. You and I know Fielder best from “Nathan For You” and “The Rehearsal.” Everyone else is about to know him for “You Can See Everything,” a tag team effort with documentarian Lance Oppenheim that is not only the best film of 2026 so far, but also one of the finest works of journalism I’ve ever seen.\n\nThis movie arrives in theaters with plenty of deserved Oscar buzz. But in this case, a mere filmmaking awar…",
+          "link": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php",
+          "publishedOn": "2026-11-30T06:16:13.107Z",
+          "wordCount": 177,
+          "title": "Elizabeth Holmes' fiance is the worst man in America. Now we have him on tape.",
           "imageUrl": null
         },
         {
@@ -707,7 +707,7 @@
           "author": null,
           "description": "A few days ago, you were minding your own business, unconcerned about Jensen Huang or his penis. Perhaps you were still celebrating last week’s election results, and the mild improvement to civilization those results portended. When suddenly, out of nowhere, the name JENSEN HUANG was all over your internet, your nightly news, perhaps even your group text chains. Now you can’t stop hearing about this man, or about how he and his libido got trapped in a byzantine web of international intrigue that involves multitrillion-dollar companies, Silicon Valley, China, the president of the United States, and the growing scourge of artificial intelligence. Who is this Jensen Huang fella, and what exactly has he gotten America into?\n\nReader, fear not. I am a licensed journaltician, and I have a penis o…",
           "link": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php",
-          "publishedOn": "2026-11-29T22:28:08.983Z",
+          "publishedOn": "2026-11-30T06:16:13.106Z",
           "wordCount": 177,
           "title": "It turns out Jensen Huang is just as awful as the other tech overlords",
           "imageUrl": null
@@ -717,29 +717,29 @@
           "author": null,
           "description": "There’s an election next week, which means that you and I are currently being bombarded, ceaselessly, with unwanted voices. Here’s one such voice that, alas, we cannot vote out of office come Tuesday:\n\nThat’s ESPN commentator and one-man pandemic Pat McAfee. If you’re unfamiliar with McAfee’s work, I envy you. No seriously, if I could trade bodies with you right now, I’d do it in a heartbeat. I don’t even care if you’re 85 and dying of gonorrhea, I’d still do it. That’s just how much I can’t stand Pat McAfee.\n\n\nAdvertisement\nArticle continues below this ad\n\n\nAnd I’m hardly alone. The clip you see up above is McAfee’s response to the harassment (NOTE: term used with ultimate generosity) he endured before co-hosting “College GameDay” for the four-letter live from the Salt Lake City campus of…",
           "link": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php",
-          "publishedOn": "2026-11-29T22:28:08.983Z",
+          "publishedOn": "2026-11-30T06:16:12.744Z",
           "wordCount": 177,
           "title": "Everybody hates Pat McAfee",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php-full",
+          "id": "https://www.sfgate.com/food/article/californios-review-22484061.php-full",
           "author": null,
-          "description": "Joy. Joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy.\n\nCan you feel the joy, dear reader? I can. Tuesday night, voters nationwide handed the Democratic Party decisive power in both chambers of Congress. Democrats won in California, as they always do. But they also won in Michigan, and Georgia, and Wisconsin, and Texas. They might even win in Mississippi once all of the ballots are tallied. Mississippi! I didn’t even know they HAD voting in Mississippi! Holy crap! I wanna kiss all of you on the mouth, I’m so happy!\n\nNow, what happened Tuesday night doesn’t au…",
-          "link": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php",
-          "publishedOn": "2026-11-29T22:28:08.982Z",
+          "description": "There is exactly one three-starred Michelin-rated Mexican restaurant in the world, and somewhat rudely, it’s not in Mexico. It’s Californios, a $450 prix fixe gastronomic temple tucked away on 11th Street in the SoMa neighborhood of San Francisco. \n\nYou already know this kind of restaurant simply from the price point (which rose $50 since my visit, from $325 to $375 before tax/tip/drinks), and from the fact that it got the notice of the fabled Michelin judges this year, who went so far as to declare it the best Mexican restaurant in the world. Is this the kind of place custom made for its patrons to boast about having dined there? Of course. Does the 12-course tasting menu include fantasy novel ingredients such as “chickweed”? You bet it does. Do certain dishes come with tweezers? Bitch, y…",
+          "link": "https://www.sfgate.com/food/article/californios-review-22484061.php",
+          "publishedOn": "2026-11-30T06:16:12.742Z",
           "wordCount": 177,
-          "title": "I've got some demands for our new woke overlords",
+          "title": "The 'best Mexican restaurant in the world' is in SF. It only cost me $500.",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php-full",
+          "id": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php-full",
           "author": null,
-          "description": "NOTE: This review contains spoilers for “You Can See Everything.”\n\nSometimes the best journalists are people who don’t even purport to be journalists. The late Anthony Bourdain was one such accidental herald, as was “Borat” star Sacha Baron Cohen before the gonzo comedian became recognizably famous no matter his alter ego. Let’s go ahead and add writer/performer Nathan Fielder to the list. You and I know Fielder best from “Nathan For You” and “The Rehearsal.” Everyone else is about to know him for “You Can See Everything,” a tag team effort with documentarian Lance Oppenheim that is not only the best film of 2026 so far, but also one of the finest works of journalism I’ve ever seen.\n\nThis movie arrives in theaters with plenty of deserved Oscar buzz. But in this case, a mere filmmaking awar…",
-          "link": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php",
-          "publishedOn": "2026-11-29T22:28:08.980Z",
+          "description": "There’s a midterm election coming on Nov. 3, which includes a race here in California to determine who will replace Gov. Gavin Newsom. On the blue side of the ticket is unremarkable Democrat Xavier Becerra, whose chief positive attribute is that he is not a Republican. On the red side is Steve Hilton, an immigrant from the U.K. who gained U.S. citizenship in 2021. Hilton’s most high-profile political experience came back in the early 2010s, when he served as an adviser to then-U.K. prime minister and alleged porcine enthusiast David Cameron. But that experience, plus a lengthy stint as a commentator for Fox News, was enough to convince Hilton that he not only should run for governor, but that he WILL be the state’s next governor.\n\nOn the surface, he makes for an attractive candidate. Hilto…",
+          "link": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php",
+          "publishedOn": "2026-11-30T06:16:12.741Z",
           "wordCount": 177,
-          "title": "Elizabeth Holmes' fiance is the worst man in America. Now we have him on tape.",
+          "title": "Steve Hilton is convinced he's going to win. Hahahaha.",
           "imageUrl": null
         }
       ]
@@ -755,7 +755,7 @@
           "description": "Instead of staring at a boulder in a hole in the ground, drive 42 minutes west to the town of Berkley, where our country’s complicated past is plain to see.",
           "link": "https://www.esquire.com/news-politics/politics/a74532549/plymouth-rock-dighton-rock-american-history-thanksgiving/",
           "publishedOn": "2026-11-26T17:00:00.000Z",
-          "wordCount": 21979,
+          "wordCount": 21951,
           "title": "Forget Plymouth Rock This Thanksgiving. American History Is Better Reflected by a Different Stone.",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/8a7c9788-0b51-4a85-b651-29ae58503619.jpeg?crop=1xw:0.54xh;0xw,0.32xh&resize=1200:*"
         },
@@ -765,7 +765,7 @@
           "description": "The idea of turkeys in that Gilded Palace of Sin is just too damn on the nose.",
           "link": "https://www.esquire.com/news-politics/politics/a74533440/trump-thanksgiving-turkey-ballroom/",
           "publishedOn": "2026-11-25T18:47:20.000Z",
-          "wordCount": 22893,
+          "wordCount": 22863,
           "title": "Of Course Trump Found a Way to Plug His Big, Ugly Ballroom When Partaking in a Beloved Thanksgiving Tradition",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/58a1f93f-17bf-4337-b2a1-3acfc66a7e88.jpeg?crop=1xw:0.749633967789xh;center,top&resize=1200:*"
         },
@@ -775,7 +775,7 @@
           "description": "In Washington, the mic is always hot, the camera is always on, and the person next to you on the subway has ProPublica’s phone number.",
           "link": "https://www.esquire.com/news-politics/politics/a74524041/smithsonian-plan-laptop-screenshot-propublica-report/",
           "publishedOn": "2026-11-24T21:56:39.000Z",
-          "wordCount": 20252,
+          "wordCount": 20222,
           "title": "If You’re Trying to Dismantle the Smithsonian As We Know It, Maybe Don’t Open the Plan on Your Laptop in Public",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/f3edd45a-b0a9-4a40-b732-a3c3af7d38b3.jpeg?crop=1xw:0.749920961113xh;center,top&resize=1200:*"
         },
@@ -785,7 +785,7 @@
           "description": "Try to keep Meemaw indoors and out of the whiskey.",
           "link": "https://www.esquire.com/news-politics/politics/a74521237/army-detonation-toxic-smoke-iowa-thanksgiving/",
           "publishedOn": "2026-11-24T17:30:41.000Z",
-          "wordCount": 19706,
+          "wordCount": 19667,
           "title": "That Army Facility in Iowa Has a Thanksgiving Present for Locals: A Deadly Plume of Toxic Smoke from a Planned Detonation",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/16340512-620e-47d4-b369-a45fd0ece40a.jpeg?crop=1xw:0.75xh;center,top&resize=1200:*"
         },
@@ -795,7 +795,7 @@
           "description": "AI companies are facing political backlash, but they’re staring down an even bigger problem as they look to take over the world.",
           "link": "https://www.esquire.com/news-politics/a74457759/data-centers-electricity-explained/",
           "publishedOn": "2026-11-24T17:22:58.000Z",
-          "wordCount": 22232,
+          "wordCount": 22185,
           "title": "The Inconvenient Truth About the Electricity AI Requires",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/441ed568-9ffb-4613-994e-86fcf0a7f246.jpeg?crop=1xw:0.792xh;0xw,0.12xh&resize=1200:*"
         },
@@ -805,7 +805,7 @@
           "description": "There must be public atonement for the criminal bastards who have allowed places like it to exist in our country.",
           "link": "https://www.esquire.com/news-politics/politics/a74520778/southern-louisiana-ice-processing-center-lawsuit/",
           "publishedOn": "2026-11-24T17:08:19.000Z",
-          "wordCount": 19286,
+          "wordCount": 19266,
           "title": "This Depraved Louisiana ICE Facility Is Essentially an American Concentration Camp",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/b918364c-de9d-4980-8226-a836a279aa6c.jpeg?crop=1xw:0.75xh;center,top&resize=1200:*"
         },
@@ -815,7 +815,7 @@
           "description": "Can’t we savor the midterm results a bit longer?",
           "link": "https://www.esquire.com/news-politics/politics/a74520318/dnc-democratic-presidential-debates-2027-schedule/",
           "publishedOn": "2026-11-24T16:06:38.000Z",
-          "wordCount": 18889,
+          "wordCount": 18886,
           "title": "I’m Already Exhausted Just Looking at the Democratic Presidential Primary Debate Schedule",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/622b6ec1-afad-4e79-8e01-94fd18c68a41.jpeg?crop=1xw:0.758980785297xh;center,top&resize=1200:*"
         },
@@ -825,7 +825,7 @@
           "description": "Why else would the president involve himself so conspicuously?",
           "link": "https://www.esquire.com/news-politics/politics/a74510795/jensen-huang-nvidia-trump/",
           "publishedOn": "2026-11-23T19:14:50.000Z",
-          "wordCount": 20747,
+          "wordCount": 20720,
           "title": "I’m Sure Jensen Huang’s Reinstatement Has Nothing to Do with His $25 Million Donation to Trump’s Ballroom",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/28b9aa1b-db40-4ae9-9bee-1b58c55b216b.jpeg?crop=1xw:0.721420432966xh;center,top&resize=1200:*"
         },
@@ -835,7 +835,7 @@
           "description": "The Tailgunner’s reputation precedes him.",
           "link": "https://www.esquire.com/news-politics/politics/a74509328/abdul-el-sayed-ted-cruz/",
           "publishedOn": "2026-11-23T16:54:05.000Z",
-          "wordCount": 19575,
+          "wordCount": 19564,
           "title": "Abdul El-Sayed Said Something About Ted Cruz That We’ve All Been Thinking for Years",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/9382acf7-68c7-49fb-878d-064e6e34e34e.jpeg?crop=1xw:0.749924081385xh;center,top&resize=1200:*"
         },
@@ -845,7 +845,7 @@
           "description": "Conservative Republicans and their oligarchical allies are getting everything they want out of a bipartisan bill that could walk back important environmental laws.",
           "link": "https://www.esquire.com/news-politics/politics/a74508280/bipartisan-american-affordability-and-jobs-act-environmental-laws/",
           "publishedOn": "2026-11-23T15:55:07.000Z",
-          "wordCount": 19412,
+          "wordCount": 19409,
           "title": "Well, It Sure Seems Like Mitigating Climate Change Is No Longer a Concern for Democrats",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/2f47864a-0438-4152-af50-d346b15e3c1e.jpeg?crop=1xw:0.749633967789xh;center,top&resize=1200:*"
         },
@@ -855,7 +855,7 @@
           "description": "It seems that the principle of kicking the ball out onto the fairway has many applications beyond the golf course.",
           "link": "https://www.esquire.com/news-politics/politics/a74493861/trump-golf-irs-payout/",
           "publishedOn": "2026-11-20T20:56:06.000Z",
-          "wordCount": 24560,
+          "wordCount": 24546,
           "title": "Why the Hell Did Trump’s Golfing Buddy Get a $500,000 Payout from the IRS?",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/372f51db-9498-4dd2-8d6b-bd775776cc4f.jpeg?crop=1xw:0.750195618153xh;center,top&resize=1200:*"
         },
@@ -865,19 +865,9 @@
           "description": "I don’t care what detractors might say. That place is where inmates—and the Eighth Amendment—go to die horrible deaths, and it deserves to be shut down.",
           "link": "https://www.esquire.com/news-politics/politics/a74493326/zohran-mamdani-rikers-island/",
           "publishedOn": "2026-11-20T19:30:24.000Z",
-          "wordCount": 19341,
+          "wordCount": 19338,
           "title": "Zohran Mamdani Is Making the Right Decision to Close Rikers Island",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/31efc71f-d02a-4cc9-bbcc-6ce7a8cb373d.jpeg?crop=1xw:0.750187546887xh;center,top&resize=1200:*"
-        },
-        {
-          "id": "http://www.esquire.com/news-politics/politics/a74490943/trump-putin-xi-summit-china-russia-america/",
-          "author": null,
-          "description": "Agreeing to a “peace declaration” with a couple of authoritarian nutjobs is certainly a choice.",
-          "link": "https://www.esquire.com/news-politics/politics/a74490943/trump-putin-xi-summit-china-russia-america/",
-          "publishedOn": "2026-11-20T16:28:22.000Z",
-          "wordCount": 19378,
-          "title": "Putin and Xi Just Made Trump Look Like an Absolute Sucker",
-          "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/7720465a-546d-4828-b663-b6a045e34cc7.jpeg?crop=1xw:0.750750750751xh;center,top&resize=1200:*"
         }
       ]
     },
@@ -972,16 +962,6 @@
           "publishedOn": "2026-11-29T14:30:00.000Z",
           "wordCount": 6591,
           "title": "Show them the lie",
-          "imageUrl": "https://gomakethings.com/img/og.png"
-        },
-        {
-          "id": "https://gomakethings.com/articles/gardening-updates-for-november-2026/",
-          "author": null,
-          "description": "I’ve been doing a lot of digital gardening this week!\n I added content to the guides on Anarchy and Anti-Work (they had previously been placeholders). I wrote guides on the ResizeObserver and MutationObserver APIs. I made some small updates to the Array Methods guide, and removed the standalone guide on Array.prototype.slice().  Enjoy!",
-          "link": "https://gomakethings.com/articles/gardening-updates-for-november-2026/",
-          "publishedOn": "2026-11-20T14:30:00.000Z",
-          "wordCount": 5911,
-          "title": "Gardening updates for November 2026",
           "imageUrl": "https://gomakethings.com/img/og.png"
         }
       ]
