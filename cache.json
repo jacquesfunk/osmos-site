@@ -114,16 +114,6 @@
           "wordCount": 342,
           "title": "From LaTeX to Typst",
           "imageUrl": "https://baty.net/img/opengraph.jpg"
-        },
-        {
-          "id": "https://baty.net/journal/26Nov26/",
-          "author": null,
-          "description": "Here's something I don't like admitting: When I search with some non-AI search engine (e.g. StartPage or DDG), I'm like, \"Ugh! I don't want to dig through all this. Just give me the answer. Like Google does!\" I hate this.\nDave, you will be assimilated! 😁\n✍️ Reply by email",
-          "link": "https://baty.net/journal/26Nov26/",
-          "publishedOn": "2026-11-26T11:18:15.000Z",
-          "wordCount": 184,
-          "title": "Thursday, November 26, 2026",
-          "imageUrl": "https://baty.net/img/2026/20261126-not-available.webp"
         }
       ]
     },
@@ -258,7 +248,7 @@
           "description": "At work we have a sort of small chess club. We play some online games between colleagues, and afterwards we talk about the most notable moves. Most of us work remotely, so the routine is simple: we line up our calendars and, shortly after, we meet for an online game on a website like chess.com. Nothing complex, easy for everyone.\nThen, since some of my colleagues use Emacs, I asked myself: why not use it? Some time ago I wrote an article about playing chess online with Emacs. Among the different options, I explained that chess lets you play against the machine (with a simple but fun AI), over a local network, against ICS servers (platforms for playing online) and over IRC. Yes, through an IRC server! It uses a private conversation where commands and moves are sent. So, if we wanted to play…",
           "link": "http://en.andros.dev/blog/6981043b/playing-chess-over-irc-from-emacs-even-against-a-bot/",
           "publishedOn": "2026-11-30T08:39:32.000Z",
-          "wordCount": 1964,
+          "wordCount": 1955,
           "title": "Andros Fenollosa: Playing chess over IRC from Emacs, even against a bot",
           "imageUrl": "https://img.andros.dev/9wTO6LV_MdgSqr1ldZkgy5ATdaw=/600x0/filters:format(avif):quality(85)/https://andros.dev/media/thumbnails/daniel-stiel-hayc4n2dI-k-unsplash.jpg"
         },
@@ -338,7 +328,7 @@
           "description": "org-add-note\n(C-c C-z) to store these instructions for later review.  But after a\ndozen other notes have been added, these instructions can be hard to\nfind.\n\n\n\nSo then I used a keyword to help locate them.  For example, when I\ncheck the status of all my library checkouts, I run custom code on the\nweb page in order to export the list in a useful form.  I stored the\ncode in a note.  I included the keyword \"CODE\" with that code so I\ncould jump to it simply by pressing C-s CODE.1\n\n\n\nBut still I wondered, how can it be that Org has no way to pin a\nnote?  Notes can be sorted chronologically, from old to new or from\nnew to old.  But how does one ensure that a note stays at the top\nregardless of sorting?\n\n\n\n\"Well, PROPERTIES and LOGBOOK stay near the top,\" I thought to\nmyself.  \"These are drawers.…",
           "link": "https://ray-on-emacs.blogspot.com/2026/11/how-to-pin-note.html",
           "publishedOn": "2026-11-28T19:02:23.091Z",
-          "wordCount": 3041,
+          "wordCount": 3046,
           "title": "Raymond Zeitler: How to Pin a Note",
           "imageUrl": null
         },
@@ -441,36 +431,6 @@
           "wordCount": 1436,
           "title": "Irreal: Prelude 2.2",
           "imageUrl": null
-        },
-        {
-          "id": "https://emacs.dyerdwelling.family/emacs/20261126120000-emacs--two-kinds-of-auto-save-in-emacs/",
-          "author": null,
-          "description": "Here are the options for a built in automatic saving, so maybe I don't have to focus on any keybindings at all, but can I get used to it?\n\n\n\nauto-save-mode is on by default in file-visiting buffers. It writes #file# beside the real file (TRAMP copies go to /tmp) after either 300 input events or 30 seconds of idle time. The original is untouched. It runs auto-save-hook but not before-save-hook or after-save-hook, so no formatter, VC refresh, or file watcher fires. Saving normally deletes #file#; after a crash, M-x recover-file or M-x recover-session gets it back.  It is the only one of the two that protects a long continuous typing burst.\n\n\n\nauto-save-visited-mode (Emacs 26.1+) is global and off by default. After five seconds of idle it calls save-some-buffers with no prompt and writes the real files. It runs the full save hooks, VC refreshes, backups, and watchers, and can create a file you were only testing. It also saves every modified file buffer, not just the current one, unless you narrow it with auto-save-visited-predicate (Emacs 29.1+), a buffer-local nil, or remote-file-name-inhibit-auto-save-visited for TRAMP.\n\n\n\n(setq auto-save-visited-interval 5)\n(setq remote-file-name-inhibit-auto-save-visited t)\n(setq auto-save-visited-predicate\n      (lambda ()\n        (and (derived-mode-p 'org-mode)\n             (not (file-remote-p buffer-file-name)))))\n(auto-save-visited-mode 1)\n\nauto-save-mode at its defaults and adding visited mode narrowly. Then I will live with it and see: does five seconds feel right?, do the hooks and VC refreshes annoy me?, does it save something I meant to discard?, and do I stop thinking about the save key (is this something I really want?)? If yes, the experiment wins. If not, I will know which side effects actually matter. I will still save deliberately before a commit or a risky change. Auto-save is a safety net, not a save point. I will don't worry report back, probably craving for a keybinding, but you never know!",
-          "link": "https://emacs.dyerdwelling.family/emacs/20261126120000-emacs--two-kinds-of-auto-save-in-emacs/",
-          "publishedOn": "2026-11-26T14:40:00.000Z",
-          "wordCount": null,
-          "title": "James Dyer: Two Kinds of Auto-Save in Emacs: Giving Up on the Perfect Save Key!",
-          "imageUrl": null
-        },
-        {
-          "id": "https://dev.iostream.pl/posts/2026-11-26/",
-          "author": null,
-          "description": "They say real tough guys don’t make backups. That’s one.\nThey say there are two kinds of people: those who make backups and those who will eventually start making them. That’s two.\nThey say users of other editors envy Emacs users because Emacs makes backups for them. That’s three.\nAs you have probably guessed, only the third statement is true.\nIn this episode, I’ll cover three closely related subjects:\nbackup copies,\nauto-saving,\nrecovery.\nBackup copies\n\nTraditionally, you might make a backup at the beginning of a work session to preserve, say, yesterday’s results. Emacs handles this automatically: the first time you save a modified file, it backs up the file’s previous contents. Another backup is normally made on the first save of the next editing session. (A small clarification: a new se…",
-          "link": "https://dev.iostream.pl/posts/2026-11-26/",
-          "publishedOn": "2026-11-26T12:00:00.000Z",
-          "wordCount": 1917,
-          "title": "dev@iostream.pl: Real Tough Guys Make Backups",
-          "imageUrl": null
-        },
-        {
-          "id": "https://emacsredux.com/blog/2026/11/26/smarter-minibuffer-prompts-in-projectile/",
-          "author": null,
-          "description": "Projectile asks you a lot of questions.\nWhat do you want to search for? Replace it with what? Which command should I\nrun? For as long as I can remember those prompts were about as dumb as a prompt\ncan be - an empty line, maybe with the symbol at point as the default, and\nyou had to type the rest.\nThat’s a bit silly when you think about it, because by the time Projectile asks\nyou something it already knows quite a lot - the project you’re in, the function\nyour cursor is sitting in, the Makefile at the root of the project and what’s\nin it. I’ve been meaning to do something about this for ages, and in the\nupcoming Projectile 3.5 a bunch of prompts finally start to use that knowledge.\nLet’s go over them!\nThe Search Prompt\nEvery command that asks what to search for (projectile-search,\nprojectil…",
-          "link": "https://emacsredux.com/blog/2026/11/26/smarter-minibuffer-prompts-in-projectile/",
-          "publishedOn": "2026-11-26T11:00:00.000Z",
-          "wordCount": 2986,
-          "title": "Emacs Redux: Smarter Minibuffer Prompts in Projectile",
-          "imageUrl": "https://emacsredux.com/assets/og-image.png"
         }
       ]
     },
@@ -622,33 +582,33 @@
       "siteUrl": "https://www.sfgate.com/author/drew-magary/",
       "articles": [
         {
-          "id": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php-full",
+          "id": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php-full",
           "author": null,
-          "description": "If you’re an American man of a certain age, the pedigree behind “The Further Mis-Adventures of Cliff Booth” (which opens theatrically this week before streaming on Netflix in late December) had you downing Big Kahuna Burgers in celebration before the trailer had even dropped. Here’s a movie directed by the legendary David Fincher, who was also behind the camera for “Fight Club,” one of the defining bro movies of my generation. Better yet, this movie was scripted by Quentin Tarantino, who wrote and directed every other defining bro movie of my generation: “Reservoir Dogs,” “Pulp Fiction,” the “Kill Bill” saga, and on and on. Tarantino rarely lets other directors shoot his credited scripts. One previous example, 1993’s “True Romance,” just happens to be one of my favorite movies of all time.…",
-          "link": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php",
-          "publishedOn": "2026-12-05T21:42:53.537Z",
+          "description": "You have heard about the two Anthropic employees who, this week, publicly informed America that artificial intelligence could eradicate the whole of humanity within a decade, which is less time than it takes for your average Seamless order to arrive. If these gentlemen, Jacob Coxon and Evan Hubinger, are correct in their assessment, the beginning of our destruction may well have commenced a month ago right here in San Francisco.\n\nThe first shot fired in this looming war happened at a seemingly innocuous Cow Hollow storefront known as Andon Market. Back in August, Luna, the AI bot that serves as that store’s manager, fired one of its own employees. The employee in question was dinged by their virtual boss for being late to work, abandoning their post once they got there, and charging snacks…",
+          "link": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php",
+          "publishedOn": "2026-12-06T02:57:50.932Z",
           "wordCount": 177,
-          "title": "Quentin Tarantino goes back to his bad old habits in his new sequel",
+          "title": "SF's AI-run store is losing money fast. After a visit, I'm not surprised.",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php-full",
+          "id": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php-full",
           "author": null,
-          "description": "There’s a midterm election coming on Nov. 3, which includes a race here in California to determine who will replace Gov. Gavin Newsom. On the blue side of the ticket is unremarkable Democrat Xavier Becerra, whose chief positive attribute is that he is not a Republican. On the red side is Steve Hilton, an immigrant from the U.K. who gained U.S. citizenship in 2021. Hilton’s most high-profile political experience came back in the early 2010s, when he served as an adviser to then-U.K. prime minister and alleged porcine enthusiast David Cameron. But that experience, plus a lengthy stint as a commentator for Fox News, was enough to convince Hilton that he not only should run for governor, but that he WILL be the state’s next governor.\n\nOn the surface, he makes for an attractive candidate. Hilto…",
-          "link": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php",
-          "publishedOn": "2026-12-05T21:42:53.529Z",
+          "description": "Quick: name the best croissant filling. If you’re a basic American like me, you only encounter basic croissant flavors: chocolate, almond, and ham and cheese. These are the norm, and they do the job well if you’re hungry and want to feel 10% more French. But surely, you’ve thought, there must be room for more fillings than that in the American croissant repertoire. Surely there must be a, like, fourth thing we can put into one. \n\nReader, I’m pleased to report that I have found one such worthy croissant filling, and it’s nothing you’d guess off the top of your head. But take one bite of it, and you’ll know I’m right. \n\nThe croissant in question is dubbed “brown butter cornmeal twice-baked,” and the bakery that sells it is San Francisco’s Butter & Crumble, owned by chef and self-dubbed “girl…",
+          "link": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php",
+          "publishedOn": "2026-12-06T02:57:50.922Z",
           "wordCount": 177,
-          "title": "Steve Hilton is convinced he's going to win. Hahahaha.",
+          "title": "I found one of America's best croissants in San Francisco",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php-full",
+          "id": "https://www.sfgate.com/collegesports/article/andrew-luck-stanford-bureaucrat-22414827.php-full",
           "author": null,
-          "description": "There’s a good chance you’ve heard of Tadich Grill, given that the restaurant is older than San Francisco itself. It’s existed in one form or another since 1849, when it opened under the name Coffee Stand. That was one year before the city of San Francisco was formally incorporated, and 118 years before the restaurant moved to its current location on California Street in the Financial District. Tadich has been doling out fresh seafood and mesquite-grilled slabs of meat to patrons through a lifespan that has included multiple earthquakes, two world wars, Prohibition and multiple pandemics. It’s not merely the oldest restaurant in San Francisco, but in all of California. An eternal landmark. I only needed to walk through its doors on an early evening this August to understand why.\n\nActually,…",
-          "link": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php",
-          "publishedOn": "2026-12-05T21:42:53.529Z",
+          "description": "Come with me now to Palo Alto. We’re hopping in the car to make the more than 30-mile drive south of San Francisco to the bucolic campus of Stanford University, where former NFL star Andrew Luck awaits us. The Stanford campus remains as gorgeous, and sheltered, as ever. This is the ideal setting for gifted minds to construct their own realities, and Luck remains one of the more gifted minds that the sport of football has ever produced. Smart enough to read the most complicated defenses at a glance, and smart enough to leave the NFL when he realized that the life of a pro quarterback was making both him, and his wife Nicole, miserable. You could argue that Andrew Luck was too smart for the NFL. But is he smart enough to turn Stanford football into a national powerhouse? That’s what I’m here…",
+          "link": "https://www.sfgate.com/collegesports/article/andrew-luck-stanford-bureaucrat-22414827.php",
+          "publishedOn": "2026-12-06T02:57:50.922Z",
           "wordCount": 177,
-          "title": "I tried the $60 cioppino at San Francisco's oldest restaurant",
+          "title": "Andrew Luck is just another bureaucrat now",
           "imageUrl": null
         },
         {
@@ -656,19 +616,59 @@
           "author": null,
           "description": "This story was originally published on Defector, an independent employee-owned media company and another of Drew’s employers. Subscribe at Defector.\n\nSome people are fans of the San Francisco 49ers. But many, many more people are NOT fans of the San Francisco 49ers. This 2026 Defector NFL team preview is for those in the latter group. Read all the previews so far at Defector.\n\nYour team: San Francisco 49ers.\n\n\nAdvertisement\nArticle continues below this ad\n\n\nYour 2025 record: 12-5. You wanna get to the part about the owner being too horny for the law, so I’ll blow through this section as fast as is responsible. The 2025 49ers were a shining example of how a football team can prosper in the face of adversity. And by “adversity,” I mean half its roster tearing a ACL, its highest paid receiver…",
           "link": "https://www.sfgate.com/49ers/article/why-49ers-suck-2026-22375619.php",
-          "publishedOn": "2026-12-05T21:42:53.426Z",
+          "publishedOn": "2026-12-06T02:57:50.922Z",
           "wordCount": 177,
           "title": "Why Your Team Sucks 2026: San Francisco 49ers",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php-full",
+          "id": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php-full",
           "author": null,
-          "description": "Come with me to Amy Tan’s house for a brief moment, won’t you? We won’t be there long; just enough to time to sit down with the author of “The Joy Luck Club” and have a deeply enlightening chat that leaves you and me spiritually revived.\n\nIt’s not an arduous journey to Tan’s home. She lives just across the Golden Gate bridge in Sausalito, along a tight hillside road that feels a bit more LA than San Francisco. Tan and her husband Lou moved here after living in San Francisco proper for over 30 years. Here on a steep hillside overlooking the bay, the couple built a house that looks nothing like the custom-built McMansions the average celebrity is likely to erect in their own honor. The Tan home feels like a home, all warm woods, open-air architecture, and an array of elaborate bird feeders t…",
-          "link": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php",
-          "publishedOn": "2026-12-05T21:42:53.425Z",
+          "description": "I am not a rock star, although I like to imagine myself as one. I imagine it so, so hard: packed stadiums, crowds numbering five figures going wild as I take my shirt off, shady managers hanging out backstage ready to ply me with Hefty bags full of pharmaceutical cocaine. But it’s too late for me, on the cusp of 50, to actually become a rock star — it certainly couldn’t be a skill or charisma issue, no sir — which is why there’s a tiny slice of the hospitality industry that exists to make patrons like me FEEL like rock stars, if only for a brief moment. \n\nThis is where the legendary Phoenix Hotel, plopped down on Eddy Street right in the middle of San Francisco’s Tenderloin neighborhood, comes in.\n\nI have stayed at many hotels in San Francisco, but all of them were hotel hotels. Elevator b…",
+          "link": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php",
+          "publishedOn": "2026-12-06T02:57:50.921Z",
           "wordCount": 177,
-          "title": "A visit to author Amy Tan’s gorgeous Sausalito home",
+          "title": "San Francisco's best hotel cannot be killed",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php-full",
+          "author": null,
+          "description": "There’s a good chance you’ve heard of Tadich Grill, given that the restaurant is older than San Francisco itself. It’s existed in one form or another since 1849, when it opened under the name Coffee Stand. That was one year before the city of San Francisco was formally incorporated, and 118 years before the restaurant moved to its current location on California Street in the Financial District. Tadich has been doling out fresh seafood and mesquite-grilled slabs of meat to patrons through a lifespan that has included multiple earthquakes, two world wars, Prohibition and multiple pandemics. It’s not merely the oldest restaurant in San Francisco, but in all of California. An eternal landmark. I only needed to walk through its doors on an early evening this August to understand why.\n\nActually,…",
+          "link": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php",
+          "publishedOn": "2026-12-06T02:57:50.921Z",
+          "wordCount": 177,
+          "title": "I tried the $60 cioppino at San Francisco's oldest restaurant",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php-full",
+          "author": null,
+          "description": "There’s a midterm election coming on Nov. 3, which includes a race here in California to determine who will replace Gov. Gavin Newsom. On the blue side of the ticket is unremarkable Democrat Xavier Becerra, whose chief positive attribute is that he is not a Republican. On the red side is Steve Hilton, an immigrant from the U.K. who gained U.S. citizenship in 2021. Hilton’s most high-profile political experience came back in the early 2010s, when he served as an adviser to then-U.K. prime minister and alleged porcine enthusiast David Cameron. But that experience, plus a lengthy stint as a commentator for Fox News, was enough to convince Hilton that he not only should run for governor, but that he WILL be the state’s next governor.\n\nOn the surface, he makes for an attractive candidate. Hilto…",
+          "link": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php",
+          "publishedOn": "2026-12-06T02:57:50.879Z",
+          "wordCount": 177,
+          "title": "Steve Hilton is convinced he's going to win. Hahahaha.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php-full",
+          "author": null,
+          "description": "Joy. Joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy.\n\nCan you feel the joy, dear reader? I can. Tuesday night, voters nationwide handed the Democratic Party decisive power in both chambers of Congress. Democrats won in California, as they always do. But they also won in Michigan, and Georgia, and Wisconsin, and Texas. They might even win in Mississippi once all of the ballots are tallied. Mississippi! I didn’t even know they HAD voting in Mississippi! Holy crap! I wanna kiss all of you on the mouth, I’m so happy!\n\nNow, what happened Tuesday night doesn’t au…",
+          "link": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php",
+          "publishedOn": "2026-12-06T02:57:50.711Z",
+          "wordCount": 177,
+          "title": "I've got some demands for our new woke overlords",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php-full",
+          "author": null,
+          "description": "There’s an election next week, which means that you and I are currently being bombarded, ceaselessly, with unwanted voices. Here’s one such voice that, alas, we cannot vote out of office come Tuesday:\n\nThat’s ESPN commentator and one-man pandemic Pat McAfee. If you’re unfamiliar with McAfee’s work, I envy you. No seriously, if I could trade bodies with you right now, I’d do it in a heartbeat. I don’t even care if you’re 85 and dying of gonorrhea, I’d still do it. That’s just how much I can’t stand Pat McAfee.\n\n\nAdvertisement\nArticle continues below this ad\n\n\nAnd I’m hardly alone. The clip you see up above is McAfee’s response to the harassment (NOTE: term used with ultimate generosity) he endured before co-hosting “College GameDay” for the four-letter live from the Salt Lake City campus of…",
+          "link": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php",
+          "publishedOn": "2026-12-06T02:57:50.711Z",
+          "wordCount": 177,
+          "title": "Everybody hates Pat McAfee",
           "imageUrl": null
         },
         {
@@ -676,7 +676,7 @@
           "author": null,
           "description": "There is exactly one three-starred Michelin-rated Mexican restaurant in the world, and somewhat rudely, it’s not in Mexico. It’s Californios, a $450 prix fixe gastronomic temple tucked away on 11th Street in the SoMa neighborhood of San Francisco. \n\nYou already know this kind of restaurant simply from the price point (which rose $50 since my visit, from $325 to $375 before tax/tip/drinks), and from the fact that it got the notice of the fabled Michelin judges this year, who went so far as to declare it the best Mexican restaurant in the world. Is this the kind of place custom made for its patrons to boast about having dined there? Of course. Does the 12-course tasting menu include fantasy novel ingredients such as “chickweed”? You bet it does. Do certain dishes come with tweezers? Bitch, y…",
           "link": "https://www.sfgate.com/food/article/californios-review-22484061.php",
-          "publishedOn": "2026-12-05T21:42:53.425Z",
+          "publishedOn": "2026-12-06T02:57:50.710Z",
           "wordCount": 177,
           "title": "The 'best Mexican restaurant in the world' is in SF. It only cost me $500.",
           "imageUrl": null
@@ -686,49 +686,29 @@
           "author": null,
           "description": "NOTE: This review contains spoilers for “You Can See Everything.”\n\nSometimes the best journalists are people who don’t even purport to be journalists. The late Anthony Bourdain was one such accidental herald, as was “Borat” star Sacha Baron Cohen before the gonzo comedian became recognizably famous no matter his alter ego. Let’s go ahead and add writer/performer Nathan Fielder to the list. You and I know Fielder best from “Nathan For You” and “The Rehearsal.” Everyone else is about to know him for “You Can See Everything,” a tag team effort with documentarian Lance Oppenheim that is not only the best film of 2026 so far, but also one of the finest works of journalism I’ve ever seen.\n\nThis movie arrives in theaters with plenty of deserved Oscar buzz. But in this case, a mere filmmaking awar…",
           "link": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php",
-          "publishedOn": "2026-12-05T21:42:53.425Z",
+          "publishedOn": "2026-12-06T02:57:50.710Z",
           "wordCount": 177,
           "title": "Elizabeth Holmes' fiance is the worst man in America. Now we have him on tape.",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php-full",
+          "id": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php-full",
           "author": null,
-          "description": "A few days ago, you were minding your own business, unconcerned about Jensen Huang or his penis. Perhaps you were still celebrating last week’s election results, and the mild improvement to civilization those results portended. When suddenly, out of nowhere, the name JENSEN HUANG was all over your internet, your nightly news, perhaps even your group text chains. Now you can’t stop hearing about this man, or about how he and his libido got trapped in a byzantine web of international intrigue that involves multitrillion-dollar companies, Silicon Valley, China, the president of the United States, and the growing scourge of artificial intelligence. Who is this Jensen Huang fella, and what exactly has he gotten America into?\n\nReader, fear not. I am a licensed journaltician, and I have a penis o…",
-          "link": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php",
-          "publishedOn": "2026-12-05T21:42:53.423Z",
+          "description": "If you’re an American man of a certain age, the pedigree behind “The Further Mis-Adventures of Cliff Booth” (which opens theatrically this week before streaming on Netflix in late December) had you downing Big Kahuna Burgers in celebration before the trailer had even dropped. Here’s a movie directed by the legendary David Fincher, who was also behind the camera for “Fight Club,” one of the defining bro movies of my generation. Better yet, this movie was scripted by Quentin Tarantino, who wrote and directed every other defining bro movie of my generation: “Reservoir Dogs,” “Pulp Fiction,” the “Kill Bill” saga, and on and on. Tarantino rarely lets other directors shoot his credited scripts. One previous example, 1993’s “True Romance,” just happens to be one of my favorite movies of all time.…",
+          "link": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php",
+          "publishedOn": "2026-12-06T02:57:50.702Z",
           "wordCount": 177,
-          "title": "It turns out Jensen Huang is just as awful as the other tech overlords",
+          "title": "Quentin Tarantino goes back to his bad old habits in his new sequel",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php-full",
+          "id": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php-full",
           "author": null,
-          "description": "There’s an election next week, which means that you and I are currently being bombarded, ceaselessly, with unwanted voices. Here’s one such voice that, alas, we cannot vote out of office come Tuesday:\n\nThat’s ESPN commentator and one-man pandemic Pat McAfee. If you’re unfamiliar with McAfee’s work, I envy you. No seriously, if I could trade bodies with you right now, I’d do it in a heartbeat. I don’t even care if you’re 85 and dying of gonorrhea, I’d still do it. That’s just how much I can’t stand Pat McAfee.\n\n\nAdvertisement\nArticle continues below this ad\n\n\nAnd I’m hardly alone. The clip you see up above is McAfee’s response to the harassment (NOTE: term used with ultimate generosity) he endured before co-hosting “College GameDay” for the four-letter live from the Salt Lake City campus of…",
-          "link": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php",
-          "publishedOn": "2026-12-05T21:42:53.423Z",
+          "description": "Come with me to Amy Tan’s house for a brief moment, won’t you? We won’t be there long; just enough to time to sit down with the author of “The Joy Luck Club” and have a deeply enlightening chat that leaves you and me spiritually revived.\n\nIt’s not an arduous journey to Tan’s home. She lives just across the Golden Gate bridge in Sausalito, along a tight hillside road that feels a bit more LA than San Francisco. Tan and her husband Lou moved here after living in San Francisco proper for over 30 years. Here on a steep hillside overlooking the bay, the couple built a house that looks nothing like the custom-built McMansions the average celebrity is likely to erect in their own honor. The Tan home feels like a home, all warm woods, open-air architecture, and an array of elaborate bird feeders t…",
+          "link": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php",
+          "publishedOn": "2026-12-06T02:57:50.702Z",
           "wordCount": 177,
-          "title": "Everybody hates Pat McAfee",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php-full",
-          "author": null,
-          "description": "Quick: name the best croissant filling. If you’re a basic American like me, you only encounter basic croissant flavors: chocolate, almond, and ham and cheese. These are the norm, and they do the job well if you’re hungry and want to feel 10% more French. But surely, you’ve thought, there must be room for more fillings than that in the American croissant repertoire. Surely there must be a, like, fourth thing we can put into one. \n\nReader, I’m pleased to report that I have found one such worthy croissant filling, and it’s nothing you’d guess off the top of your head. But take one bite of it, and you’ll know I’m right. \n\nThe croissant in question is dubbed “brown butter cornmeal twice-baked,” and the bakery that sells it is San Francisco’s Butter & Crumble, owned by chef and self-dubbed “girl…",
-          "link": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php",
-          "publishedOn": "2026-12-05T21:42:53.422Z",
-          "wordCount": 177,
-          "title": "I found one of America's best croissants in San Francisco",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php-full",
-          "author": null,
-          "description": "You have heard about the two Anthropic employees who, this week, publicly informed America that artificial intelligence could eradicate the whole of humanity within a decade, which is less time than it takes for your average Seamless order to arrive. If these gentlemen, Jacob Coxon and Evan Hubinger, are correct in their assessment, the beginning of our destruction may well have commenced a month ago right here in San Francisco.\n\nThe first shot fired in this looming war happened at a seemingly innocuous Cow Hollow storefront known as Andon Market. Back in August, Luna, the AI bot that serves as that store’s manager, fired one of its own employees. The employee in question was dinged by their virtual boss for being late to work, abandoning their post once they got there, and charging snacks…",
-          "link": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php",
-          "publishedOn": "2026-12-05T21:42:53.422Z",
-          "wordCount": 177,
-          "title": "SF's AI-run store is losing money fast. After a visit, I'm not surprised.",
+          "title": "A visit to author Amy Tan’s gorgeous Sausalito home",
           "imageUrl": null
         },
         {
@@ -736,39 +716,19 @@
           "author": null,
           "description": "The NFL’s Coach of the Year is an inherently stupid award. Unless you’re 1989 George Seifert, a great head coaching job is one that’s performed over the span of many years. Isolating the honor to a single season often ends up rewarding men who, often owing to good fortune, coax a winning season out of a formerly losing team. Matt Nagy, who sucked, has won Coach of the Year. Brian Daboll, who also sucks, has won Coach of the Year. Kevin Stefanski, who sucks but is handsome, has also won Coach of the Year. Twice. Meanwhile, 49ers head coach Kyle Shanahan, who is far superior to the three men I just listed, has never won it.\n\nThat will change this winter, because Shanny will finally get his due. He may not win the Super Bowl — that’s an honor that has also eluded him thus far — but go ahead a…",
           "link": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php",
-          "publishedOn": "2026-12-05T21:42:53.062Z",
+          "publishedOn": "2026-12-06T02:57:50.701Z",
           "wordCount": 177,
           "title": "Kyle Shanahan is insane, unlikable and the best coach in the NFL",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php-full",
+          "id": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php-full",
           "author": null,
-          "description": "I am not a rock star, although I like to imagine myself as one. I imagine it so, so hard: packed stadiums, crowds numbering five figures going wild as I take my shirt off, shady managers hanging out backstage ready to ply me with Hefty bags full of pharmaceutical cocaine. But it’s too late for me, on the cusp of 50, to actually become a rock star — it certainly couldn’t be a skill or charisma issue, no sir — which is why there’s a tiny slice of the hospitality industry that exists to make patrons like me FEEL like rock stars, if only for a brief moment. \n\nThis is where the legendary Phoenix Hotel, plopped down on Eddy Street right in the middle of San Francisco’s Tenderloin neighborhood, comes in.\n\nI have stayed at many hotels in San Francisco, but all of them were hotel hotels. Elevator b…",
-          "link": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php",
-          "publishedOn": "2026-12-05T21:42:53.056Z",
+          "description": "A few days ago, you were minding your own business, unconcerned about Jensen Huang or his penis. Perhaps you were still celebrating last week’s election results, and the mild improvement to civilization those results portended. When suddenly, out of nowhere, the name JENSEN HUANG was all over your internet, your nightly news, perhaps even your group text chains. Now you can’t stop hearing about this man, or about how he and his libido got trapped in a byzantine web of international intrigue that involves multitrillion-dollar companies, Silicon Valley, China, the president of the United States, and the growing scourge of artificial intelligence. Who is this Jensen Huang fella, and what exactly has he gotten America into?\n\nReader, fear not. I am a licensed journaltician, and I have a penis o…",
+          "link": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php",
+          "publishedOn": "2026-12-06T02:57:50.492Z",
           "wordCount": 177,
-          "title": "San Francisco's best hotel cannot be killed",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/collegesports/article/andrew-luck-stanford-bureaucrat-22414827.php-full",
-          "author": null,
-          "description": "Come with me now to Palo Alto. We’re hopping in the car to make the more than 30-mile drive south of San Francisco to the bucolic campus of Stanford University, where former NFL star Andrew Luck awaits us. The Stanford campus remains as gorgeous, and sheltered, as ever. This is the ideal setting for gifted minds to construct their own realities, and Luck remains one of the more gifted minds that the sport of football has ever produced. Smart enough to read the most complicated defenses at a glance, and smart enough to leave the NFL when he realized that the life of a pro quarterback was making both him, and his wife Nicole, miserable. You could argue that Andrew Luck was too smart for the NFL. But is he smart enough to turn Stanford football into a national powerhouse? That’s what I’m here…",
-          "link": "https://www.sfgate.com/collegesports/article/andrew-luck-stanford-bureaucrat-22414827.php",
-          "publishedOn": "2026-12-05T21:42:53.056Z",
-          "wordCount": 177,
-          "title": "Andrew Luck is just another bureaucrat now",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php-full",
-          "author": null,
-          "description": "Joy. Joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy.\n\nCan you feel the joy, dear reader? I can. Tuesday night, voters nationwide handed the Democratic Party decisive power in both chambers of Congress. Democrats won in California, as they always do. But they also won in Michigan, and Georgia, and Wisconsin, and Texas. They might even win in Mississippi once all of the ballots are tallied. Mississippi! I didn’t even know they HAD voting in Mississippi! Holy crap! I wanna kiss all of you on the mouth, I’m so happy!\n\nNow, what happened Tuesday night doesn’t au…",
-          "link": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php",
-          "publishedOn": "2026-12-05T21:42:53.055Z",
-          "wordCount": 177,
-          "title": "I've got some demands for our new woke overlords",
+          "title": "It turns out Jensen Huang is just as awful as the other tech overlords",
           "imageUrl": null
         }
       ]
@@ -784,7 +744,7 @@
           "description": "Boston mayor Michelle Wu is hopefully setting a trend by trying to sue the pants off these money-grubbers.",
           "link": "https://www.esquire.com/news-politics/politics/a74616940/private-equity-ruins-everything-boston-firetrucks/",
           "publishedOn": "2026-12-04T22:26:00.000Z",
-          "wordCount": 24778,
+          "wordCount": 24749,
           "title": "Private Equity Is Jacking Up the Price of Fire Trucks, and City Governments Are (Rightfully) Pissed",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/3d2b9a94-b354-4e1d-b79b-dfa7f7be4986.jpeg?crop=1xw:0.75xh;0xw,0.1xh&resize=1200:*"
         },
@@ -794,7 +754,7 @@
           "description": "I’m sure our totally sane president will take kindly to the Nvidia CEO implicitly throwing him under the bus.",
           "link": "https://www.esquire.com/news-politics/politics/a74604988/trump-jensen-huang-hearings/",
           "publishedOn": "2026-12-03T22:54:45.000Z",
-          "wordCount": 19438,
+          "wordCount": 19444,
           "title": "Trump’s Shadow Is Looming over the Jensen Huang Hearings",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/6d5c8b87-1394-4cf2-8f99-292b5008003f.jpeg?crop=0.699xw:0.524xh;0.202xw,0.021xh&resize=1200:*"
         },
@@ -804,7 +764,7 @@
           "description": "Multiple GOP lawmakers in the Centennial State refuse to sign off on November 3 election results.",
           "link": "https://www.esquire.com/news-politics/a74604678/colorado-republicans-election-results/",
           "publishedOn": "2026-12-03T21:37:56.000Z",
-          "wordCount": 24056,
+          "wordCount": 24070,
           "title": "Turns Out, America’s Most Annoying Republicans Live in Colorado",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/102234db-5113-4a6a-858a-7c48d75015ba.jpeg?crop=1xw:0.75xh;center,top&resize=1200:*"
         },
@@ -814,7 +774,7 @@
           "description": "Representative Gregory Meeks and Senator Professor Elizabeth Warren have already torn into the Nvidia CEO. I can’t wait to see what comes next.",
           "link": "https://www.esquire.com/news-politics/politics/a74601942/jensen-huang-hearings-elizabeth-warren-gregory-meeks/",
           "publishedOn": "2026-12-03T16:58:47.000Z",
-          "wordCount": 20694,
+          "wordCount": 20698,
           "title": "There Is Not Enough Popcorn in the World for These Jensen Huang Hearings",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/55b08477-1d80-49ef-9609-254866ddcb3f.jpeg?crop=1xw:0.749865951743xh;center,top&resize=1200:*"
         },
@@ -834,7 +794,7 @@
           "description": "I think I have a new intellectual crush.",
           "link": "https://www.esquire.com/news-politics/politics/a74592731/nancy-lacore-pete-hegseth-house-election/",
           "publishedOn": "2026-12-02T22:04:50.000Z",
-          "wordCount": 18969,
+          "wordCount": 18973,
           "title": "Nancy Lacore Was Fired by Pete Hegseth. She Got Her Revenge by Winning a House Seat in a Republican District.",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/4d7d0c52-c271-4023-917f-4cfc47b675ea.jpeg?crop=1xw:0.749947818827xh;center,top&resize=1200:*"
         },
@@ -844,7 +804,7 @@
           "description": "By the way things are going, you’d think they were arguing about the issue over beers at some gun show in Bug Tussle rather than in the chambers of the Supreme Court.",
           "link": "https://www.esquire.com/news-politics/politics/a74592939/scotus-ar-15-ban/",
           "publishedOn": "2026-12-02T22:03:01.000Z",
-          "wordCount": 20450,
+          "wordCount": 20454,
           "title": "The Supreme Court Needs to Get Its Head out of Its Ass and Ban AR-15s Already",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/f47f2426-a464-426f-9e0a-93de2b412ffd.jpeg?crop=1xw:0.749896308586xh;center,top&resize=1200:*"
         },
@@ -894,7 +854,7 @@
           "description": "Conspiracy theorists, unite!",
           "link": "https://www.esquire.com/news-politics/politics/a74578625/cia-jfk-assassination-lee-harvey-oswold-new-cover-up-evidence/",
           "publishedOn": "2026-12-01T17:24:53.000Z",
-          "wordCount": 19706,
+          "wordCount": 19675,
           "title": "Turns Out the CIA May Have Covered Up Details Related to JFK’s Assassination",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/62fc3cbb-d093-42e2-ae8f-ddde0b6122a9.jpeg?crop=1xw:0.642xh;0xw,0.358xh&resize=1200:*"
         },
@@ -934,7 +894,7 @@
           "description": "The next time someone tells you they invented a new form of money, you run the other way.",
           "link": "https://www.esquire.com/news-politics/politics/a74567883/trump-family-cryptocurrency-coin-value-drop/",
           "publishedOn": "2026-11-30T21:02:06.000Z",
-          "wordCount": 18713,
+          "wordCount": 18736,
           "title": "I’m Absolutely Gutted—Gutted!—to Hear That the Trump Family’s Cryptocurrency Has Become Worthless",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/5b3c32b5-d3eb-4021-a087-6482c085bb28.jpeg?crop=1xw:0.75xh;center,top&resize=1200:*"
         },
@@ -954,7 +914,7 @@
           "description": "Instead of staring at a boulder in a hole in the ground, drive 42 minutes west to the town of Berkley, where our country’s complicated past is plain to see.",
           "link": "https://www.esquire.com/news-politics/politics/a74532549/plymouth-rock-dighton-rock-american-history-thanksgiving/",
           "publishedOn": "2026-11-26T17:00:00.000Z",
-          "wordCount": 21991,
+          "wordCount": 21983,
           "title": "Forget Plymouth Rock This Thanksgiving. American History Is Better Reflected by a Different Stone.",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/8a7c9788-0b51-4a85-b651-29ae58503619.jpeg?crop=1xw:0.54xh;0xw,0.32xh&resize=1200:*"
         }
@@ -971,6 +931,22 @@
       "feedUrl": "https://www.flowstate.fm/feed",
       "siteUrl": "https://www.flowstate.fm",
       "articles": [
+        {
+          "id": "https://www.flowstate.fm/p/flow-state-x-sound-mass-tee",
+          "author": "Flow State",
+          "description": "And hat",
+          "link": "https://www.flowstate.fm/p/flow-state-x-sound-mass-tee",
+          "publishedOn": "2026-12-06T00:20:31.000Z",
+          "wordCount": null,
+          "title": "Flow State x Sound Mass Tee",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!weyv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dda87c2-5852-4e57-8436-06cfeaf69058_3464x3464.jpeg",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!weyv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dda87c2-5852-4e57-8436-06cfeaf69058_3464x3464.jpeg"
+        },
         {
           "id": "https://www.flowstate.fm/p/jamaica-suk",
           "author": "Flow State",
@@ -1098,7 +1074,7 @@
           "description": "Lately, I’ve been hearing more in leftist media about the idea of solidarity with people want to harm you or people you care about but are actually victims of the same oppressive systems you are.\nThere’s basically two schools of thought…\n Show no quarter. Punch all Nazis. The only path to victory is class solidarity.  I believe in class solidarity, but also in punching Nazis and not tolerating intolerance.",
           "link": "https://gomakethings.com/articles/show-them-the-lie/",
           "publishedOn": "2026-11-29T14:30:00.000Z",
-          "wordCount": 6591,
+          "wordCount": 6597,
           "title": "Show them the lie",
           "imageUrl": "https://gomakethings.com/img/og.png"
         }
