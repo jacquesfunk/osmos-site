@@ -128,7 +128,7 @@
           "description": "the Perils of rewriting. The TL;DR is that it’s almost never a good idea to rewrite existing applications de novo. That post was occasioned by the maintainers of Ubuntu deciding to replace the GNU core utils with a version rewritten in Rust. As I said at the time, there was no real reason to do this and it resulted—at least—in an Emacs Dired breakage.\n\n\nNow, JTR over at The Art Of Not Asking Why reports that four months later, he’s suffered from the same problem. The same problem for the same reason. He points to a post by Jon Seager, the VP of engineering at Canonical, that purports to explain the reason for this disruption. That reason boils down to his belief that rewriting the core utils in Rust will make them safer and more resilient than the C version. That’s fine except that it obviously hasn’t. The C version has over 55 years of service and is probably as error free as any piece of software while the new version is demonstrably broken. Nonetheless, Canonical decided it would be safer to replace the traditional implementation with a new, untested one.\n\n\nTwenty one months after Seager’s post, his change is still breaking Emacs and causing users to drop back to the GNU core utils. As I said in my previous post, there’s no reason for this change except fashion. Count Binface has a more jaundiced view and offers an alternative explanation.\n\n\nWhatever the reason, it would be nice if Canonical would at least pass all of the GNU comparability tests before foisting this change off on their users.",
           "link": "https://irreal.org/blog/?p=14259",
           "publishedOn": "2026-12-04T15:14:51.000Z",
-          "wordCount": 1490,
+          "wordCount": 1493,
           "title": "Irreal: 🥩 Red Meet Friday: The Perils Of Rewriting, Redux",
           "imageUrl": null
         },
@@ -148,7 +148,7 @@
           "description": "using Emacs is like playing Grand Theft Auto VI. It’s likely that the partisans on both sides of that idea will reject it as ridiculous but Choi has a chart to support his claim.\n\n\nThere is, I’m sure, an intersection between to the two groups. It would be interesting to hear what they have to say about the matter.",
           "link": "https://irreal.org/blog/?p=14257",
           "publishedOn": "2026-12-03T14:50:57.000Z",
-          "wordCount": 1288,
+          "wordCount": 1291,
           "title": "Irreal: How Emacs Is Like GTA VI",
           "imageUrl": null
         },
@@ -178,7 +178,7 @@
           "description": "Org Social is a decentralized social network where your whole profile is one Org Mode file on any web server. How the file works, posts, replies, polls and groups, the relay, clients for Emacs and beyond, hosting, and how my blog became a feed.",
           "link": "https://pablomurad.com/org-social-a-social-network-in-one-text-file/",
           "publishedOn": "2026-12-03T03:36:02.000Z",
-          "wordCount": 15251,
+          "wordCount": 15282,
           "title": "Pablo Murad: A social network made of one text file",
           "imageUrl": "https://pablomurad.com/og/org-social-a-social-network-in-one-text-file.png"
         },
@@ -198,7 +198,7 @@
           "description": "I wrote about EmacsNews Weekly and mentioned that I had added it to my feed. Today, when I opened my feed, there were several entries from EmacsNews Weekly. That’s unsurprising, of course, because RSS saw a lot of unreviewed posts.\n\n\nWhat was surprising was that those entries surfaced many posts about Emacs that I hadn’t seen before. That tells me that EmacsNews Weekly is an excellent resource for finding Emacs news. Some of those articles were undoubtedly mentioned in Sacha’s Emacs-news but which for one reason or another didn’t inspire me to investigate further. Even so, EmacsNews Weekly gave me a second change to discover them.\n\n\nMy takeaway point is that if you’re looking for a good way of finding news about Emacs, EmacsNews Weekly is an excellent resource, especially when combined with Sacha’s Emacs-news.",
           "link": "https://irreal.org/blog/?p=14255",
           "publishedOn": "2026-12-02T15:39:11.000Z",
-          "wordCount": 1336,
+          "wordCount": 1339,
           "title": "Irreal: Emacs News Weekly Update",
           "imageUrl": null
         },
@@ -208,7 +208,7 @@
           "description": "EmacsNews Weekly from Sacha’s Emacs News. I don’t know how I wasn’t aware of his site but in my defence, it was also new to Sacha, who, as we all know, has her finger on all things Emacs.\n\n\nSacha explains the difference between the two sites this way: Emacs News is a “pretty raw linkdump” while EmacsNews Weekly considers the content at those links in more detail. That’s sort of like Irreal but I publish one post a day and maybe 5 of those in a typical week are about Emacs. EmacsNews Weekly posts once a week but covers several—certainly more than 5—articles and posts while offering commentary on them.\n\n\nI’m really glad to discover EmacsNews Weekly and have added it to my feed. It’s nice to have somewhere to find interesting Emacs news, especially now that Reddit, which, as Johnson mentioned, has eliminated their RSS feed because of AI or something (the real reason is not too hard to guess).\n\n\nIn any event, we now have another useful resource for staying up to date with Emacs news. Thanks to Johnson for his efforts",
           "link": "https://irreal.org/blog/?p=14253",
           "publishedOn": "2026-12-01T15:45:40.000Z",
-          "wordCount": 1386,
+          "wordCount": 1389,
           "title": "Irreal: EmacsNews Weekly",
           "imageUrl": null
         },
@@ -228,7 +228,7 @@
           "description": "Eric MacAdie's post about Emacs discovery, I found out about\nTim's EmacsNews Weekly, which has paragraphs and everything. Nice to have options!\nThat means I can probably continue with this pretty raw linkdump which is easy to skim, and then you can wander over to either Tim's or Irreal.org for more commentary. We can disambiguate by calling this one \"Sacha's Emacs News\" if needed, maybe?\n\n\n\nWe've been experimenting with releasing some of the EmacsConf talks early, and I love seeing how people are already building on the ideas and participating in the discussions. That way, the real-time conversations in two weeks can be even more awesome.\n\n\n\nEmacs 31:\n\nEmacs 31.2 RC1 is available (Irreal)\n\nHelp wanted:\n\nPackages for adoption: codex-ide, jabber, forgejo, {,org-}gnosis, keymap\n\nUpcoming even…",
           "link": "https://sachachua.com/blog/2026/11/2026-11-30-emacs-news/",
           "publishedOn": "2026-11-30T14:54:19.000Z",
-          "wordCount": 1208,
+          "wordCount": 1213,
           "title": "Sacha Chua: 2026-11-30 Emacs news",
           "imageUrl": null
         },
@@ -238,7 +238,7 @@
           "description": "At work we have a sort of small chess club. We play some online games between colleagues, and afterwards we talk about the most notable moves. Most of us work remotely, so the routine is simple: we line up our calendars and, shortly after, we meet for an online game on a website like chess.com. Nothing complex, easy for everyone.\nThen, since some of my colleagues use Emacs, I asked myself: why not use it? Some time ago I wrote an article about playing chess online with Emacs. Among the different options, I explained that chess lets you play against the machine (with a simple but fun AI), over a local network, against ICS servers (platforms for playing online) and over IRC. Yes, through an IRC server! It uses a private conversation where commands and moves are sent. So, if we wanted to play…",
           "link": "http://en.andros.dev/blog/6981043b/playing-chess-over-irc-from-emacs-even-against-a-bot/",
           "publishedOn": "2026-11-30T08:39:32.000Z",
-          "wordCount": 1957,
+          "wordCount": 1958,
           "title": "Andros Fenollosa: Playing chess over IRC from Emacs, even against a bot",
           "imageUrl": "https://img.andros.dev/9wTO6LV_MdgSqr1ldZkgy5ATdaw=/600x0/filters:format(avif):quality(85)/https://andros.dev/media/thumbnails/daniel-stiel-hayc4n2dI-k-unsplash.jpg"
         },
@@ -278,7 +278,7 @@
           "description": "emacs-devel that Emacs 31.2 RC1 is now available for download and testing. If all goes as expected, Whitton plans on releasing Emacs 31.2 next weekend. This is our last chance to find any problems with 31.2 so please test it if you can.\n\n\nAs always, thanks to all the developers who work so hard to keep Emacs the vibrant and vital editor that it is. Really, these guys should never have to buy their own beer again.",
           "link": "https://irreal.org/blog/?p=14249",
           "publishedOn": "2026-11-29T15:46:59.000Z",
-          "wordCount": 1283,
+          "wordCount": 1286,
           "title": "Irreal: Emacs 31.2 RC1",
           "imageUrl": null
         },
@@ -321,36 +321,6 @@
           "wordCount": 3046,
           "title": "Raymond Zeitler: How to Pin a Note",
           "imageUrl": null
-        },
-        {
-          "id": "https://metaredux.com/posts/2026/11/28/neorepl-0-6.html",
-          "author": null,
-          "description": "neorepl 0.6 is out!\nIn the 0.5 post I wrote that 0.6\nwould be about getting neorepl to more people, with Clojars, Homebrew,\nWindows and a documentation site. Then I started looking at what the REPL\ndoes when your code blows up, and, well, you can guess how that went. The\nsite happened, and neorepl installs as a Clojure CLI tool now, but most of\nthis release is about errors: what they mean, how to fix them, and a\ndebugger for the ones that don’t give up easily. Hence the tagline, “Errors\nmade easy (to fix)”.\nFrom error to fix\n\nEvery Clojure programmer has stared at “Unable to resolve symbol” more\ntimes than they’d care to admit, and nine times out of ten the fix is a\nmissing require or a typo. The REPL knows that much, so now it tells you.\nWhen code names something that isn’t there, neorepl…",
-          "link": "https://metaredux.com/posts/2026/11/28/neorepl-0-6.html",
-          "publishedOn": "2026-11-28T16:21:00.000Z",
-          "wordCount": 1859,
-          "title": "Meta Redux: neorepl 0.6: Errors Made Easy (to Fix)",
-          "imageUrl": "https://metaredux.com/assets/og-image.png"
-        },
-        {
-          "id": "https://irreal.org/blog/?p=14247",
-          "author": null,
-          "description": "searching the future history of the minibuffer. We all know about using Meta+p to search backwards in the minibuffer history and that you can also use Meta+n to search forward from one of the old entries. It turns out, though, that you can search forward even without searching backwards first. What you get is what Emacs calls the future history of the minibuffer. What this means is dependent on the command you’re using but the idea is that it will present you with one or more likely choices. For example, if you invoke Meta+n on a find-file command, you will get the file at point if there is one.\n\n\nThat alone is useful to know but there are many other commands that benefit from this. These include, query-replace, occur, and others. See Batsov’s post for a longer list with explanations of what you get. Sometimes the future history will include several choices and you can scroll through them in the usual way using Meta+n and Meta+p.\n\n\nWhen the command lists the default explicitly, you can use Meta+n to bring it into the minibuffer for editing in case it’s not exactly what you want. I wrote about this back in 2019 but that post didn’t begin to tell the whole future history story.\n\n\nIt turns out to be easy to enable this in your own code. See Batsov’s code for some examples.\n\n\nThis is one of those things that I, at least, find easy to forget. It’s a really useful facility and well worth internalizing.",
-          "link": "https://irreal.org/blog/?p=14247",
-          "publishedOn": "2026-11-28T15:31:53.000Z",
-          "wordCount": 1458,
-          "title": "Irreal: Future History In The Minibuffer",
-          "imageUrl": null
-        },
-        {
-          "id": "https://list.orgmode.org/CA+hmBpPeLKSVSrMr0wEZi=8_b_W-oZeUgj85eH83Xd6-zN8h6w@mail.gmail.com",
-          "author": null,
-          "description": "[request] flags:--- replies:4",
-          "link": "https://list.orgmode.org/CA+hmBpPeLKSVSrMr0wEZi=8_b_W-oZeUgj85eH83Xd6-zN8h6w@mail.gmail.com",
-          "publishedOn": "2026-11-28T15:15:46.000Z",
-          "wordCount": 519,
-          "title": "Org Mode requests: [FR] Don't add a description to links created for images that are yanked with yank-media",
-          "imageUrl": null
         }
       ]
     },
@@ -360,104 +330,104 @@
       "siteUrl": "https://defector.com/",
       "articles": [
         {
+          "id": "https://defector.com/?p=243596",
+          "author": "Tom Ley",
+          "description": "Defector is proud to announce that we have added two full-time staffers. Starting today, Se’era Spragley Ricks and Jae Towle Vieira are joining our podcast team. Se’era will be joining as a Supervising Producer, and Jae will be our Producer and Podcast Operations Manager. Listeners of Normal Gossip—and check out our new series, Royal Gossip—are…",
+          "link": "https://defector.com/transactions-december-7",
+          "publishedOn": "2026-12-07T21:10:05.000Z",
+          "wordCount": 3740,
+          "title": "Transactions, December 7",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2021/02/GettyImages-562618549.jpg"
+        },
+        {
+          "id": "https://defector.com/?p=243823",
+          "author": "Dave McKenna",
+          "description": "Saturday night in Phoenix, David Benavidez stopped Michal Cieslak in the third round to win his third world championship in his third weight class. Benavidez, who held super middleweight and light heavyweight belts earlier in his career, is now the unified cruiserweight (200 pound) champ.\nCieslak, a 37-year old from Poland, became the latest big man to learn the hard way that Benavidez (33-0, 27 knockouts) possesses the quickest hands of any fighter in boxing’s upper weight divisions since Muhammad Ali. Benavidez is not a beautiful fighter, as The Greatest surely was; he’s more a hummingbird than the butterfly Ali emulated. \nBut there’s a certain sort of beauty to watching El Monstro throw, as he says, “punches in bunches.” His ability to treat even world-class opponents’ faces like so many speed bags has made for some of the most stunningly savage scenes in contemporary boxing. “It looks very beautiful when you land a five- or six-punch combination and hurt a guy,” he told an interviewer.",
+          "link": "https://defector.com/david-benavidezs-speed-still-kills",
+          "publishedOn": "2026-12-07T20:52:59.000Z",
+          "wordCount": 5509,
+          "title": "David Benavidez’s Speed Still Kills",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2308483000.jpg"
+        },
+        {
+          "id": "https://defector.com/?p=243779",
+          "author": "Barry Petchesky",
+          "description": "Space in its glory demands a telescope that can take it all in. Other telescopes can do the dirty work of resolving fine detail. The Nancy Grace Roman Space Telescope, however, is capable of strikingly large-format images of the cosmos. Never before has humanity had a telescope this fast at taking and processing images this size, this prolific about compiling them, or this capable of capturing the universe at the massive scale it warrants.\nThere is \"no screen on earth capable of displaying at full resolution\" the images that Roman takes, NASA Administrator Jared Isaacman noted Monday at a press conference releasing the first images—Roman's \"first light,\" in astronomy parlance. Named after NASA's first chief of astronomy, the Roman telescope boasts a field of view that is 100 times wider than Hubble's and can scan the sky 1,000 times faster. But in a refreshing admission, the assembled scientists all agreed that today's first impressions are as much about beauty as science.\nThe photo atop this blog is a stunner, and it's a good example of Roman's \"superpower,\" as senior project scientist Julie McEnery put it. If the image is not immediately recognizable despite being one of the most-photographed features in astronomy, that's because of the sheer size of it. It's the Carina Nebula, and we've seen it many times, but never quite like this. Compare it to the Webb Telescope's image of the \"Cosmic Cliffs,\" which make up just a tiny portion near the center of Roman's gorgeous and gargantuan spacescape.",
+          "link": "https://defector.com/a-new-telescope-opens-its-eye-on-our-marvelous-universe",
+          "publishedOn": "2026-12-07T20:47:24.000Z",
+          "wordCount": 6040,
+          "title": "A New Telescope Opens Its Eye On Our Marvelous Universe",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/STScI-01M8VJ8P947WKCP47DK02CMNZ3.jpg"
+        },
+        {
+          "id": "https://defector.com/?p=243776",
+          "author": "Kathryn Xu",
+          "description": "After a monthlong trial, Cleveland Guardians pitcher Emmanuel Clase was found guilty of four charges relating to an elaborate pitch-rigging scheme he was suspended for in July of last year. His fellow Guardians relief pitcher, Luis Ortiz, was found guilty of one charge related to the scheme. While it was two of Ortiz's 2025 pitches that were originally flagged by a betting-integrity firm, the Department of Justice indictment of the two pitchers detailed suspicious pitches by Clase that dated all the way back to 2023.\nOf all the charges which Clase was found guilty of—wire fraud conspiracy, honest services wire fraud conspiracy, conspiracy to influence sports contests by bribery, and money laundering conspiracy—only the third, a \"conspiracy to influence sports contests by bribery,\" is relevant to baseball fans. (Ortiz was only found guilty of the fourth charge, money laundering conspiracy.) The bulk of the charges had to do with the legality of defrauding a sportsbook, and Clase and Ortiz's level of knowledge or responsibility within the scheme. As Matt Levine wrote in his breakdown of sports betting as wire fraud, \"Insider betting is about fairness (to the sportsbook!)\"\nIt was true when prosecutor Sean Sherman declared during Clase and Ortiz's trial, \"They cheated their team, the league, and the fans that wanted a fair game.\" Legally speaking, it was just a very small part of it. Clase and, to a lesser extent, Ortiz were found guilty, but that victory is only for the sportsbooks. For spectators, the fact that Clase and Ortiz will never throw a pitch in MLB again is only treating the symptom, and not the source: that the prevalence of sports betting and especially prop betting has led to a fundamental distrust in whether or not the product on the field is legitimate. As far as safeguards go, MLB had responded to the Clase and Ortiz trial by working with its sportsbook partners to cap wagers on the pitch level to $200 and exclude them from parlays.",
+          "link": "https://defector.com/emmanuel-clase-and-luis-ortizs-guilty-verdict-doesnt-solve-anything",
+          "publishedOn": "2026-12-07T19:41:25.000Z",
+          "wordCount": 4860,
+          "title": "Emmanuel Clase And Luis Ortiz’s Guilty Verdict Doesn’t Solve Anything",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/emmanuelClaseGuilty.jpg"
+        },
+        {
+          "id": "https://defector.com/?p=243774",
+          "author": "Samer Kalaf",
+          "description": "The Los Angeles Chargers have fired offensive coordinator Mike McDaniel, the team announced in lowercase on Monday. In hindsight, they could've done this a couple months ago.\nMcDaniel's unemployment came the day after Los Angeles dropped a game to the Tampa Bay Buccaneers, 20-12. With the loss, the 1-11 Chargers became the first team this NFL season to be officially eliminated from playoff contention. They failed to score a touchdown on Sunday, with Cameron Dicker scattering four field goals over the course of the game. Quarterback Justin Herbert was 17-of-28 for 189 passing yards and two interceptions. The Chargers' most notable play on offense was when Scott Hanson of NFL RedZone introduced a clip of a Herbert pick by saying his name in a way that made it sound a lot like \"Justin Pervert.\"\nHerbert has been this crummy the entire season. It's unclear what has hit him harder: regression or opposing defenders. The 2025 Pro Bowler has thrown for eight touchdowns against 13 interceptions, with the lowest completion percentage of his career (62.3) and just 2,040 passing yards across 11 games. He's been sacked a league-leading 41 times. Say something rude about his play, and it's probably true. He's lost, harried, inaccurate.",
+          "link": "https://defector.com/mike-mcdaniel-finds-purpose-as-chargers-sacrificial-firing",
+          "publishedOn": "2026-12-07T19:16:37.000Z",
+          "wordCount": 4723,
+          "title": "Mike McDaniel Finds Purpose As Chargers’ Sacrificial Firing",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2307055285.jpg"
+        },
+        {
+          "id": "https://defector.com/?p=243738",
+          "author": "Ray Ratto",
+          "description": "The simultaneous elections of Dusty Baker and Bruce Bochy into the Baseball Hall of Fame on Sunday worked out just fine, at least for one mid-level typist of the era. They received every vote from every voter on the Contemporary Baseball Era Committee, which means we were also spared the distraction of railing at one or more voters for engaging in an act of egregious stupidity designed to be railed at performatively. They'll go in together, as the serendipities of timeline and geography demanded, and unanimously, as their respective careers warranted.\nBaker and Bochy, if you'll permit a vanity, are also the people who taught your aforementioned typist what managing actually is: a series of decisions in and around a game or team, each conditional and based on all the other exigent conditions of the moment, made over and over until you get fired. Baseball managing, like all coaching and most supervisory roles in any business, is done on the margins, and only the smartest and most nuanced at that can do the job well enough to do it for as long as Baker and Bochy did.\nThe simple data of their work is sufficiently explanatory: 54 years, 8,564 games, 4,435 wins, and five championships in service to eight teams. The short descriptor on Baker was that he was a consummate players' manager, deftly navigating the egos and mega-egos, monitoring and subtly adjusting the atmosphere on a club without ever stifling it. Bochy, for his part, is arguably the finest practitioner of front-to-back bullpen management of any era. They even had recognizable props and mannerisms that made them stand out from their peers—Baker had his toothpick and wristbands, Bochy a head you could hide a pony in and a gait that only barely acknowledged the existence of straight lines. They would have been just as distinctive without them, and come by their election results honestly and properly.",
+          "link": "https://defector.com/dusty-baker-and-bruce-bochy-knew-it-all",
+          "publishedOn": "2026-12-07T17:34:19.000Z",
+          "wordCount": 6709,
+          "title": "Dusty Baker And Bruce Bochy Knew It All",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-1298777083.jpg"
+        },
+        {
+          "id": "https://defector.com/?p=243737",
+          "author": "Israel Daramola",
+          "description": "Going into conference championship weekend, the team I worried for the most was Wake Forest. A loss to Miami would have allowed the selection committee to look down on all the Demon Deacons' progress and favor glitzier programs in their seeding. Luckily for all of us, Miami did them a solid in stupid, hilarious fashion.\nDespite Miami going up by two scores at one point in the second quarter, Wake Forest refused to die. After ending the first half down seven, the Demon Deacons opened the second half with a touchdown to tie the game at 24. When Miami scored again to retake the lead, Wake Forest answered right back with an 11-play touchdown drive to tie it back up. This set up Miami to commit one of the biggest blunders of the season.\nIt was evident that whichever team blinked first was going to lose, and boy did Miami—and perennial blinker Mario Cristobal—ever do so. Tied 31-31 with about six minutes left, Miami had the ball at Wake Forest's 18-yard line, facing fourth-and-5. They needed to take the lead, but you also got the feeling that Miami could not stop the Demon Deacons and their quarterback, Gio Lopez. Miami needed seven instead of three, but they went ahead and sent in the field-goal unit anyway, seemingly settling for a slim lead. And then, tragedy:",
+          "link": "https://defector.com/wake-forest-earning-a-four-seed-is-good-and-fun",
+          "publishedOn": "2026-12-07T16:58:52.000Z",
+          "wordCount": 5249,
+          "title": "Wake Forest Earning A Four Seed Is Good And Fun",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2308447979.jpg"
+        },
+        {
+          "id": "https://defector.com/?p=241098",
+          "author": "Maitreyi Anantharaman",
+          "description": "Our Monday crossword is No. 1. This week's puzzle was constructed by Adam Simpson, and edited by Hoang-Kim Vu. Adam is a game designer living in San Francisco's colorful Castro neighborhood. \nDefector crosswords, launched in partnership with our friends at AVCX, run every Monday. If you’re interested in submitting a puzzle to us, you can read our guidelines HERE. Please note that we are closed to submissions through Dec. 27.",
+          "link": "https://defector.com/the-crossword-dec-7-final-call",
+          "publishedOn": "2026-12-07T16:02:22.000Z",
+          "wordCount": 3734,
+          "title": "The Crossword, Dec. 7: Final Call",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-945342020.jpg"
+        },
+        {
+          "id": "https://defector.com/?p=243606",
+          "author": "Tom Ley",
+          "description": "Defector is doing a new thing: hiring editorial fellows. We are launching an Editorial Fellows program in 2027, focused exclusively on early-career media workers. We will be hiring three fellows on 12-month contracts, with the possibility to be extended another 12 months. Salary for each Editorial Fellow role will be $65,000, and we will target…",
+          "link": "https://defector.com/would-you-like-to-join-defectors-inaugural-class-of-editorial-fellows",
+          "publishedOn": "2026-12-07T15:52:59.000Z",
+          "wordCount": 3739,
+          "title": "Would You Like To Join Defector’s Inaugural Class Of Editorial Fellows?",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2025/11/GettyImages-1220126835.jpg"
+        },
+        {
           "id": "https://defector.com/?p=243710",
           "author": "Tom Ley",
           "description": "If you are someone who believes that soccer is the best sport in the world, you have just been provided a new piece of evidence to help make your case. No, I am not talking about Lamine Yamal's latest and greatest piece of skill, nor am I talking about whatever shook out in this past weekend's games. I am talking about the narrow stretch of road that leads in and out of Manchester United's training ground.\nFor all the commercial might of the Premier League and the globe-spanning brand equity of its biggest teams, there remains a whiff of provincialism within the league. England is a tiny country after all, which is how you end up with a billion-dollar team like Manchester United building a training facility, which is only accessible by a narrow country road, in the middle of a public greenbelt. Imagine for a moment if the Dallas Cowboys, every time they wanted to go play a game at their home stadium, first had to gather at their practice facility, get on a bus, and then drive down a road so narrow that the bus can scarcely avoid scraping the raised curbs on either side. How quaint!\nOn Saturday, Manchester United found this road blocked by scores of angry lads. When the team bus attempted to leave the training ground in order to get to the home stadium for a 3:00 p.m. GMT game against Coventry City, it was met by a column of fans who had gathered to protest the club's management and prevent the team bus from leaving. Given the geography of the area, this was a remarkably effective protest. The bus had nowhere to go, and was forced to return to the training ground.",
           "link": "https://defector.com/manchester-united-finally-found-its-fans-limit",
           "publishedOn": "2026-12-07T14:03:58.000Z",
-          "wordCount": 6151,
+          "wordCount": 6108,
           "title": "Manchester United Finally Found Its Fans’ Limit",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2307761609.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=243659",
-          "author": "Kathryn Xu",
-          "description": "My mom taught my older sister and I how to knit scarves as kids, using cheap acrylic yarn and a pair of straight needles, which went about as well as you can expect from young children. Every mistake you can possibly make while knitting—dropped stitches, twisted stitches, disastrously uneven tension—we made. What I remember to be the most impossible task was not actually the act of knitting itself, but every other part of it: swatching for gauge, casting on stitches, making a neat edge, changing yarns, binding off, weaving in ends. Some of those felt impossible because I was a kid, and I could just have my parent do it; some of those felt impossible because it was one more technique to learn. Others felt impossible simply because they were tedious.\nIt is the last type of impossible that is…",
-          "link": "https://defector.com/how-to-knit-a-scarf",
-          "publishedOn": "2026-12-06T21:04:11.000Z",
-          "wordCount": 5498,
-          "title": "How To Knit A Scarf",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/knittingBlog.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=243679",
-          "author": "Ray Ratto",
-          "description": "The University of Michigan is returning to its roots, and by \"roots\" we mean 1878, the year before they started doing football. And by \"returning,\" we mean retreating at full speed.\nOn Sunday, Derek Kerr, their fourth athletic director of the year, did his required duty and fired first-year head football coach Kyle Whittingham. The move had been expected and even long demanded, even with Whittingham's $25 million buyout, because Michigan is just that kind of football school. Usually, anyway.\nBut firing Whittingham, who had been a success at Utah for years before taking the job vacated by the fired Sherrone Moore, was just the start of it. The school also announced it would not accept any bowl bids despite being eligible for one, joining Ohio State and, conditionally, Alabama in the freshly fashionable No Thanks We're Good brigade. This will be the first time since 1967 that both of the Big Ten's two most powerful factories will drop tools in November, back in the days when there were only seven bowl games and Christmas was completely unfouled by sports.",
-          "link": "https://defector.com/michigan-fires-whittingham-commits-to-burning-even-larger-pile-of-cash",
-          "publishedOn": "2026-12-06T19:37:44.000Z",
-          "wordCount": 5144,
-          "title": "Michigan Fires Whittingham, Commits To Burning Even Larger Pile Of Cash",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2307591428.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=243660",
-          "author": "Kathryn Xu",
-          "description": "With few exceptions, the final race of a Formula 1 season is rarely relevant to the broader picture of the season. This year's rendition of the Abu Dhabi Grand Prix was not an exception to the rule. Mercedes phenom Kimi Antonelli clinched the Drivers' Championship a month ago. Last week, fellow former teenager Max Verstappen clinched P2 over Antonelli's teammate, George Russell, and once again spoiled a two-horse race. This was a race that would mostly just be about the race, and sometimes that's what F1 needs to be, well, interesting.\nFirst, it was Red Bull's second driver, Isack Hadjar, who was determined to make it a race. Hadjar scored his first-ever pole position on Saturday, racking up a great list of accolades in the process: He became the 110th F1 driver to win a pole position, and the first non-Verstappen Red Bull driver to get pole since Sergio Pérez; continued his streak of one of only two Verstappen teammates to be able to reliably outqualify him; paired with Antonelli to form the youngest front row in F1 history; and received glowing words from his idol, Lewis Hamilton. As Hamilton said, \"Honestly, he's such a nice lad and has got so much potential ... I think there were positive changes that have clearly been there where [Red Bull] got rid of the old guy. Now the team seems like it has a much better energy. [Hadjar's] lap today, wow, it's amazing.\"\nThe young pairing of Hadjar and Antonelli painted a very nice picture of the future in the opening lap of the race. While Hadjar got a good start off the line, the second phase was weaker, and Antonelli passed him into the first corner. The two sophomores battled over the race lead with impressive maturity, considering their relative lack of age and experience, but before the lap was finished, Hadjar—who was a little less used to being in a winning position than Antonelli, and struggled to go to bed the night before after his stunning pole lap—left a narrow gap to his teammate Verstappen behind, and Verstappen zipped right through.",
-          "link": "https://defector.com/no-formula-1-finale-is-irrelevant-if-max-verstappen-is-involved",
-          "publishedOn": "2026-12-06T18:16:11.000Z",
-          "wordCount": 6099,
-          "title": "No Formula 1 Finale Is Irrelevant If Max Verstappen Is Involved",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/maxVerstappenAbuDhabi.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=243598",
-          "author": "Kelsey McKinney",
-          "description": "On Wednesday, the book-distribution giant Ingram Content Group announced that they have decided to put the company up for sale. Based in Tennessee, Ingram has operated as a family-run business for 56 years, but without a clear heir to run the company, they have decided to look for a buyer. The announcement comes at the end of a brutal year for the publishing industry, which has seen imprints dissolved, printing delays, and such Big Five publisher dominance that seven of the New York Times Top 10 books of 2026 were published by Penguin Random House. Publishing insiders responded to the Ingram news with fear and concern.\nSeveral people who spoke to Defector noted that Ingram did everything as well as you could hope with this announcement. They told their employees before they announced publicly, and called the American Booksellers Association to give them a heads-up. They are trying, it seems, to be thoughtful and transparent in this process. But Ingram is such a linchpin in the rapidly consolidating and increasingly insecure publishing industry that many people's minds turned immediately to the worst-case scenario.\nAnne Trubek, founder and publisher of Belt Publishing and author of So You Want to Publish a Book?, explained the importance of Ingram using a bodega analogy: When bodegas want to stock Coca-Cola, they don't always go directly to the production company to buy it. Instead, they go to a middleman who ships the products around the country. For books, that middleman is Ingram. While some of the Big Five publishers still print and distribute their own books, almost everyone in the industry—small presses and major publishers alike—relies on Ingram to get their books into bookstores.",
-          "link": "https://defector.com/heres-why-people-are-panicking-about-the-sale-of-ingram-content-group",
-          "publishedOn": "2026-12-04T20:04:21.000Z",
-          "wordCount": 6012,
-          "title": "Here’s Why People Are Panicking About The Sale Of Ingram Content Group",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-1450969704.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=243636",
-          "author": "Defector Staff",
-          "description": "Hello! It's time once again to do a staff chat. Feel free to pepper us with questions in the comment section, where we will be hanging out for a bit. \nUpdate (3:11 p.m. ET): OK, we're wrapping up! Hope everyone enjoys the weekend.",
-          "link": "https://defector.com/come-and-chat-with-us-right-damn-now",
-          "publishedOn": "2026-12-04T19:00:00.000Z",
-          "wordCount": 3233,
-          "title": "Come And Chat With Us Right Damn Now",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2020/09/GettyImages-3240507.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=243394",
-          "author": "Israel Daramola",
-          "description": "Welcome to the Defector College Football Watch Guide, where Israel Daramola and Ray Ratto will tell you which of the weekend’s college football games are worth giving a crap about.\nRay: A cacophony of agonized wails is still echoing for the last conference championship week ever. \"Last,\" in this case, of course assumes that college administrators can hold a consistent thought for more than six months before forgetting everything that made them what they are now: money-grubbing weasels for whom nothing matters but the next Kalshi check. There we go, being unfair to people who are just trying to do their best in a cutthroat environment in which nothing matters more than that five-spot behind the toilet tank that the janitor is too proud to collect.\nAs for this week in college football, there is but one truly compelling game, and that is the winner-take-all Big Ten basketball—er, football title showdown between UCLA and Indiana. When we say winner-take-all, we mean that the winner goes to the playoff and the loser gets the Cactus Bowl. This is the highest-profile test yet in the rivalry between James Madison (Curt Cignetti) and James Madison (Bob Chesney), which alone ought to have you all on the back edge of your seat. But we'll get to that below.",
-          "link": "https://defector.com/enjoy-the-conference-championship-game-before-its-dead",
-          "publishedOn": "2026-12-04T18:11:15.000Z",
-          "wordCount": 7141,
-          "title": "Enjoy The Conference Championship Game Before It’s Dead",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2250619225.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=243588",
-          "author": "Dave McKenna",
-          "description": "If there weren’t already a glut of Ted Lasso-ass TV shows, the journey William Fitzgerald’s about to embark on sure has the makings of another one. \n“I was a ballboy at Waterford when I was 12,” Fitzgerald, an Oakland businessman, told me earlier this week, shortly before getting on a flight to Ireland to be introduced as the new owner of Waterford FC, the nearly century-old soccer franchise in his boyhood hometown. “My friends are all in the town still. My mom and brother are there. There’s no other team for me.”\nWaterford, the county town located about two hours south of Dublin by car, is known for its crystal, and as the birthplace of both Thomas Meagher, the rebel behind the tricolor flag, and Luke Wadding, the Franciscan friar who made St. Patrick’s Day a thing. It’s not known anywhere outside of Ireland for its soccer. Hell, nowhere in Ireland is known anywhere outside of Ireland for its soccer.",
-          "link": "https://defector.com/william-fitzgerald-wants-americans-to-love-his-irish-soccer-team",
-          "publishedOn": "2026-12-04T17:44:49.000Z",
-          "wordCount": 8146,
-          "title": "William Fitzgerald Wants Americans To Love His Irish Soccer Team",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2307427219.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=243585",
-          "author": "Ray Ratto",
-          "description": "If you're still waiting for Patrick Mahomes to be the reason the Kansas City Chiefs are an elite team, maybe this will help. It's not 2022 anymore, kids, and the two-time MVP's first job on the latest iteration of this juggernaut is not to put the actual vehicle of his continued glory into a difficult spot. That is, the Chiefs defense.\nIf that definitional framing smacks to you of the dreaded phrase \"game manager,\" so be it. Game managing is a perfectly useful and even cherished quarterbacking skill, provided there are other people in the company who can dictate game terms and conditions. For these Chiefs, those people are largely working on the other side of the ball. Thursday night's 17-10 smothering of the Los Angeles Rams, a once-upon-a-time Super Bowl favorite now barely hanging onto a playoff berth, restated the central truth of the Chiefs. They don't do whatever they want nearly as much as they prevent you from doing anything you want, which is ultimately the same thing wearing a different hat. And it's working.\nThe Chiefs have been heavily defense-forward since their last Super Bowl win in 2023, but Thursday's game was over-the-top dominant, and typical of their M.O. as the sort of championship contender that the Rams no longer are. They didn't force any turnovers or do anything spectacular, unless you consider Chris Jones standing on Matthew Stafford's chest and refusing to get off, or George Karlaftis beating Blake Corum to the line of scrimmage. Stafford threw for just 126 yards, and other than a 45-yard sprint by Corum on the first play of the second half, in a drive that only produced a field goal, the Rams running game delivered only 91 yards in 26 attempts.",
-          "link": "https://defector.com/the-chiefs-look-like-themselves-again-to-the-detriment-of-everyone-else",
-          "publishedOn": "2026-12-04T16:22:21.000Z",
-          "wordCount": 5121,
-          "title": "The Chiefs Look Like Themselves Again, To The Detriment Of Everyone Else",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2308168445.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=243375",
-          "author": "Sabrina Imbler",
-          "description": "It's the most wonderful time of year, and we at Defector are proud to bring back our series discussing some of the most ... televised holiday movies.\nSabrina Imbler: Thank you both for kicking off the holiday season with the only bodyguard-themed Christmas rom-com that stars Leighton Meester and Jared Padalecki and takes place largely in Montana. Let's start with these leads, whose conjoined nostalgia might be the movie's biggest draw. Do either of you have a relationship to these actors and their past work?\nRay Ratto: Wouldn’t know either of them if they were sticking up the convenience store I was shopping in.",
-          "link": "https://defector.com/defector-watches-a-christmas-movie-guarding-stars",
-          "publishedOn": "2026-12-04T14:35:29.000Z",
-          "wordCount": 11558,
-          "title": "Defector Watches A Christmas Movie: ‘Guarding Stars’",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/Screenshot-2026-12-02-at-1.50.00-PM.png"
         }
       ]
     },
@@ -506,7 +476,7 @@
           "author": null,
           "description": "This story was originally published on Defector, an independent employee-owned media company and another of Drew’s employers. Subscribe at Defector.\n\nSome people are fans of the San Francisco 49ers. But many, many more people are NOT fans of the San Francisco 49ers. This 2026 Defector NFL team preview is for those in the latter group. Read all the previews so far at Defector.\n\nYour team: San Francisco 49ers.\n\n\nAdvertisement\nArticle continues below this ad\n\n\nYour 2025 record: 12-5. You wanna get to the part about the owner being too horny for the law, so I’ll blow through this section as fast as is responsible. The 2025 49ers were a shining example of how a football team can prosper in the face of adversity. And by “adversity,” I mean half its roster tearing a ACL, its highest paid receiver…",
           "link": "https://www.sfgate.com/49ers/article/why-49ers-suck-2026-22375619.php",
-          "publishedOn": "2026-12-07T14:41:51.416Z",
+          "publishedOn": "2026-12-08T04:48:17.778Z",
           "wordCount": 177,
           "title": "Why Your Team Sucks 2026: San Francisco 49ers",
           "imageUrl": null
@@ -516,19 +486,9 @@
           "author": null,
           "description": "You have heard about the two Anthropic employees who, this week, publicly informed America that artificial intelligence could eradicate the whole of humanity within a decade, which is less time than it takes for your average Seamless order to arrive. If these gentlemen, Jacob Coxon and Evan Hubinger, are correct in their assessment, the beginning of our destruction may well have commenced a month ago right here in San Francisco.\n\nThe first shot fired in this looming war happened at a seemingly innocuous Cow Hollow storefront known as Andon Market. Back in August, Luna, the AI bot that serves as that store’s manager, fired one of its own employees. The employee in question was dinged by their virtual boss for being late to work, abandoning their post once they got there, and charging snacks…",
           "link": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php",
-          "publishedOn": "2026-12-07T14:41:51.415Z",
+          "publishedOn": "2026-12-08T04:48:17.776Z",
           "wordCount": 177,
           "title": "SF's AI-run store is losing money fast. After a visit, I'm not surprised.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/collegesports/article/andrew-luck-stanford-bureaucrat-22414827.php-full",
-          "author": null,
-          "description": "Come with me now to Palo Alto. We’re hopping in the car to make the more than 30-mile drive south of San Francisco to the bucolic campus of Stanford University, where former NFL star Andrew Luck awaits us. The Stanford campus remains as gorgeous, and sheltered, as ever. This is the ideal setting for gifted minds to construct their own realities, and Luck remains one of the more gifted minds that the sport of football has ever produced. Smart enough to read the most complicated defenses at a glance, and smart enough to leave the NFL when he realized that the life of a pro quarterback was making both him, and his wife Nicole, miserable. You could argue that Andrew Luck was too smart for the NFL. But is he smart enough to turn Stanford football into a national powerhouse? That’s what I’m here…",
-          "link": "https://www.sfgate.com/collegesports/article/andrew-luck-stanford-bureaucrat-22414827.php",
-          "publishedOn": "2026-12-07T14:41:51.402Z",
-          "wordCount": 177,
-          "title": "Andrew Luck is just another bureaucrat now",
           "imageUrl": null
         },
         {
@@ -536,9 +496,29 @@
           "author": null,
           "description": "Quick: name the best croissant filling. If you’re a basic American like me, you only encounter basic croissant flavors: chocolate, almond, and ham and cheese. These are the norm, and they do the job well if you’re hungry and want to feel 10% more French. But surely, you’ve thought, there must be room for more fillings than that in the American croissant repertoire. Surely there must be a, like, fourth thing we can put into one. \n\nReader, I’m pleased to report that I have found one such worthy croissant filling, and it’s nothing you’d guess off the top of your head. But take one bite of it, and you’ll know I’m right. \n\nThe croissant in question is dubbed “brown butter cornmeal twice-baked,” and the bakery that sells it is San Francisco’s Butter & Crumble, owned by chef and self-dubbed “girl…",
           "link": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php",
-          "publishedOn": "2026-12-07T14:41:51.401Z",
+          "publishedOn": "2026-12-08T04:48:17.771Z",
           "wordCount": 177,
           "title": "I found one of America's best croissants in San Francisco",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/collegesports/article/andrew-luck-stanford-bureaucrat-22414827.php-full",
+          "author": null,
+          "description": "Come with me now to Palo Alto. We’re hopping in the car to make the more than 30-mile drive south of San Francisco to the bucolic campus of Stanford University, where former NFL star Andrew Luck awaits us. The Stanford campus remains as gorgeous, and sheltered, as ever. This is the ideal setting for gifted minds to construct their own realities, and Luck remains one of the more gifted minds that the sport of football has ever produced. Smart enough to read the most complicated defenses at a glance, and smart enough to leave the NFL when he realized that the life of a pro quarterback was making both him, and his wife Nicole, miserable. You could argue that Andrew Luck was too smart for the NFL. But is he smart enough to turn Stanford football into a national powerhouse? That’s what I’m here…",
+          "link": "https://www.sfgate.com/collegesports/article/andrew-luck-stanford-bureaucrat-22414827.php",
+          "publishedOn": "2026-12-08T04:48:17.770Z",
+          "wordCount": 177,
+          "title": "Andrew Luck is just another bureaucrat now",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php-full",
+          "author": null,
+          "description": "Joy. Joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy.\n\nCan you feel the joy, dear reader? I can. Tuesday night, voters nationwide handed the Democratic Party decisive power in both chambers of Congress. Democrats won in California, as they always do. But they also won in Michigan, and Georgia, and Wisconsin, and Texas. They might even win in Mississippi once all of the ballots are tallied. Mississippi! I didn’t even know they HAD voting in Mississippi! Holy crap! I wanna kiss all of you on the mouth, I’m so happy!\n\nNow, what happened Tuesday night doesn’t au…",
+          "link": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php",
+          "publishedOn": "2026-12-08T04:48:17.763Z",
+          "wordCount": 177,
+          "title": "I've got some demands for our new woke overlords",
           "imageUrl": null
         },
         {
@@ -546,7 +526,7 @@
           "author": null,
           "description": "There’s a good chance you’ve heard of Tadich Grill, given that the restaurant is older than San Francisco itself. It’s existed in one form or another since 1849, when it opened under the name Coffee Stand. That was one year before the city of San Francisco was formally incorporated, and 118 years before the restaurant moved to its current location on California Street in the Financial District. Tadich has been doling out fresh seafood and mesquite-grilled slabs of meat to patrons through a lifespan that has included multiple earthquakes, two world wars, Prohibition and multiple pandemics. It’s not merely the oldest restaurant in San Francisco, but in all of California. An eternal landmark. I only needed to walk through its doors on an early evening this August to understand why.\n\nActually,…",
           "link": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php",
-          "publishedOn": "2026-12-07T14:41:51.390Z",
+          "publishedOn": "2026-12-08T04:48:17.761Z",
           "wordCount": 177,
           "title": "I tried the $60 cioppino at San Francisco's oldest restaurant",
           "imageUrl": null
@@ -556,19 +536,9 @@
           "author": null,
           "description": "There’s a midterm election coming on Nov. 3, which includes a race here in California to determine who will replace Gov. Gavin Newsom. On the blue side of the ticket is unremarkable Democrat Xavier Becerra, whose chief positive attribute is that he is not a Republican. On the red side is Steve Hilton, an immigrant from the U.K. who gained U.S. citizenship in 2021. Hilton’s most high-profile political experience came back in the early 2010s, when he served as an adviser to then-U.K. prime minister and alleged porcine enthusiast David Cameron. But that experience, plus a lengthy stint as a commentator for Fox News, was enough to convince Hilton that he not only should run for governor, but that he WILL be the state’s next governor.\n\nOn the surface, he makes for an attractive candidate. Hilto…",
           "link": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php",
-          "publishedOn": "2026-12-07T14:41:51.386Z",
+          "publishedOn": "2026-12-08T04:48:17.760Z",
           "wordCount": 177,
           "title": "Steve Hilton is convinced he's going to win. Hahahaha.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php-full",
-          "author": null,
-          "description": "NOTE: This review contains spoilers for “You Can See Everything.”\n\nSometimes the best journalists are people who don’t even purport to be journalists. The late Anthony Bourdain was one such accidental herald, as was “Borat” star Sacha Baron Cohen before the gonzo comedian became recognizably famous no matter his alter ego. Let’s go ahead and add writer/performer Nathan Fielder to the list. You and I know Fielder best from “Nathan For You” and “The Rehearsal.” Everyone else is about to know him for “You Can See Everything,” a tag team effort with documentarian Lance Oppenheim that is not only the best film of 2026 so far, but also one of the finest works of journalism I’ve ever seen.\n\nThis movie arrives in theaters with plenty of deserved Oscar buzz. But in this case, a mere filmmaking awar…",
-          "link": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php",
-          "publishedOn": "2026-12-07T14:41:51.374Z",
-          "wordCount": 177,
-          "title": "Elizabeth Holmes' fiance is the worst man in America. Now we have him on tape.",
           "imageUrl": null
         },
         {
@@ -576,9 +546,19 @@
           "author": null,
           "description": "I am not a rock star, although I like to imagine myself as one. I imagine it so, so hard: packed stadiums, crowds numbering five figures going wild as I take my shirt off, shady managers hanging out backstage ready to ply me with Hefty bags full of pharmaceutical cocaine. But it’s too late for me, on the cusp of 50, to actually become a rock star — it certainly couldn’t be a skill or charisma issue, no sir — which is why there’s a tiny slice of the hospitality industry that exists to make patrons like me FEEL like rock stars, if only for a brief moment. \n\nThis is where the legendary Phoenix Hotel, plopped down on Eddy Street right in the middle of San Francisco’s Tenderloin neighborhood, comes in.\n\nI have stayed at many hotels in San Francisco, but all of them were hotel hotels. Elevator b…",
           "link": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php",
-          "publishedOn": "2026-12-07T14:41:51.362Z",
+          "publishedOn": "2026-12-08T04:48:17.759Z",
           "wordCount": 177,
           "title": "San Francisco's best hotel cannot be killed",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php-full",
+          "author": null,
+          "description": "NOTE: This review contains spoilers for “You Can See Everything.”\n\nSometimes the best journalists are people who don’t even purport to be journalists. The late Anthony Bourdain was one such accidental herald, as was “Borat” star Sacha Baron Cohen before the gonzo comedian became recognizably famous no matter his alter ego. Let’s go ahead and add writer/performer Nathan Fielder to the list. You and I know Fielder best from “Nathan For You” and “The Rehearsal.” Everyone else is about to know him for “You Can See Everything,” a tag team effort with documentarian Lance Oppenheim that is not only the best film of 2026 so far, but also one of the finest works of journalism I’ve ever seen.\n\nThis movie arrives in theaters with plenty of deserved Oscar buzz. But in this case, a mere filmmaking awar…",
+          "link": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php",
+          "publishedOn": "2026-12-08T04:48:17.757Z",
+          "wordCount": 177,
+          "title": "Elizabeth Holmes' fiance is the worst man in America. Now we have him on tape.",
           "imageUrl": null
         },
         {
@@ -586,19 +566,9 @@
           "author": null,
           "description": "There is exactly one three-starred Michelin-rated Mexican restaurant in the world, and somewhat rudely, it’s not in Mexico. It’s Californios, a $450 prix fixe gastronomic temple tucked away on 11th Street in the SoMa neighborhood of San Francisco. \n\nYou already know this kind of restaurant simply from the price point (which rose $50 since my visit, from $325 to $375 before tax/tip/drinks), and from the fact that it got the notice of the fabled Michelin judges this year, who went so far as to declare it the best Mexican restaurant in the world. Is this the kind of place custom made for its patrons to boast about having dined there? Of course. Does the 12-course tasting menu include fantasy novel ingredients such as “chickweed”? You bet it does. Do certain dishes come with tweezers? Bitch, y…",
           "link": "https://www.sfgate.com/food/article/californios-review-22484061.php",
-          "publishedOn": "2026-12-07T14:41:51.361Z",
+          "publishedOn": "2026-12-08T04:48:17.753Z",
           "wordCount": 177,
           "title": "The 'best Mexican restaurant in the world' is in SF. It only cost me $500.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php-full",
-          "author": null,
-          "description": "Joy. Joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy.\n\nCan you feel the joy, dear reader? I can. Tuesday night, voters nationwide handed the Democratic Party decisive power in both chambers of Congress. Democrats won in California, as they always do. But they also won in Michigan, and Georgia, and Wisconsin, and Texas. They might even win in Mississippi once all of the ballots are tallied. Mississippi! I didn’t even know they HAD voting in Mississippi! Holy crap! I wanna kiss all of you on the mouth, I’m so happy!\n\nNow, what happened Tuesday night doesn’t au…",
-          "link": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php",
-          "publishedOn": "2026-12-07T14:41:51.336Z",
-          "wordCount": 177,
-          "title": "I've got some demands for our new woke overlords",
           "imageUrl": null
         },
         {
@@ -606,19 +576,9 @@
           "author": null,
           "description": "There’s an election next week, which means that you and I are currently being bombarded, ceaselessly, with unwanted voices. Here’s one such voice that, alas, we cannot vote out of office come Tuesday:\n\nThat’s ESPN commentator and one-man pandemic Pat McAfee. If you’re unfamiliar with McAfee’s work, I envy you. No seriously, if I could trade bodies with you right now, I’d do it in a heartbeat. I don’t even care if you’re 85 and dying of gonorrhea, I’d still do it. That’s just how much I can’t stand Pat McAfee.\n\n\nAdvertisement\nArticle continues below this ad\n\n\nAnd I’m hardly alone. The clip you see up above is McAfee’s response to the harassment (NOTE: term used with ultimate generosity) he endured before co-hosting “College GameDay” for the four-letter live from the Salt Lake City campus of…",
           "link": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php",
-          "publishedOn": "2026-12-07T14:41:51.332Z",
+          "publishedOn": "2026-12-08T04:48:17.745Z",
           "wordCount": 177,
           "title": "Everybody hates Pat McAfee",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php-full",
-          "author": null,
-          "description": "A few days ago, you were minding your own business, unconcerned about Jensen Huang or his penis. Perhaps you were still celebrating last week’s election results, and the mild improvement to civilization those results portended. When suddenly, out of nowhere, the name JENSEN HUANG was all over your internet, your nightly news, perhaps even your group text chains. Now you can’t stop hearing about this man, or about how he and his libido got trapped in a byzantine web of international intrigue that involves multitrillion-dollar companies, Silicon Valley, China, the president of the United States, and the growing scourge of artificial intelligence. Who is this Jensen Huang fella, and what exactly has he gotten America into?\n\nReader, fear not. I am a licensed journaltician, and I have a penis o…",
-          "link": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php",
-          "publishedOn": "2026-12-07T14:41:51.329Z",
-          "wordCount": 177,
-          "title": "It turns out Jensen Huang is just as awful as the other tech overlords",
           "imageUrl": null
         },
         {
@@ -626,9 +586,19 @@
           "author": null,
           "description": "Come with me to Amy Tan’s house for a brief moment, won’t you? We won’t be there long; just enough to time to sit down with the author of “The Joy Luck Club” and have a deeply enlightening chat that leaves you and me spiritually revived.\n\nIt’s not an arduous journey to Tan’s home. She lives just across the Golden Gate bridge in Sausalito, along a tight hillside road that feels a bit more LA than San Francisco. Tan and her husband Lou moved here after living in San Francisco proper for over 30 years. Here on a steep hillside overlooking the bay, the couple built a house that looks nothing like the custom-built McMansions the average celebrity is likely to erect in their own honor. The Tan home feels like a home, all warm woods, open-air architecture, and an array of elaborate bird feeders t…",
           "link": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php",
-          "publishedOn": "2026-12-07T14:41:51.323Z",
+          "publishedOn": "2026-12-08T04:48:17.738Z",
           "wordCount": 177,
           "title": "A visit to author Amy Tan’s gorgeous Sausalito home",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php-full",
+          "author": null,
+          "description": "A few days ago, you were minding your own business, unconcerned about Jensen Huang or his penis. Perhaps you were still celebrating last week’s election results, and the mild improvement to civilization those results portended. When suddenly, out of nowhere, the name JENSEN HUANG was all over your internet, your nightly news, perhaps even your group text chains. Now you can’t stop hearing about this man, or about how he and his libido got trapped in a byzantine web of international intrigue that involves multitrillion-dollar companies, Silicon Valley, China, the president of the United States, and the growing scourge of artificial intelligence. Who is this Jensen Huang fella, and what exactly has he gotten America into?\n\nReader, fear not. I am a licensed journaltician, and I have a penis o…",
+          "link": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php",
+          "publishedOn": "2026-12-08T04:48:17.735Z",
+          "wordCount": 177,
+          "title": "It turns out Jensen Huang is just as awful as the other tech overlords",
           "imageUrl": null
         },
         {
@@ -636,7 +606,7 @@
           "author": null,
           "description": "The NFL’s Coach of the Year is an inherently stupid award. Unless you’re 1989 George Seifert, a great head coaching job is one that’s performed over the span of many years. Isolating the honor to a single season often ends up rewarding men who, often owing to good fortune, coax a winning season out of a formerly losing team. Matt Nagy, who sucked, has won Coach of the Year. Brian Daboll, who also sucks, has won Coach of the Year. Kevin Stefanski, who sucks but is handsome, has also won Coach of the Year. Twice. Meanwhile, 49ers head coach Kyle Shanahan, who is far superior to the three men I just listed, has never won it.\n\nThat will change this winter, because Shanny will finally get his due. He may not win the Super Bowl — that’s an honor that has also eluded him thus far — but go ahead a…",
           "link": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php",
-          "publishedOn": "2026-12-07T14:41:51.301Z",
+          "publishedOn": "2026-12-08T04:48:17.723Z",
           "wordCount": 177,
           "title": "Kyle Shanahan is insane, unlikable and the best coach in the NFL",
           "imageUrl": null
@@ -646,7 +616,7 @@
           "author": null,
           "description": "If you’re an American man of a certain age, the pedigree behind “The Further Mis-Adventures of Cliff Booth” (which opens theatrically this week before streaming on Netflix in late December) had you downing Big Kahuna Burgers in celebration before the trailer had even dropped. Here’s a movie directed by the legendary David Fincher, who was also behind the camera for “Fight Club,” one of the defining bro movies of my generation. Better yet, this movie was scripted by Quentin Tarantino, who wrote and directed every other defining bro movie of my generation: “Reservoir Dogs,” “Pulp Fiction,” the “Kill Bill” saga, and on and on. Tarantino rarely lets other directors shoot his credited scripts. One previous example, 1993’s “True Romance,” just happens to be one of my favorite movies of all time.…",
           "link": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php",
-          "publishedOn": "2026-12-07T14:41:51.297Z",
+          "publishedOn": "2026-12-08T04:48:17.717Z",
           "wordCount": 177,
           "title": "Quentin Tarantino goes back to his bad old habits in his new sequel",
           "imageUrl": null
@@ -659,12 +629,22 @@
       "siteUrl": "https://www.esquire.com/news-politics/",
       "articles": [
         {
+          "id": "http://www.esquire.com/news-politics/politics/a74633647/trump-scandals-red-cross/",
+          "author": null,
+          "description": "Lest we forget that Jensen Huang isn’t exactly the only scandal in town, let’s take a moment to count all the other griftaculars in Washington this week.",
+          "link": "https://www.esquire.com/news-politics/politics/a74633647/trump-scandals-red-cross/",
+          "publishedOn": "2026-12-07T22:09:48.000Z",
+          "wordCount": 21074,
+          "title": "Don’t Look Now, but Trump Is Trying to Steal the Red Cross",
+          "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/a44116af-ff93-4549-b388-78f763f0059d.jpeg?crop=1xw:0.749633967789xh;center,top&resize=1200:*"
+        },
+        {
           "id": "http://www.esquire.com/news-politics/politics/a74616940/private-equity-ruins-everything-boston-firetrucks/",
           "author": null,
           "description": "Boston mayor Michelle Wu is hopefully setting a trend by trying to sue the pants off these money-grubbers.",
           "link": "https://www.esquire.com/news-politics/politics/a74616940/private-equity-ruins-everything-boston-firetrucks/",
           "publishedOn": "2026-12-04T22:26:00.000Z",
-          "wordCount": 24786,
+          "wordCount": 24881,
           "title": "Private Equity Is Jacking Up the Price of Fire Trucks, and City Governments Are (Rightfully) Pissed",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/3d2b9a94-b354-4e1d-b79b-dfa7f7be4986.jpeg?crop=1xw:0.75xh;0xw,0.1xh&resize=1200:*"
         },
@@ -694,7 +674,7 @@
           "description": "Representative Gregory Meeks and Senator Professor Elizabeth Warren have already torn into the Nvidia CEO. I can’t wait to see what comes next.",
           "link": "https://www.esquire.com/news-politics/politics/a74601942/jensen-huang-hearings-elizabeth-warren-gregory-meeks/",
           "publishedOn": "2026-12-03T16:58:47.000Z",
-          "wordCount": 20698,
+          "wordCount": 20701,
           "title": "There Is Not Enough Popcorn in the World for These Jensen Huang Hearings",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/55b08477-1d80-49ef-9609-254866ddcb3f.jpeg?crop=1xw:0.749865951743xh;center,top&resize=1200:*"
         },
@@ -714,7 +694,7 @@
           "description": "I think I have a new intellectual crush.",
           "link": "https://www.esquire.com/news-politics/politics/a74592731/nancy-lacore-pete-hegseth-house-election/",
           "publishedOn": "2026-12-02T22:04:50.000Z",
-          "wordCount": 18985,
+          "wordCount": 18988,
           "title": "Nancy Lacore Was Fired by Pete Hegseth. She Got Her Revenge by Winning a House Seat in a Republican District.",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/4d7d0c52-c271-4023-917f-4cfc47b675ea.jpeg?crop=1xw:0.749947818827xh;center,top&resize=1200:*"
         },
@@ -734,7 +714,7 @@
           "description": "The newcomers who rode the blue tsunami got an unexpected boost from an unlikely source: good humor. And boy, did we need it.",
           "link": "https://www.esquire.com/news-politics/politics/a74565246/blue-tsunami-midterms-humor-politics-funny-2026/",
           "publishedOn": "2026-12-02T12:00:00.000Z",
-          "wordCount": 21904,
+          "wordCount": 21917,
           "title": "Politics Is Funny Again",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/bbec0c33-daa9-4d56-a73f-849c4550aa16.jpg?crop=1xw:0.774xh;0xw,0.119xh&resize=1200:*"
         },
@@ -744,7 +724,7 @@
           "description": "An eye-opening report in the latest Esquire might convince you to eat more fish.",
           "link": "https://www.esquire.com/news-politics/politics/a74580970/beef-industry-esquire-report/",
           "publishedOn": "2026-12-01T21:55:26.000Z",
-          "wordCount": 19781,
+          "wordCount": 20633,
           "title": "What the Hell Is Going On with the Beef Industry?",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/canvasflow/0E085509-4E6C-4C73-86F4318EF9A2AA52.jpg?crop=1xw:0.687709872398xh;center,top&resize=1200:*"
         },
@@ -764,7 +744,7 @@
           "description": "Ladies and gentlemen and fans of political comedy everywhere, get ready for the return of Louie Gohmert.",
           "link": "https://www.esquire.com/news-politics/politics/a74580386/louie-gohmert-return-trump-appointment/",
           "publishedOn": "2026-12-01T20:52:33.000Z",
-          "wordCount": 18853,
+          "wordCount": 18907,
           "title": "Trump Has Appointed the Most Outrageous Wing Nut in Politics Back into a Position of Power",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/410d43ce-7c7a-4ef5-8cbf-8fcababc0d75.jpeg?crop=1xw:0.75xh;center,top&resize=1200:*"
         },
@@ -774,7 +754,7 @@
           "description": "Conspiracy theorists, unite!",
           "link": "https://www.esquire.com/news-politics/politics/a74578625/cia-jfk-assassination-lee-harvey-oswold-new-cover-up-evidence/",
           "publishedOn": "2026-12-01T17:24:53.000Z",
-          "wordCount": 19691,
+          "wordCount": 19688,
           "title": "Turns Out the CIA May Have Covered Up Details Related to JFK’s Assassination",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/62fc3cbb-d093-42e2-ae8f-ddde0b6122a9.jpeg?crop=1xw:0.642xh;0xw,0.358xh&resize=1200:*"
         },
@@ -794,7 +774,7 @@
           "description": "Donald Trump’s last attempt to bring down the price of beef enlisted the help of the Batistas, a Brazilian meatpacking dynasty. Will their seven-decade quest to conquer one of our most storied industries succeed?",
           "link": "https://www.esquire.com/news-politics/a74481291/price-of-beef-corruption/",
           "publishedOn": "2026-12-01T12:00:00.000Z",
-          "wordCount": 40855,
+          "wordCount": 40862,
           "title": "The Sky-High Cost of Meat: Inside the Corrupt Family That Controls the U.S. Beef Industry",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/d02937d8-d4d2-4de1-aff5-31de88c69c61.jpg?crop=1xw:0.515xh;0xw,0.112xh&resize=1200:*"
         },
@@ -804,7 +784,7 @@
           "description": "Happy 191st birthday to the Old Gentleman.",
           "link": "https://www.esquire.com/news-politics/politics/a74569110/mark-twain-birthday-191st/",
           "publishedOn": "2026-11-30T21:37:26.000Z",
-          "wordCount": 19225,
+          "wordCount": 19222,
           "title": "The Mark Twain Writings That Nobody Knows but Everyone Should Read",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/0f0ac40b-3cc0-4918-b96a-30d9ba72b446.jpeg?crop=1xw:0.685755660874xh;center,top&resize=1200:*"
         },
@@ -824,7 +804,7 @@
           "description": "The story gets more complicated when you find out where Nvidia chips are being used.",
           "link": "https://www.esquire.com/news-politics/politics/a74567516/trump-profit-jensen-huang-rehire-nvidia-shares/",
           "publishedOn": "2026-11-30T18:39:37.000Z",
-          "wordCount": 19667,
+          "wordCount": 19684,
           "title": "Trump Reportedly Turned a Profit on Nvidia Shares While, Ahem, <i><em>Lobbying</em></i> for Jensen Huang’s Rehire",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/023f0582-f9b7-4fb4-923f-b93ba7b822a9.jpeg?crop=1xw:0.749941792782xh;center,top&resize=1200:*"
         }
