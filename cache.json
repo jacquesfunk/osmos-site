@@ -6,6 +6,26 @@
       "siteUrl": "https://baty.net/index.xml",
       "articles": [
         {
+          "id": "https://baty.net/posts/2026/12/internet-friends/",
+          "author": null,
+          "description": "Everyone is linking to the latest xkcd; for good reason.  I thought this panel was funny. Seriously, though, read the whole thing slowly. It's not about what's in that funny panel. It's about much more.\n✍️ Reply by email",
+          "link": "https://baty.net/posts/2026/12/internet-friends/",
+          "publishedOn": "2026-12-16T21:37:14.000Z",
+          "wordCount": 194,
+          "title": "Internet Friends",
+          "imageUrl": "https://baty.net/img/opengraph.jpg"
+        },
+        {
+          "id": "https://baty.net/journal/16Dec26/",
+          "author": null,
+          "description": "It’s for you. Leica M3, Summilux-M 50mm, HP5\nResearching health insurance options for 2027. It ain't pretty. My policy only went up 11% from last year and I feel lucky for some reason. Still, $1,175/month  for a $10,500 deductible policy for just me is painful and it shouldn't be like this.\nI didn't remember if I'd shut down the Framework properly when I \"put it away\", so I plugged it in and booted it up. It was fine. It had been a couple weeks since last updating things, and it's running CachyOS, so I figured I better catch up. As the lines scrolled past in my terminal, I missed Linux a little bit.\n✍️ Reply by email",
+          "link": "https://baty.net/journal/16Dec26/",
+          "publishedOn": "2026-12-16T12:31:42.000Z",
+          "wordCount": 272,
+          "title": "Wednesday, December 16, 2026",
+          "imageUrl": "https://baty.net/img/2026/20261216-rotary-phone.webp"
+        },
+        {
           "id": "https://baty.net/journal/15Dec26/",
           "author": null,
           "description": "Before the snow\nI don't think an AI company should be allowed to use the word \"Sky\" in any product names.\n✍️ Reply by email",
@@ -133,6 +153,16 @@
       "siteUrl": "https://planet.emacslife.com/",
       "articles": [
         {
+          "id": "https://irreal.org/blog/?p=14285",
+          "author": null,
+          "description": "An Emacs 0-day.\n\n\nIt turns out that Emacs will unconditionally execute any Elisp code it finds in an VDHL project file. Yes, yes, I hear you. You don’t use VDHL and maybe even only vaguely know what it’s for. It doesn’t matter. VDHL mode is built in and will autoload when it sees a VDHL file.\n\n\nAs Sean Whitton says in the linked report, such a file could be included in a tarball or git repository having nothing to do with VDHL and Emacs would duly execute the Elisp in it. Fortunately, this is fixed in the upcoming Emacs 31.2 release and in the meantime, Whitton provides a patch if you don’t want to wait for 31.2.\n\n\nAs a practical matter, the Emacs user base is probably too small and too smart to be a worthwhile target for this sort of thing but it takes only one loser with a silly grudge to try to cause some mischief just for the sake of hurting perceived enemies.",
+          "link": "https://irreal.org/blog/?p=14285",
+          "publishedOn": "2026-12-16T15:02:35.000Z",
+          "wordCount": 1406,
+          "title": "Irreal: An Emacs 0-Day",
+          "imageUrl": null
+        },
+        {
           "id": "https://blog.davep.org/2026/12/16/uptimes-el-v3-9.html",
           "author": null,
           "description": "I've just released uptimes.el v3.9.\nThis release\nincludes a small number of third-party contributions that have been made in\nthe past couple or so years, with one of them being fairly important.\nThe issue itself came up some time ago, but the person reporting it wasn't\nsuper clear and I never could get a good explanation from them (that is\nlikely all on me). As I understand it now, in the next major version of\nEmacs, there will be a change to how you can get some time information.\nMeanwhile, Emacs has long since added a function (float-time) that means\nthat we could do away with uptimes-float-time.\nI guess this is all part of the fun of having a bit of code that is, at this\npoint, around 27 years old, and (mostly) still running fine. Like many of my\nolder Emacs packages, uptimes.el started as a quick hack, evolved a\nlittle, and somehow got used by other people and is still used to this day.",
@@ -143,12 +173,22 @@
           "imageUrl": "https://blog.davep.org/static/images/auto_covers/posts-2026-12-2026-12-16-uptimes-el-v3-9.webp"
         },
         {
+          "id": "https://s.conao3.com/blog/2026/3bbd37",
+          "author": null,
+          "description": "I tested richmd-mode.el, my Emacs package that renders Markdown with overlays, on a 4,080-line document.\nInitial activation took 0.26s, yet redrawing after an edit froze Emacs for 2.8s to 9s.\nThree lifecycle traps caused that stall: double-tracking overlays, running initial rendering before registering hooks, and leaving buffer-invisibility-spec altered on teardown.\nBefore the fix, commit 10e3e55 spanned 1,472 lines, passed all 40 cort assertions, and built with 0 byte-compile warnings, yet all three Emacs Lisp pitfalls sat intact in the code.\nconao3/richmd-mode.el: A minor mode that shows Markdown in Emacs the way GitHub renders it\n\nRead the full post on Conao3 Notes",
+          "link": "https://s.conao3.com/blog/2026/3bbd37",
+          "publishedOn": "2026-12-16T05:24:00.000Z",
+          "wordCount": 2561,
+          "title": "Conao3 Notes: 0.26s to Enable, Seconds to Redraw: Quadratic Emacs Overlay Bugs and Minor-Mode Traps",
+          "imageUrl": "https://s.conao3.com/og/blog/2026/3bbd37.png"
+        },
+        {
           "id": "https://s.conao3.com/blog/2026/5aa352",
           "author": null,
           "description": "My 2024 guide, Getting Started with Emacs for 2025 (Japanese), depended on 16 external packages outside language-specific tools.\nEmacs 29 through 31.1 pulled keybinding guides, inline completion preview, EditorConfig, LSP, Tree-sitter mode remapping, and Git package installs into core, so a modern 2026 setup starts from built-in features.\nThis guide tests two minimal configurations on GNU Emacs 31.1: a 31-line built-in init.el with zero external packages, and a 73-line daily setup that adds leaf plus four completion packages.\nSee Seven Fun New Features in Emacs 31 for broader release highlights and Minimal Tree-sitter Setup in Emacs 31 for grammar configuration details.\nemacs-mirror/emacs: Mirror of GNU Emacs\n\nRead the full post on Conao3 Notes",
           "link": "https://s.conao3.com/blog/2026/5aa352",
           "publishedOn": "2026-12-16T01:11:00.000Z",
-          "wordCount": 2123,
+          "wordCount": 2145,
           "title": "Conao3 Notes: Modern Emacs 31 init.el in 2026: Built-ins, leaf, 4 Packages",
           "imageUrl": "https://s.conao3.com/og/blog/2026/5aa352.png"
         },
@@ -163,12 +203,32 @@
           "imageUrl": "https://protesilaos.com/assets/images/brand/protesilaos-logo.png"
         },
         {
+          "id": "https://badore.codeberg.page/2026-12-16_file_changed.html",
+          "author": null,
+          "description": "table.txt has changed since visited or saved.  Save anyway? (yes or no)\n\n\n\nI was sure to be the only one editing that file. And M-x diff-buffer-with-file showed no differences.\n\n\n\nRoot cause: Emacs is more than a thousand times more accurate than OneDrive!\n\n\n\nEmacs remembers the file's modification time (mtime) when you visit or save it, and compares it with the mtime on disk at the nanosecond level. A quick check with stat after saving showed what happens:\n\n\n\nstat -f \"mtime=%Fm ctime=%Fc ino=%i\" file.org\n\n\n\n\nAbout five seconds after each save in Emacs, OneDrive syncs the file and then writes back an mtime that is off by about 100 nanoseconds:\n\n\nEmacs remembers: ...008.941934739\nOn disk: ...008.941934823\n\n\n\nMy guess is that OneDrive stores timestamps as floating-point numbers and loses pre…",
+          "link": "https://badore.codeberg.page/2026-12-16_file_changed.html",
+          "publishedOn": "2026-12-15T23:00:00.000Z",
+          "wordCount": 327,
+          "title": "Badore: OneDrive on macOS messes with timestamps",
+          "imageUrl": null
+        },
+        {
+          "id": "https://blog.fixermark.com/posts/2026/ralph-loops-in-emacs/",
+          "author": null,
+          "description": "Introduction\nContinuing the exploration of what is possible with the current state of AI agents and LLMs (2026-12-15, because this space is moving so fast), I’ve put together a small Ralph looping tool in emacs (on top of Opencode) and attempted to use it to drive a locally-running model on a machine with 16GB of VRAM.\nA “Ralph loop” is the simplest kind of AI “full automation.” In concept, it is simply this: wrap a script around an AI agent that looks like:",
+          "link": "https://blog.fixermark.com/posts/2026/ralph-loops-in-emacs/",
+          "publishedOn": "2026-12-15T17:20:53.000Z",
+          "wordCount": 3846,
+          "title": "Mark Tomczak: Ralph Loops in Emacs and attempting local-model development",
+          "imageUrl": null
+        },
+        {
           "id": "https://irreal.org/blog/?p=14283",
           "author": null,
           "description": "dev@iostream.pl has an excellent post on the various abbreviation/expansion systems built into Emacs. There are three such systems although one of them is superfluous in the sense that it’s subsumed by one of the others.\n\n\nThe first of them, Abbrev mode, is different from the other two in that you have to predefine the target text and its abbreviation. On the other hand, the substitution is automatic. It´s perfect for things like commonly misspelled words—moer → more, for example—or long complicated words or phrases that you type frequently.\n\n\nTh other two methods look at what you’ve already written and try to find a word with the current partial word as a prefix. The simplest of these is Dynamic Abbreviations, Dabbrev. It has a complicated algorithm for where to look but it will check the current buffer in various ways and then other buffers. See Bielewicz’s post for details on the exact algorithm.\n\n\nFinally, there’s Hippie Expand. It will use a sequence of search strategies trying to find the appropriate expansion. One of those strategies is Dabbrev so if you’re using Hippie Expand, you don’t really need Dabbrev.\n\n\nBielewicz covers all this in detail including such esoteric matters as adding subsequent words from the matching text. I found his explanations clearer and more useful than trying to dig through the documentation. Even if you use only Dabbrev, which is always active, it’s worth taking a look at his post. You’re sure to learn a lot.",
           "link": "https://irreal.org/blog/?p=14283",
           "publishedOn": "2026-12-15T15:49:23.000Z",
-          "wordCount": 1491,
+          "wordCount": 1495,
           "title": "Irreal: Abbreviations And Their Expansion",
           "imageUrl": null
         },
@@ -218,7 +278,7 @@
           "description": "EmacsConf 2026. Ramírez has a post that details his answers to the panel’s questions. As many of you know, I don’t have much interest in LLMs as they relate to programming so I find it interesting to hear the opinions of those who have embraced the technology.\n\n\nThe first question asked what would ideal AI software for use with Emacs be like. Ramírez says that he wants his tools to be able to grow with the ever changing AI field. He also says that the approach to them has to be flexible because different people have different needs. Some, for example enjoy writing text with Emacs. Others simply want the writing done with as little effort as possible.\n\n\nThe next question addressed what aspect of AI in Emacs is especially exciting or worrisome. Ramírez really likes that he can use it to exte…",
           "link": "https://irreal.org/blog/?p=14281",
           "publishedOn": "2026-12-14T16:15:47.000Z",
-          "wordCount": 1637,
+          "wordCount": 1633,
           "title": "Irreal: Ramírez On LLMs and AI In Emacs",
           "imageUrl": null
         },
@@ -248,7 +308,7 @@
           "description": "still under active development and has had an update as late as September of this year. It’s certainly true that its day is over and none but the true believers are still using it but it’s nice to know that it’s still there as a viable candidate for Emacs users.\n\n\nIf you’re interested in the history of XEmacs, you can visit the site linked above to find out all about it. It’s mostly an artifact from the past but for those who prefer that time, it’s still available for your use.",
           "link": "https://irreal.org/blog/?p=14279",
           "publishedOn": "2026-12-13T15:52:56.000Z",
-          "wordCount": 1475,
+          "wordCount": 1471,
           "title": "Irreal: XEmacs: Still Among the Living",
           "imageUrl": null
         },
@@ -308,7 +368,7 @@
           "description": "on how to do exactly that. His problem was that he wanted to make a minor change on how the Org mode clocking function reported times on the mode line. The problem was that he had no idea how or where that display was generated. His post is the story of how he discovered these things and implemented the behavior he wanted.\n\n\nHis post has all the code he dealt with and all the steps he went through to reach his desired outcome. If you’re interested in modifying some Emacs behavior, Cash’s post is a good example to go by. He relates all the steps he went through to locate where the display he wanted to change was generated. After that, it was merely a matter of some simple Elisp to get the change he wanted.",
           "link": "https://irreal.org/blog/?p=14277",
           "publishedOn": "2026-12-12T15:32:38.000Z",
-          "wordCount": 1501,
+          "wordCount": 1497,
           "title": "Irreal: The Emacs Extension Process",
           "imageUrl": null
         },
@@ -338,7 +398,7 @@
           "description": "This is a Just the Facts (JTF) post: generated by AI from my own raw material (voice memos, session notes) and a short outline I wrote, then checked by me. What's a JTF?\nClaude Code is my main way of using AI, and I run it inside Emacs with claude-code-ide. It mostly works out of the box, but a few small frustrations piled up over time, and these are the three I finally fixed.\nThe setup\nRunning Claude inside Emacs means it sits right next to everything else I do. Editing, shell work and org work all happen in the same place.\nFixes 1 and 2 are small pieces of elisp. Fix 3 is elisp plus one shell script, claudeassist.\nOne decision first: EAT over vterm\nClaude Code is a terminal app, so Emacs needs a terminal package to run it. I used vterm for a while, then switched to EAT.\nEAT is written en…",
           "link": "https://www.blogbyben.com/2026/12/claude-code-in-emacs-three-frustrations.html",
           "publishedOn": "2026-12-11T19:57:00.000Z",
-          "wordCount": 6347,
+          "wordCount": 6355,
           "title": "Ben Simon: Claude Code in Emacs: Three Frustrations, Three Fixes",
           "imageUrl": null
         },
@@ -348,7 +408,7 @@
           "description": "Romacs is a Rust implementation of the Emacs Lisp runtime, and its author Thanos Apollo's introduction post drew a lot of discussion on Hacker News.\nThe post's title promises \"180x Faster\", and the official benchmarks report up to 181x speedups in syntax parsing and 147x when opening a huge C header.\nIn the HN thread, one comment questioned how these numbers were presented.\nIt pointed out that keep-lines special cases sped up by 1200x pull the mean up to 180x while the median is 2.4x, and that daily use such as file I/O, scrolling, and cursor movement is closer to 1.4x.\nTo see what drives those gaps, I benchmarked Romacs v0.1.2 against GNU Emacs 31.1 on an isolated cloud Linux host.\nEveryday editing operations sit at a median of 1.6x, and native-compiled GNU Emacs (.eln) runs up to 7.5x faster than Romacs on Lisp microbenchmarks.\nThe large speedups concentrate in four GNU Emacs bottlenecks, so I wrote patches for the two fixable in Emacs Lisp and defaults and sent them to bug-gnu-emacs@gnu.org.\nromacs-org/romacs: A Lisp machine in Rust with native agent orchestration.\n\nRead the full post on Conao3 Notes",
           "link": "https://s.conao3.com/blog/2026/60f065",
           "publishedOn": "2026-12-11T16:59:00.000Z",
-          "wordCount": 2396,
+          "wordCount": 2418,
           "title": "Conao3 Notes: Benchmarking Romacs (\"up to 181x\"): Where GNU Emacs (.eln) Is 7.5x Faster, Plus 16.6x and 2x Patches",
           "imageUrl": "https://s.conao3.com/og/blog/2026/60f065.png"
         },
@@ -378,7 +438,7 @@
           "description": "Submitting a new Emacs package to MELPA triggers review round-trips because the required rules span separate documents covering file headers, license lines, symbol prefixes, and function quoting.\nI checked 7,481 packages across MELPA, GNU ELPA, NonGNU ELPA, and GitHub through my package directory Elispore, and 33.1% of MELPA packages and 15.8% of GitHub-only packages pass their applicable required rules.\nThis guide covers the top failure points from those 7,481 packages, a minimal .el template that passes Emacs batch checks, and a two-step verification workflow combining Elispore with melpazoid.\nThe quoted sources for each rule live on the Elispore rule reference page, and the checker source code lives in conao3/ts-elispore.\nconao3/ts-elispore: Find Emacs packages hosted on GitHub\n\nRead the full post on Conao3 Notes",
           "link": "https://s.conao3.com/blog/2026/972250",
           "publishedOn": "2026-12-11T03:33:00.000Z",
-          "wordCount": 2045,
+          "wordCount": 2067,
           "title": "Conao3 Notes: Checklist for Passing MELPA Rules and melpazoid on Your Emacs Package",
           "imageUrl": "https://s.conao3.com/og/blog/2026/972250.png"
         },
@@ -388,7 +448,7 @@
           "description": "very interesting post about Romacs, his implementation of an Emacs version written in Rust that attempts to solve some of Emacs’ architectural problems. Many of those problems are familiar to all of us. Foremost is probably that Emacs is single threaded and therefore subject to freezes when things like garbage collection or fontifying large files kick in.\n\n\nApollo wants an Emacs that can finally realize our dream of “everything in Emacs”. That includes AI agents as first class citizens and addressing the architectural issues that make GNU Emacs slow. Part of this solution is to move more things into Rust from Elisp.\n\n\nAs most you know, I view Emacs as a lisp machine and the C code as the hardware microcode. From that point of view, Apollo’s solution boils down to writing more of the Lisp machine in microcode. Perhaps that unavoidable but it moves more of the processing out of reach of easy modification/extension by users by simply adjusting the Elisp and seems undesirable on philosophical grounds at least.\n\n\nIf nothing else, Romacs shows at path forward for GNU Emacs. I don’t care—at all—if Emacs is written in Rust. I doubt it will make much practical difference. I would, very much, like to be able to browse in Emacs. Some of Apollo’s ideas seems like they might be useful in that effort.\n\n\nIt will be interesting to see if Romacs gains any traction. Even if it doesn’t, it has many good ideas for moving GNU Emacs forward. Take a look at Apollo’s post. It’s thought provoking.",
           "link": "https://irreal.org/blog/?p=14273",
           "publishedOn": "2026-12-10T15:42:38.000Z",
-          "wordCount": 1509,
+          "wordCount": 1505,
           "title": "Irreal: Romacs",
           "imageUrl": null
         },
@@ -438,7 +498,7 @@
           "description": "MIT Technology Review article on Emacs turning 50. I just came across another article on Emacs’ birthday, this one from heise online. As the article points out, when talking about any other piece of 50 year old software, you’d expect it to be living in retirement in some computer history museum. But Emacs is very much alive and thriving. Far from dead, it—along with Vi and its descendants—is one of the two editors of choice among the cognoscenti.\n\n\nAccording to the article, the secret of Emacs’ longevity is its extraordinary extensibility that allows its users to customize it in almost any way they like. That flexibility resulted in such improvements as Org mode and Magit, which although they are now part of Emacs core began life as user written packages.\n\n\nThe article also points out that Emacs played a large role in the free software movement even before the advent of the GNU project. Early on, RMS said that you didn’t have to pay money for Emacs but that its “cost” was that you agreed to give back any improvements you make and that you could give it to anyone else but only under the same terms. It’s easy to see the beginning of the GPL in those stipulations.\n\n\nIt’s another nice article about Emacs’ 50th year and well worth a read.",
           "link": "https://irreal.org/blog/?p=14271",
           "publishedOn": "2026-12-09T15:52:17.000Z",
-          "wordCount": 1480,
+          "wordCount": 1476,
           "title": "Irreal: Another Look At Emacs’ Fiftieth Birthday",
           "imageUrl": null
         },
@@ -478,7 +538,7 @@
           "description": "how and why he uses Emacs. Even though I’ve written about Top before [1, 2], I somehow missed this post that is from 2024. In it, Top recounts his experience as a relatively new Emacs user.\n\n\nHe came from Vim so he decided to use Doom to leverage his Vim muscle memory. His post is very evenhanded. He starts with the cons of learning and using Emacs. Those boil down to having a steep learning curve, occasional hard-to-debug breakage on updates, and—most importantly for experienced users—a poor mobile story.\n\n\nHis pro story is about what you’d expect. First and foremost is the flexibility. You can change whatever behavior you like by simply writing some Elisp. That Elisp is a first class citizen, no different from the Elisp that comes with Emacs. Of course, may people find Lisp a bit strange but, come on, it really isn’t hard to learn. I know a lot of languages and I found Lisp the easiest to learn.\n\n\nNext up is Org Mode. Top is a student so taking notes is one of his major concerns. Org Mode makes that easy and you can export them to a variety of different formats including HTML, PDF, and Docx. Another nice thing about Org is that it makes a light weight literate programming easy.\n\n\nFinally, Top considers the packages he uses and some of his own functions. That’s one of the great things about Emacs: you can add your own functions to provide functionality that Emacs doesn’t offer out of the box.\n\n\nIt’s a nice post to point at when someone asks, “Why would I want to go to the trouble of learning Emacs?”",
           "link": "https://irreal.org/blog/?p=14266",
           "publishedOn": "2026-12-07T15:23:42.000Z",
-          "wordCount": 1544,
+          "wordCount": 1540,
           "title": "Irreal: İsmail Efe Top On Why Use Emacs",
           "imageUrl": null
         },
@@ -510,104 +570,104 @@
       "siteUrl": "https://defector.com/",
       "articles": [
         {
-          "id": "https://defector.com/?p=244809",
-          "author": "Maitreyi Anantharaman",
-          "description": "A sign that the Indiana Fever’s clean house was about to get even cleaner came at the end of November, when The Athletic’s Annie Costabile reported that the Fever had granted head coach Stephanie White permission to interview for the New York Liberty’s head coaching vacancy. The Liberty went in another direction—last week, they announced that former Chicago Sky head coach James Wade will replace the fired Chris DeMarco—which left White and the Fever in an awkward place. On Monday, the Fever announced that White will not return as coach for the 2027 season.\nWhite previously served as head coach of the Fever in 2015 and 2016. She ends her second head coaching stint in Indiana with a 52-36 regular-season record over the last two seasons and one playoff series win, their impressive first-round upset of the Atlanta Dream in 2025, a season for which Caitlin Clark was mostly injured.\nThe Fever lost to the Las Vegas Aces in the first round of the playoffs this past season, a sweep that begat some more sweeping, scrubbing, vacuuming, and mopping of the house. Team president Kelly Krauskopf, a longtime Pacers Sports & Entertainment executive, stepped down from the Fever in late October, a move she said was planned during the 2026 season. Krauskopf took over as Fever team president in 2024 after six seasons with the Pacers and 19 seasons with the Fever before that. General manager Amber Cox was fired hours later.",
-          "link": "https://defector.com/stephanie-white-is-the-latest-fever-employee-out-the-door",
-          "publishedOn": "2026-12-15T22:05:16.000Z",
-          "wordCount": 5835,
-          "title": "Stephanie White Is The Latest Fever Employee Out The Door",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2274780833.jpg"
+          "id": "https://defector.com/?p=245029",
+          "author": "Justin Ellis",
+          "description": "Welcome back to Minor Dilemmas, where a member of Defector's Parents Council will answer your questions on surviving family life. Have a question? Email us at minordilemmas@defector.com.\nThis week, Justin answers a question about what to do about the fat man in the red coat.",
+          "link": "https://defector.com/how-do-i-answer-my-kids-questions-about-santa",
+          "publishedOn": "2026-12-16T21:42:45.000Z",
+          "wordCount": 6536,
+          "title": "How Do I Answer My Kid’s Questions About Santa?",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-1865824612.jpg"
         },
         {
-          "id": "https://defector.com/?p=244851",
-          "author": "Tom Ley",
-          "description": "Former Michigan head football coach Sherrone Moore was fired from his position in December 2025 for having an inappropriate relationship with his executive assistant at the time, Paige Shiver. Shortly after he was fired, Moore drove to Shiver's home, where he screamed at her, threatened her with knives, and threatened to kill himself. Moore was arrested later that day, and eventually pleaded no contest to two misdemeanors. Shiver has today filed a lawsuit against the University of Michigan, alleging that Moore breaking into her home was an inevitable result of the university enabling Moore's abusive and coercive relationship with her.\nShiver's lawsuit lays out a timeline of her employment at Michigan, which began in October 2021 and ended in February 2026. It describes an unprofessional culture within the football program, specifically regarding her relationship with Moore and other superiors. \nAccording to the lawsuit, Shiver accepted an offer in October 2021 from then-head football coach Jim Harbaugh to work as a recruiting intern. When the internship began, Shiver moved into an extra room above the garage at Harbaugh's family home, where she lived until the middle of 2022. Shiver's lawsuit claims that while living there, she was essentially the Harbaugh family's unpaid nanny, performing responsibilities such as cooking meals for the Harbaughs' four children, taking them to and from school, and helping them with their homework. The suit says that Shiver's domestic duties were well known within the football program, and that her direct supervisor acknowledged that Harbaugh's wishes took priority, even when Shiver was being called away from her work duties to care for his children.",
-          "link": "https://defector.com/lawsuit-claims-university-of-michigan-enabled-sherrone-moores-abuse-of-ex-assistant",
-          "publishedOn": "2026-12-15T21:02:04.000Z",
-          "wordCount": 6338,
-          "title": "Lawsuit Claims University Of Michigan Enabled Sherrone Moore’s Abuse Of Ex-Assistant",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2249105890.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=244810",
-          "author": "Samer Kalaf",
-          "description": "The Philadelphia Eagles' chief medical officer has stepped away from his duties while the NFL and NFLPA investigate how the team handled the diagnosis of star quarterback Jalen Hurts's blood clot. Arsh Dhanota, the Eagles' head team physician, has taken \"a personal leave\" from his job, as first reported by Jeff McLane of the Philadelphia Inquirer, who also conveyed that Dhanota's absence was \"related but not limited\" to what happened to Hurts.\nThis all began a couple of months ago, so let's recap. Hurts requested treatment on his calf on Oct. 8, the Thursday after he was kicked with a cleat in the Eagles' Oct. 4 game against the Rams. The next day, the team flew to London for an Oct. 11 game against the Jaguars. Once they were there, the medical staff examined Hurts further, performed an ultrasound, and found a superficial blood clot. The doctors cleared him to play in that game and fly back to Philadelphia. On Oct. 15, the team ruled out Hurts for that weekend's game against the Panthers, and said that the clot had moved. Hurts was diagnosed with deep vein thrombosis and bilateral pulmonary emboli (meaning he had clots in his lungs), and was placed on injured reserve on Oct. 17. After this saga, NFL insider Tom Pelissero reported that Hurts had supposedly stayed awake for \"roughly 36 hours\" before he played on Oct. 11, but Pelissero walked back that report and said Hurts was able to get some sleep before the game.\nThe way the Eagles handled Hurts's injury, and the way the NFL defended that handling, raised some questions. Statements were terse; details were scarce. Why did the Eagles medical staff wait on an ultrasound until after Hurts had flown to London? Who told Pelissero that Hurts hadn't slept for almost 36 hours before playing, and why did they think that was impressive rather than alarming? Dhanota ultimately reports to general manager Howie Roseman; who made the final call there to allow Hurts to play?",
-          "link": "https://defector.com/eagles-team-doctor-takes-leave-amid-jalen-hurts-blood-clot-debacle",
-          "publishedOn": "2026-12-15T17:40:08.000Z",
-          "wordCount": 4541,
-          "title": "Eagles Team Doctor Takes Leave Amid Jalen Hurts Blood-Clot Debacle",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2298125548-e1797353951559.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=243800",
-          "author": "David Roth",
-          "description": "The Friday before last, in a speech at the Reagan National Defense Forum, President Donald Trump referred to the election that happened in November first as if he and his party had won it, which they very much did not, and then as if it hadn't happened yet. This was immediately after he'd spoken about how the furniture industry had returned to North Carolina, \"because we're charging tariffs in reverse.\" It was part of one of the off-script riff sessions that Trump sprinkles into his remarks whenever he gets bored of reading what's on the screen; like most of his late work in that space, it reads more or less like him booping furiously away at a soundboard of \"Trump classics.\" Here's how that looks:\n\"Our country's financial and jobs numbers are the best ever, best ever all because of what I've done, because of our great election on November 3 and because of tariffs, and I guess because of me, because you have to have somebody sell it. If you don't have somebody—if you don't have the right leader—I'll tell you what, we don't win that election November 3, we don't have a country any longer.\" \nYou might have heard about this, because it was covered a little bit in the spaces that cover the \"the president just said some confusing stuff with his eyes 80 percent shut\" beat and inspired a tepid social media burn from a highly online Congressman. But there are enough of these little rolling blackouts where Trump is concerned—they come in different shades and fragrances, from zesty showbiz nonsense to glowering repudiations of load-bearing national principles issued while making some remarks after being named an honorary FBI special agent—that they inevitably start to lose their news value over time. Not because it is not newsworthy when the president says or does something obviously criminal or exceptionally gross or that seems to indicate some sort of urgent neurological event, but because this particular president saying and doing things like that is not remotely new.",
-          "link": "https://defector.com/what-comes-after-the-new-normal",
-          "publishedOn": "2026-12-15T16:49:22.000Z",
-          "wordCount": 7069,
-          "title": "What Comes After The New Normal?",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2307672929.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=244696",
-          "author": "Morgan Leigh Davies",
-          "description": "By any metric, the debut novel Upward Bound, published this spring, has been a success. Jenna Bush Hager selected it for a coveted spot on her Today Show book club. It received rave reviews from veteran critic Ron Charles and in The Guardian. Its author was generously profiled by both The Guardian and The New York Times. The novel was longlisted for the Center for Fiction’s First Novel Prize, and has been picked to compete in 2026’s Tournament of Books. In a cultural environment where most novels fail to receive professional reviews at all, let alone other forms of coverage, Upward Bound has been a triumph. This success has largely been driven by the fact that its author, Woody Brown, is a non-speaking autistic man in his late 20s. \nThe novel’s narrative, a sentimental representation of li…",
-          "link": "https://defector.com/woody-brown-upward-bound-facilitated-communication",
-          "publishedOn": "2026-12-15T16:18:51.000Z",
-          "wordCount": 9926,
-          "title": "Why Does Everyone Want To Believe This Bestselling Book Was Written Using Facilitated Communication?",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/Untitled-design-47.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=244709",
-          "author": "Drew Magary",
-          "description": "Time for your weekly edition of the Defector Funbag. Got something on your mind? Email the Funbag. You can also read Drew over at SFGATE, and buy Drew’s books while you’re at it. Today, we're talking about bad karma, Josh Allen, spaghetti night, and more.\nBefore we get started, a brief programming note: I’m taking the rest of the year off after this week, which means that this is my last Funbag of 2026. But fear not, dear reader. We already have guests lined up to host over the holiday break, so go ahead and send them your deepest, darkest inquiries at the usual email address. Same deal with the Jamboroo. And if you’re asking, “But what about the Williams-Sonoma Hater’s Guide, you lazy sack of shit?” Well, I’m already halfway done with writing that one, so that’ll get pubbed before all is said and done. Until then, Merry Christmas and Happy New Year!\nOK, enough of all that shit. Time for your letters:",
-          "link": "https://defector.com/down-with-literal-big-refs",
-          "publishedOn": "2026-12-15T15:49:37.000Z",
-          "wordCount": 11440,
-          "title": "Down With (Literal) Big Refs",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2307758201.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=244489",
-          "author": "Israel Daramola",
-          "description": "Welcome to the Defector College Football Watch Guide, where Israel Daramola and Ray Ratto will tell you which of the games are worth giving a crap about.\nWith all due respect to the FCS playoffs, and no more than that, we are currently locked in on bowl season—or whatever's left of bowl season in the ever-expanding CFP era. The top tier of bowl games is now just playoff rounds, and what's left are bowls sponsored by second-tier mayonnaise brands and Snoop Dogg, played between seven-win teams in mostly empty stadiums. There was always a lot of that, but despite bowl games being undermined more now than ever, they're still a good time for the discerning college football appreciator, and a chance for teams to make one last thing out of their season. Some school will fight passionately to do the honors on that sacrificial toaster pastry, and it will symbolize a successful season.\nBut not all bowl games are made the same, and there are quite a lot of them. Below, we did you the favor of splitting them into tiers of watchability. You can take our word for it, or you can yell at us about which games should be in which section. It's up to you! The playoff games will get their own blog, but it's not quite time for that yet. This is still bowl season, and while we've got it, we might as well celebrate it—you know, before these are all bracket games in three years.",
-          "link": "https://defector.com/the-good-the-bad-and-the-sickos-only-games-of-bowl-season",
-          "publishedOn": "2026-12-15T14:00:59.000Z",
-          "wordCount": 8718,
-          "title": "The Good, The Bad, And The Sickos-Only Games Of Bowl Season",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2253748647.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=244584",
-          "author": "Israel Daramola",
-          "description": "The first two episodes of Apple's new four-part Justin Timberlake documentary, Timberlake, arrived this past Friday. Advertised as an honest account of the pop star's story, the miniseries directed by Fisher Stevens amounts to one big message around Timberlake: People are just so mean to him.\nAs you might expect, the first two episodes chart Timberlake as a childhood cog in Disney's Mickey Mouse Club, his role in the era of boy-band supremacy, and his budding superstardom with the release of his debut solo album Justified. The episodes somehow cover a lot of ground yet not enough of it. This is less a documentary than a celebrity infomercial, as is far too common these days. Certain things are talked around or cleaned up to make the documentary's subject more appealing—in this case, starti…",
-          "link": "https://defector.com/justin-timberlake-doth-protest-too-much",
-          "publishedOn": "2026-12-14T21:06:01.000Z",
-          "wordCount": 6374,
-          "title": "Justin Timberlake Doth Protest Too Much",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/Timberlake.jpg"
-        },
-        {
-          "id": "https://defector.com/?p=244615",
+          "id": "https://defector.com/?p=245032",
           "author": "Patrick Redford",
-          "description": "The Chicago Bulls spent a lot of the first half of Sunday's game getting the crap beaten out of them by the Houston Rockets. Chicago had to hit threes at an unsustainable rate just to keep up with a Rockets team that was a frigid 5-of-29 from behind the arc and reliant on getting good shots whenever they fed Alperen Sengun. The talent disparity was obvious, setting up a familiar pattern where the better team scuffles due to some wonky shooting, but eventually wrangles control of the game and neutralizes their scrappy opponent. However, Chicago defied that pattern by winning, 115-107, imposing their style on a team which had won seven straight. Long synonymous with neolithic hoops, the Bulls are now playing some of the most thoroughly futuristic hoops under new head coach Tiago Splitter.\nAs basketball has evolved into a weak-link sport, factors like controlling the possession game and making use of depth matter more than they did when winning and losing were largely a matter of which team had the best player. The Bulls are terrible in the possession game, but they have turned around their disastrous start by flexing their depth in a way few teams ever have. This is less a matter of having a lot of good players than it is Splitter instituting a certain frenetic style and managing his rotation to produce it. Chicago goes at least 10-deep every game. Per NBA.com, the Bulls' bench unit averages 43.7 points per game, fourth-best in the league.\nSplitter demands an extremely high level of intensity, which he ensures by constantly rotating in fresh players, all of whom are ready to sprint, cut, and make quick decisions every second they're on the floor. Whereas more traditional teams with superstars hew to regular substitution patterns, Splitter is comfortable adjusting his lineups at any point to most efficiently skew the matchups in Chicago's favor, knowing whoever he brings in will play hard.",
-          "link": "https://defector.com/tiago-splitter-has-brought-the-bulls-out-of-the-dark-ages",
-          "publishedOn": "2026-12-14T20:38:18.000Z",
-          "wordCount": 5709,
-          "title": "Tiago Splitter Has Brought The Bulls Out Of The Dark Ages",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2303351043.jpg"
+          "description": "On Tuesday night, the Cleveland Cavaliers played with an appropriate amount of desperation for a team fighting to reverse their worrisome start to the season. Donovan Mitchell took 20 shots, head coach Kenny Atkinson once again benched the flailing Peyton Watson for Sam Merrill, and James Harden appeared to briefly experiment with running. Although the Cavs were matched up with the San Antonio Spurs, the visiting team was missing key players like Dylan Harper and De'Aaron Fox. Cleveland gained a late lead and a real opportunity for a season-altering win. That's when Victor Wembanyama stepped up and squished them like bugs.\nWemby had 39 points, 19 of which he scored in the fourth quarter, in San Antonio's 117-113 victory. Cleveland led by four with 3:28 remaining, and then Wembanyama went on a solo 9-0 run. After Harden was caught looking the wrong way on a switch, Wemby stepped into a wide-open three. San Antonio then ran back-to-back pick-and-rolls with Wemby and Stephon Castle, which resulted in a catch-and-shoot elbow jumper and an easy free-throw line jumper, both over former Defensive Player of the Year Evan Mobley. After a stop, Wembanyama outran the Cavs' bigs in transition and had an easy dunk right over Merrill. Ballgame, Spurs.\n\nhttps://www.youtube.com/watch?v=gflR8BLUlcE",
+          "link": "https://defector.com/victor-wembanyama-is-gradually-developing-a-bag",
+          "publishedOn": "2026-12-16T20:26:00.000Z",
+          "wordCount": 5373,
+          "title": "Victor Wembanyama Is Gradually Developing A Bag",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2310094139-e1797450125564.jpg"
         },
         {
-          "id": "https://defector.com/?p=244617",
+          "id": "https://defector.com/?p=245047",
+          "author": "Ray Ratto",
+          "description": "We know how the Thomas Castellanos/Texas Tech is-he-or-is-he-ain't situation for Saturday's College Football Playoff game against Miami should play out: with federal agents barring his way to the field, those agents getting steamrolled by the rest of the Texas Tech football team, then the game being played, Miami losing 38-0, and the Hurricanes being awarded the victory anyway, advancing to take on Utah in a game that a Lubbock County judge will declare unconstitutional. It's pretty straightforward when you lay it out like that.\nThat won't happen, of course, but damn it, we can hope. And we should. As the college football business deteriorates visibly on a daily basis, radical action is the only way to make it work to the nation's longterm benefit. And yes, you are correct, we do not live that well.\nThe story in a nutshell is this: Castellanos sought a fifth year of college eligibility despite burning his redshirt year at Central Florida when he entered the 2022 American Athletic Conference championship game, his fifth game of the season. That meant his four-year eligibility window, which also included two years at Boston College and one at Florida State, closed after the 2025 season. All that for one game in which he went 2-for-8 passing along with minus-eight yards rushing.",
+          "link": "https://defector.com/tommy-castellanos-is-in-legal-purgatory-as-the-college-football-playoffs-near",
+          "publishedOn": "2026-12-16T20:09:42.000Z",
+          "wordCount": 5588,
+          "title": "Thomas Castellanos Is In Legal Purgatory As The College Football Playoff Nears",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2307288247.jpg"
+        },
+        {
+          "id": "https://defector.com/?p=245006",
           "author": "Chris Thompson",
-          "description": "Quick: Which NBA team has an average margin in losses of almost 20 points? You guessed the Sacramento Kings, didn't you? You complete asshole. Embarrassing. Obviously it is the Philadelphia 76ers, the team with the best record in the Eastern Conference.\nThe 76ers have already had a weird season: They've had 14 games finish in what the NBA considers \"clutch\" circumstances, and from those 14 clutch games they've taken a league-leading 13 wins. They are comfortable in close, competitive games. But when they lose, look out below! Philadelphia's eight losses this season have come by an average of 19.75 points; the Kings, who are in the running for worst team ever and have already fired their head coach, lose much more frequently, but by a comparatively slim average margin of just 14.43 points. The Milwaukee Bucks, with maybe the most ghastly roster in the NBA, lose by 14.81 points per loss. The 76ers are in a class of their own.\nWhen those ugly blowouts are scattered around at a rate of less than one per week, you tell yourself that it's just a good veteran team jogging through the occasional bad night. It so happens that the 76ers have now taken three dispiriting losses in a row, the last two by grisly margins at home and against significantly depleted teams from lower down in the conference standings. It's not quite enough to trigger any serious alarms, although certainly the lousy performances are more than enough to get the 76ers booed like crazy by their home fans. Thursday's crowd let the 76ers have it during a brutal second quarter and through a dreary, non-competitive second half, as the 76ers were wiped out, 110-93, by a Pistons team missing both of its All-NBA stars. Saturday's crowd started in during a hellish first quarter that saw the Orlando Magic jump out to a 14-point lead inside of the game's first five minutes, then coast the rest of the way, holding the home team helplessly at arm's length even after losing Franz Wagner to a rolled ankle. The Sixers lost that one by 18.",
-          "link": "https://defector.com/the-76ers-are-down-in-the-muck",
-          "publishedOn": "2026-12-14T19:42:17.000Z",
-          "wordCount": 6619,
-          "title": "The 76ers Are Down In The Muck",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2309303064.jpg"
+          "description": "This is a tough moment for Los Angeles Lakers fans. All they want to do, the poor blokes, is watch some Lakers games on television, then construct unhinged, wildly convoluted theories about how the NBA is conspiring against their team, and also noisily reject every accumulated bit of supportable hoops wisdom known to humankind in order to declare Kobe Bryant the best and most important basketball player in history. While nothing yet has shown the slightest sign of preventing or dissuading them from doing two of those things, a sudden standoff between their team's new owners and the local television broadcast rights–holder casts into immediate doubt the ability of Angelenos to continue watching the Lakers into the new year.\nThe conflict erupted Monday, when Spectrum SportsNet sent a letter to the Lakers informing them that the network intends to shut down after this season, which means it will back out of what is left of its broadcast deal and cease making payments to the Lakers starting in January. This is significant business: Spectrum SportsNet pays the Lakers a whopping $200 million per year to air regular-season Lakers games, plus streaming rights, with no over-the-air competition.\nIt's hard to track down the numbers for most local broadcasting deals, but for point of reference, in 2019 Tim Kawakami estimated that the Golden State Warriors were pulling around $50 million annually from the sale of their local broadcast rights, in what Sports Business Journal said is the ninth-largest media market in the U.S. The Lakers have a local media market about double the size of Golden State's, but their deal is four times larger, and it went into effect way the hell back in 2012. The contract is frankly outrageous: Sportico reported Wednesday that the next most lucrative local broadcast arrangement is enjoyed by the New York Knicks, who pull in a comparatively puny $110 million annually. The median team pulls in around $31 million in annual local broadcast revenue.",
+          "link": "https://defector.com/the-lakers-are-at-war-with-their-local-broadcaster",
+          "publishedOn": "2026-12-16T19:48:57.000Z",
+          "wordCount": 6445,
+          "title": "The Lakers Are At War With Their Local Broadcaster",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2305801337.jpg"
+        },
+        {
+          "id": "https://defector.com/?p=245041",
+          "author": "Jon Loesche",
+          "description": "Brandon Copeland’s hero is his grandfather, former Colts standout and Super Bowl V champion Roy Hilton. Copeland, who went on to have his own 10-year NFL career, often thinks about his grandfather’s life after football, during which he suffered from Alzheimer's disease, dementia, Parkinson's, and CTE.\nWatching his grandfather's health decline taught Copeland that \"this thing does not last forever.\" He also came to understand that he owed his benefits as a pro to earlier players who had \"organized themselves and negotiated\" with the NFL.\nCopeland is now the executive director of Athletes.org, an advocacy group which bills itself as “players association for college athletes.” Copeland’s organization began working with the University of Tennessee’s men’s basketball team to create a blueprint for what collective bargaining in college sports might look like. On Nov. 10, they released a model term sheet, created through conversations between athletes and administrators, that could be used to help guide any future CBA negotiations.",
+          "link": "https://defector.com/what-could-a-collectively-bargained-future-for-college-sports-look-like",
+          "publishedOn": "2026-12-16T18:10:19.000Z",
+          "wordCount": 8411,
+          "title": "What Could A Collectively Bargained Future For College Sports Look Like?",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2268460961.jpg"
+        },
+        {
+          "id": "https://defector.com/?p=244179",
+          "author": "Annie Berke",
+          "description": "What makes someone an “actor’s director” is tricky to define. It’s easier to describe what, or who, isn’t. Take Alfred Hitchcock. His famous quote that “all actors should be treated like cattle” is so well-known that it warranted a reference in the latest Philomena Cunk satire show, Cunk on Cinema. Hitchcock, by his own admission, moved performers around the frame like lifeless figurines in a very creepy dollhouse. For Hitchcock, the actor’s job was to realize his vision, not to delve into their character’s interiority in pursuit of some private, unscripted agenda.\n“Actor’s directors,” by contrast, don’t just tolerate the performer’s demands, quirks, and questions about motivation; they encourage it, treating the performer as a partner in the proceedings. Sidney Lumet, in a 1984 interview, claimed, “I like being described as the actor’s director because it comes primarily from the fact that they open up with me more than they do with most directors.” And in his memoir, Songs My Mother Taught Me, Marlon Brando wrote of director Elia Kazan, “He chose good actors, encouraged them to improvise, and then improvised on the improvisation,” adding, “he was an arch-manipulator of actors' feelings.” It's a compliment.\nThe “actor’s director,” then, cultivates intimacy with the performer to get their best. The process isn’t always pretty.",
+          "link": "https://defector.com/the-debut-captures-the-pull-of-the-spotlight",
+          "publishedOn": "2026-12-16T17:38:18.000Z",
+          "wordCount": 7755,
+          "title": "‘The Debut’ Captures The Pull Of The Spotlight",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/The-Debut.jpg"
+        },
+        {
+          "id": "https://defector.com/?p=244931",
+          "author": "Patrick Redford",
+          "description": "This week on Nothing But Respect, Harry and I were joined by Jasper Craven, the author of God Forgives, Brothers Don't: The Long March of Military Education and the Making of American Manhood, for a conversation centered around this past weekend's Army-Navy football game. Specifically, we talked about how West Point and the Aryan Brotherhood share a slogan, the rise and fall of Army as a football powerhouse and how neatly that tracks with the decline of American military primacy, and the spectacle of Pat McAfee trying to host College Gameday in a troop-respecting posture. We also got to tell Jasper how much we liked one of his earlier, lesser-known Baffler stories.\n\nhttps://art19.com/shows/nothing-but-respect/episodes/26bdc3b4-2640-445b-b04c-6676e38fac42\n\n\nYou can find Nothing But Respect in Apple Podcasts or whatever podcast app you use. Follow the show on Instagram, and contact the Broke Jumper Tip Line at (347) 380-6426. Thanks for listening!",
+          "link": "https://defector.com/non-athletic-regular-podcasting-with-jasper-craven",
+          "publishedOn": "2026-12-16T17:20:07.000Z",
+          "wordCount": 4192,
+          "title": "Non-Athletic Regular Podcasting, With Jasper Craven",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2309537463.jpg"
+        },
+        {
+          "id": "https://defector.com/?p=245024",
+          "author": "Justin Ellis",
+          "description": "What must it be like to be so hot that you could change the course of history and the fate of a nation? Hot enough to make a promiscuous king see the light, and hot enough to make his little brother start a war? Take a seat, Cleopatra and Helen of Troy. \nIn this week’s episode of Royal Gossip, Rachelle introduces Kelsey to Elizabeth Woodville, a woman of ambition and fierce boy mom who always seemed to carry just a hint of something witchy going on around her. Her marriage to King Edward IV was nothing short of scandalous, not just because Edward was, as scholars have noted, “licentious in the extreme,” but because the pair’s secret marriage threw an alliance with France into chaos and was all the motive one of Edward’s brothers would need to kick off a new front in the Wars of the Roses.\nThere will be battles with mysterious fog, a French king saying “Fight, fight, fight,” and many luxurious stays at the guest suites in the Tower of London.",
+          "link": "https://defector.com/the-politics-of-hot-moms-and-middle-sibling-treachery",
+          "publishedOn": "2026-12-16T16:53:54.000Z",
+          "wordCount": 4463,
+          "title": "The Politics Of Hot Moms And Middle Sibling Treachery",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-929245524.jpg"
+        },
+        {
+          "id": "https://defector.com/?p=244998",
+          "author": "Tom Ley",
+          "description": "Somehow, the Protect College Sports Act has returned. After failing to pass a procedural U.S. House of Representatives vote last week, a modified version of the bill was submitted to the House Tuesday night and passed by a 218-205 margin. Twenty-six Democrats voted for the bill.\nThe version of the bill that passed last night is not the same one that was passed by the Senate in September, which means it must now return to the Senate for another vote before it can become law. It will arrive there with several significant changes, including limits on how much schools are allowed to spend on buyouts for fired coaches, a cap on how many international players college teams are allowed to have on their roster, and increased opportunities for Power 4 conferences to expand. \nThe current version of the bill would make it so that coaches' buyout clauses cannot be larger than one year of their annual average salary. This would prevent a school like LSU from throwing $54 million at Brian Kelly just to make him go away, and was added to the bill as a way to lure in skeptics who blanched at the original bill's disinterest in capping coach compensation. The new bill of course places no cap on how much coaches can be paid by schools, but taking away their ability to earn tens of millions of dollars for getting fired seems to have been enough to convince some holdouts that a bill that severely limits the earning potential of athletes is worth passing.",
+          "link": "https://defector.com/the-pcsa-is-crawling-out-of-the-grave",
+          "publishedOn": "2026-12-16T15:32:08.000Z",
+          "wordCount": 5706,
+          "title": "The PCSA Is Crawling Out Of The Grave",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2295283352.jpg"
+        },
+        {
+          "id": "https://defector.com/?p=244047",
+          "author": "Diana Moskovitz",
+          "description": "The Jim Mora era at Colorado State ended almost as quickly as it began. The longtime football coach, best known for his work in the NFL and more recently at UConn, arrived at the program in late 2025 and was fired before 2026 concluded. He put up an underwhelming record of 3-9.\nWith him went athletic director John Weber, who hired Mora and had held the AD job for more than two years. Neither man went quietly; both sued the university for breach of contract.\nCSU fired back last week by building a web page called \"Public Records Related to Termination of Athletics Staff.\" As a publicly funded university, Colorado State is required by law to make certain documents public that a private university could keep locked away.",
+          "link": "https://defector.com/tirades-toradol-and-other-troubling-behavior-jim-moras-downfall-as-told-through-public-records",
+          "publishedOn": "2026-12-16T14:02:13.000Z",
+          "wordCount": 13441,
+          "title": "Tirades, Toradol, And Other Troubling Behavior:  Jim Mora’s Downfall As Told Through Public Records",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2294973102-e1796767234754.jpeg"
         }
       ]
     },
@@ -727,29 +787,9 @@
           "author": null,
           "description": "Come with me now to Palo Alto. We’re hopping in the car to make the more than 30-mile drive south of San Francisco to the bucolic campus of Stanford University, where former NFL star Andrew Luck awaits us. The Stanford campus remains as gorgeous, and sheltered, as ever. This is the ideal setting for gifted minds to construct their own realities, and Luck remains one of the more gifted minds that the sport of football has ever produced. Smart enough to read the most complicated defenses at a glance, and smart enough to leave the NFL when he realized that the life of a pro quarterback was making both him, and his wife Nicole, miserable. You could argue that Andrew Luck was too smart for the NFL. But is he smart enough to turn Stanford football into a national powerhouse? That’s what I’m here…",
           "link": "https://www.sfgate.com/collegesports/article/andrew-luck-stanford-bureaucrat-22414827.php",
-          "publishedOn": "2026-12-16T13:11:42.995Z",
+          "publishedOn": "2026-12-16T22:02:41.649Z",
           "wordCount": 177,
           "title": "Andrew Luck is just another bureaucrat now",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php-full",
-          "author": null,
-          "description": "You have heard about the two Anthropic employees who, this week, publicly informed America that artificial intelligence could eradicate the whole of humanity within a decade, which is less time than it takes for your average Seamless order to arrive. If these gentlemen, Jacob Coxon and Evan Hubinger, are correct in their assessment, the beginning of our destruction may well have commenced a month ago right here in San Francisco.\n\nThe first shot fired in this looming war happened at a seemingly innocuous Cow Hollow storefront known as Andon Market. Back in August, Luna, the AI bot that serves as that store’s manager, fired one of its own employees. The employee in question was dinged by their virtual boss for being late to work, abandoning their post once they got there, and charging snacks…",
-          "link": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php",
-          "publishedOn": "2026-12-16T13:11:42.994Z",
-          "wordCount": 177,
-          "title": "SF's AI-run store is losing money fast. After a visit, I'm not surprised.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php-full",
-          "author": null,
-          "description": "There’s a good chance you’ve heard of Tadich Grill, given that the restaurant is older than San Francisco itself. It’s existed in one form or another since 1849, when it opened under the name Coffee Stand. That was one year before the city of San Francisco was formally incorporated, and 118 years before the restaurant moved to its current location on California Street in the Financial District. Tadich has been doling out fresh seafood and mesquite-grilled slabs of meat to patrons through a lifespan that has included multiple earthquakes, two world wars, Prohibition and multiple pandemics. It’s not merely the oldest restaurant in San Francisco, but in all of California. An eternal landmark. I only needed to walk through its doors on an early evening this August to understand why.\n\nActually,…",
-          "link": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php",
-          "publishedOn": "2026-12-16T13:11:42.992Z",
-          "wordCount": 177,
-          "title": "I tried the $60 cioppino at San Francisco's oldest restaurant",
           "imageUrl": null
         },
         {
@@ -757,29 +797,19 @@
           "author": null,
           "description": "Quick: name the best croissant filling. If you’re a basic American like me, you only encounter basic croissant flavors: chocolate, almond, and ham and cheese. These are the norm, and they do the job well if you’re hungry and want to feel 10% more French. But surely, you’ve thought, there must be room for more fillings than that in the American croissant repertoire. Surely there must be a, like, fourth thing we can put into one. \n\nReader, I’m pleased to report that I have found one such worthy croissant filling, and it’s nothing you’d guess off the top of your head. But take one bite of it, and you’ll know I’m right. \n\nThe croissant in question is dubbed “brown butter cornmeal twice-baked,” and the bakery that sells it is San Francisco’s Butter & Crumble, owned by chef and self-dubbed “girl…",
           "link": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php",
-          "publishedOn": "2026-12-16T13:11:42.990Z",
+          "publishedOn": "2026-12-16T22:02:41.647Z",
           "wordCount": 177,
           "title": "I found one of America's best croissants in San Francisco",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php-full",
+          "id": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php-full",
           "author": null,
-          "description": "I am not a rock star, although I like to imagine myself as one. I imagine it so, so hard: packed stadiums, crowds numbering five figures going wild as I take my shirt off, shady managers hanging out backstage ready to ply me with Hefty bags full of pharmaceutical cocaine. But it’s too late for me, on the cusp of 50, to actually become a rock star — it certainly couldn’t be a skill or charisma issue, no sir — which is why there’s a tiny slice of the hospitality industry that exists to make patrons like me FEEL like rock stars, if only for a brief moment. \n\nThis is where the legendary Phoenix Hotel, plopped down on Eddy Street right in the middle of San Francisco’s Tenderloin neighborhood, comes in.\n\nI have stayed at many hotels in San Francisco, but all of them were hotel hotels. Elevator b…",
-          "link": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php",
-          "publishedOn": "2026-12-16T13:11:42.984Z",
+          "description": "You have heard about the two Anthropic employees who, this week, publicly informed America that artificial intelligence could eradicate the whole of humanity within a decade, which is less time than it takes for your average Seamless order to arrive. If these gentlemen, Jacob Coxon and Evan Hubinger, are correct in their assessment, the beginning of our destruction may well have commenced a month ago right here in San Francisco.\n\nThe first shot fired in this looming war happened at a seemingly innocuous Cow Hollow storefront known as Andon Market. Back in August, Luna, the AI bot that serves as that store’s manager, fired one of its own employees. The employee in question was dinged by their virtual boss for being late to work, abandoning their post once they got there, and charging snacks…",
+          "link": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php",
+          "publishedOn": "2026-12-16T22:02:41.646Z",
           "wordCount": 177,
-          "title": "San Francisco's best hotel cannot be killed",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php-full",
-          "author": null,
-          "description": "NOTE: This review contains spoilers for “You Can See Everything.”\n\nSometimes the best journalists are people who don’t even purport to be journalists. The late Anthony Bourdain was one such accidental herald, as was “Borat” star Sacha Baron Cohen before the gonzo comedian became recognizably famous no matter his alter ego. Let’s go ahead and add writer/performer Nathan Fielder to the list. You and I know Fielder best from “Nathan For You” and “The Rehearsal.” Everyone else is about to know him for “You Can See Everything,” a tag team effort with documentarian Lance Oppenheim that is not only the best film of 2026 so far, but also one of the finest works of journalism I’ve ever seen.\n\nThis movie arrives in theaters with plenty of deserved Oscar buzz. But in this case, a mere filmmaking awar…",
-          "link": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php",
-          "publishedOn": "2026-12-16T13:11:42.959Z",
-          "wordCount": 177,
-          "title": "Elizabeth Holmes' fiance is the worst man in America. Now we have him on tape.",
+          "title": "SF's AI-run store is losing money fast. After a visit, I'm not surprised.",
           "imageUrl": null
         },
         {
@@ -787,9 +817,19 @@
           "author": null,
           "description": "There’s a midterm election coming on Nov. 3, which includes a race here in California to determine who will replace Gov. Gavin Newsom. On the blue side of the ticket is unremarkable Democrat Xavier Becerra, whose chief positive attribute is that he is not a Republican. On the red side is Steve Hilton, an immigrant from the U.K. who gained U.S. citizenship in 2021. Hilton’s most high-profile political experience came back in the early 2010s, when he served as an adviser to then-U.K. prime minister and alleged porcine enthusiast David Cameron. But that experience, plus a lengthy stint as a commentator for Fox News, was enough to convince Hilton that he not only should run for governor, but that he WILL be the state’s next governor.\n\nOn the surface, he makes for an attractive candidate. Hilto…",
           "link": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php",
-          "publishedOn": "2026-12-16T13:11:42.954Z",
+          "publishedOn": "2026-12-16T22:02:41.640Z",
           "wordCount": 177,
           "title": "Steve Hilton is convinced he's going to win. Hahahaha.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php-full",
+          "author": null,
+          "description": "There’s a good chance you’ve heard of Tadich Grill, given that the restaurant is older than San Francisco itself. It’s existed in one form or another since 1849, when it opened under the name Coffee Stand. That was one year before the city of San Francisco was formally incorporated, and 118 years before the restaurant moved to its current location on California Street in the Financial District. Tadich has been doling out fresh seafood and mesquite-grilled slabs of meat to patrons through a lifespan that has included multiple earthquakes, two world wars, Prohibition and multiple pandemics. It’s not merely the oldest restaurant in San Francisco, but in all of California. An eternal landmark. I only needed to walk through its doors on an early evening this August to understand why.\n\nActually,…",
+          "link": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php",
+          "publishedOn": "2026-12-16T22:02:41.638Z",
+          "wordCount": 177,
+          "title": "I tried the $60 cioppino at San Francisco's oldest restaurant",
           "imageUrl": null
         },
         {
@@ -797,9 +837,29 @@
           "author": null,
           "description": "There’s an election next week, which means that you and I are currently being bombarded, ceaselessly, with unwanted voices. Here’s one such voice that, alas, we cannot vote out of office come Tuesday:\n\nThat’s ESPN commentator and one-man pandemic Pat McAfee. If you’re unfamiliar with McAfee’s work, I envy you. No seriously, if I could trade bodies with you right now, I’d do it in a heartbeat. I don’t even care if you’re 85 and dying of gonorrhea, I’d still do it. That’s just how much I can’t stand Pat McAfee.\n\n\nAdvertisement\nArticle continues below this ad\n\n\nAnd I’m hardly alone. The clip you see up above is McAfee’s response to the harassment (NOTE: term used with ultimate generosity) he endured before co-hosting “College GameDay” for the four-letter live from the Salt Lake City campus of…",
           "link": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php",
-          "publishedOn": "2026-12-16T13:11:42.950Z",
+          "publishedOn": "2026-12-16T22:02:41.631Z",
           "wordCount": 177,
           "title": "Everybody hates Pat McAfee",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php-full",
+          "author": null,
+          "description": "NOTE: This review contains spoilers for “You Can See Everything.”\n\nSometimes the best journalists are people who don’t even purport to be journalists. The late Anthony Bourdain was one such accidental herald, as was “Borat” star Sacha Baron Cohen before the gonzo comedian became recognizably famous no matter his alter ego. Let’s go ahead and add writer/performer Nathan Fielder to the list. You and I know Fielder best from “Nathan For You” and “The Rehearsal.” Everyone else is about to know him for “You Can See Everything,” a tag team effort with documentarian Lance Oppenheim that is not only the best film of 2026 so far, but also one of the finest works of journalism I’ve ever seen.\n\nThis movie arrives in theaters with plenty of deserved Oscar buzz. But in this case, a mere filmmaking awar…",
+          "link": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php",
+          "publishedOn": "2026-12-16T22:02:41.630Z",
+          "wordCount": 177,
+          "title": "Elizabeth Holmes' fiance is the worst man in America. Now we have him on tape.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php-full",
+          "author": null,
+          "description": "I am not a rock star, although I like to imagine myself as one. I imagine it so, so hard: packed stadiums, crowds numbering five figures going wild as I take my shirt off, shady managers hanging out backstage ready to ply me with Hefty bags full of pharmaceutical cocaine. But it’s too late for me, on the cusp of 50, to actually become a rock star — it certainly couldn’t be a skill or charisma issue, no sir — which is why there’s a tiny slice of the hospitality industry that exists to make patrons like me FEEL like rock stars, if only for a brief moment. \n\nThis is where the legendary Phoenix Hotel, plopped down on Eddy Street right in the middle of San Francisco’s Tenderloin neighborhood, comes in.\n\nI have stayed at many hotels in San Francisco, but all of them were hotel hotels. Elevator b…",
+          "link": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php",
+          "publishedOn": "2026-12-16T22:02:41.629Z",
+          "wordCount": 177,
+          "title": "San Francisco's best hotel cannot be killed",
           "imageUrl": null
         },
         {
@@ -807,49 +867,9 @@
           "author": null,
           "description": "There is exactly one three-starred Michelin-rated Mexican restaurant in the world, and somewhat rudely, it’s not in Mexico. It’s Californios, a $450 prix fixe gastronomic temple tucked away on 11th Street in the SoMa neighborhood of San Francisco. \n\nYou already know this kind of restaurant simply from the price point (which rose $50 since my visit, from $325 to $375 before tax/tip/drinks), and from the fact that it got the notice of the fabled Michelin judges this year, who went so far as to declare it the best Mexican restaurant in the world. Is this the kind of place custom made for its patrons to boast about having dined there? Of course. Does the 12-course tasting menu include fantasy novel ingredients such as “chickweed”? You bet it does. Do certain dishes come with tweezers? Bitch, y…",
           "link": "https://www.sfgate.com/food/article/californios-review-22484061.php",
-          "publishedOn": "2026-12-16T13:11:42.942Z",
+          "publishedOn": "2026-12-16T22:02:41.627Z",
           "wordCount": 177,
           "title": "The 'best Mexican restaurant in the world' is in SF. It only cost me $500.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php-full",
-          "author": null,
-          "description": "Joy. Joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy.\n\nCan you feel the joy, dear reader? I can. Tuesday night, voters nationwide handed the Democratic Party decisive power in both chambers of Congress. Democrats won in California, as they always do. But they also won in Michigan, and Georgia, and Wisconsin, and Texas. They might even win in Mississippi once all of the ballots are tallied. Mississippi! I didn’t even know they HAD voting in Mississippi! Holy crap! I wanna kiss all of you on the mouth, I’m so happy!\n\nNow, what happened Tuesday night doesn’t au…",
-          "link": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php",
-          "publishedOn": "2026-12-16T13:11:42.931Z",
-          "wordCount": 177,
-          "title": "I've got some demands for our new woke overlords",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php-full",
-          "author": null,
-          "description": "Come with me to Amy Tan’s house for a brief moment, won’t you? We won’t be there long; just enough to time to sit down with the author of “The Joy Luck Club” and have a deeply enlightening chat that leaves you and me spiritually revived.\n\nIt’s not an arduous journey to Tan’s home. She lives just across the Golden Gate bridge in Sausalito, along a tight hillside road that feels a bit more LA than San Francisco. Tan and her husband Lou moved here after living in San Francisco proper for over 30 years. Here on a steep hillside overlooking the bay, the couple built a house that looks nothing like the custom-built McMansions the average celebrity is likely to erect in their own honor. The Tan home feels like a home, all warm woods, open-air architecture, and an array of elaborate bird feeders t…",
-          "link": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php",
-          "publishedOn": "2026-12-16T13:11:42.926Z",
-          "wordCount": 177,
-          "title": "A visit to author Amy Tan’s gorgeous Sausalito home",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php-full",
-          "author": null,
-          "description": "I have made a tragic mistake in visiting House of Prime Rib’s kitchen two days before I get to actually eat at House of Prime Rib. I’m here early to meet co-owner Michael Betz, who, together with his brother Steven, took over the Nob Hill mainstay after their father, city legend Josef Betz, died in the fall of 2025. I’m also here to tour the kitchen and get a good, long look at all of the beef on display. This second part is the tactical error. I can talk about prime rib without working myself into an epicurean frenzy. But I cannot look at prime rib and maintain any sense of self-discipline. I cannot walk into the back of this restaurant, watch an HOPR chef unearth three palatial-sized rib roasts from a block of curing salt, and not want to pounce on that meat like I’m a starving puma.\n\nAl…",
-          "link": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php",
-          "publishedOn": "2026-12-16T13:11:42.922Z",
-          "wordCount": 177,
-          "title": "My brief, blinding love affair with House of Prime Rib",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php-full",
-          "author": null,
-          "description": "The NFL’s Coach of the Year is an inherently stupid award. Unless you’re 1989 George Seifert, a great head coaching job is one that’s performed over the span of many years. Isolating the honor to a single season often ends up rewarding men who, often owing to good fortune, coax a winning season out of a formerly losing team. Matt Nagy, who sucked, has won Coach of the Year. Brian Daboll, who also sucks, has won Coach of the Year. Kevin Stefanski, who sucks but is handsome, has also won Coach of the Year. Twice. Meanwhile, 49ers head coach Kyle Shanahan, who is far superior to the three men I just listed, has never won it.\n\nThat will change this winter, because Shanny will finally get his due. He may not win the Super Bowl — that’s an honor that has also eluded him thus far — but go ahead a…",
-          "link": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php",
-          "publishedOn": "2026-12-16T13:11:42.919Z",
-          "wordCount": 177,
-          "title": "Kyle Shanahan is insane, unlikable and the best coach in the NFL",
           "imageUrl": null
         },
         {
@@ -857,7 +877,7 @@
           "author": null,
           "description": "A few days ago, you were minding your own business, unconcerned about Jensen Huang or his penis. Perhaps you were still celebrating last week’s election results, and the mild improvement to civilization those results portended. When suddenly, out of nowhere, the name JENSEN HUANG was all over your internet, your nightly news, perhaps even your group text chains. Now you can’t stop hearing about this man, or about how he and his libido got trapped in a byzantine web of international intrigue that involves multitrillion-dollar companies, Silicon Valley, China, the president of the United States, and the growing scourge of artificial intelligence. Who is this Jensen Huang fella, and what exactly has he gotten America into?\n\nReader, fear not. I am a licensed journaltician, and I have a penis o…",
           "link": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php",
-          "publishedOn": "2026-12-16T13:11:42.913Z",
+          "publishedOn": "2026-12-16T22:02:41.625Z",
           "wordCount": 177,
           "title": "It turns out Jensen Huang is just as awful as the other tech overlords",
           "imageUrl": null
@@ -867,9 +887,49 @@
           "author": null,
           "description": "If you’re an American man of a certain age, the pedigree behind “The Further Mis-Adventures of Cliff Booth” (which opens theatrically this week before streaming on Netflix in late December) had you downing Big Kahuna Burgers in celebration before the trailer had even dropped. Here’s a movie directed by the legendary David Fincher, who was also behind the camera for “Fight Club,” one of the defining bro movies of my generation. Better yet, this movie was scripted by Quentin Tarantino, who wrote and directed every other defining bro movie of my generation: “Reservoir Dogs,” “Pulp Fiction,” the “Kill Bill” saga, and on and on. Tarantino rarely lets other directors shoot his credited scripts. One previous example, 1993’s “True Romance,” just happens to be one of my favorite movies of all time.…",
           "link": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php",
-          "publishedOn": "2026-12-16T13:11:42.908Z",
+          "publishedOn": "2026-12-16T22:02:41.624Z",
           "wordCount": 177,
           "title": "Quentin Tarantino goes back to his bad old habits in his new sequel",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php-full",
+          "author": null,
+          "description": "Come with me to Amy Tan’s house for a brief moment, won’t you? We won’t be there long; just enough to time to sit down with the author of “The Joy Luck Club” and have a deeply enlightening chat that leaves you and me spiritually revived.\n\nIt’s not an arduous journey to Tan’s home. She lives just across the Golden Gate bridge in Sausalito, along a tight hillside road that feels a bit more LA than San Francisco. Tan and her husband Lou moved here after living in San Francisco proper for over 30 years. Here on a steep hillside overlooking the bay, the couple built a house that looks nothing like the custom-built McMansions the average celebrity is likely to erect in their own honor. The Tan home feels like a home, all warm woods, open-air architecture, and an array of elaborate bird feeders t…",
+          "link": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php",
+          "publishedOn": "2026-12-16T22:02:41.621Z",
+          "wordCount": 177,
+          "title": "A visit to author Amy Tan’s gorgeous Sausalito home",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php-full",
+          "author": null,
+          "description": "Joy. Joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy.\n\nCan you feel the joy, dear reader? I can. Tuesday night, voters nationwide handed the Democratic Party decisive power in both chambers of Congress. Democrats won in California, as they always do. But they also won in Michigan, and Georgia, and Wisconsin, and Texas. They might even win in Mississippi once all of the ballots are tallied. Mississippi! I didn’t even know they HAD voting in Mississippi! Holy crap! I wanna kiss all of you on the mouth, I’m so happy!\n\nNow, what happened Tuesday night doesn’t au…",
+          "link": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php",
+          "publishedOn": "2026-12-16T22:02:41.619Z",
+          "wordCount": 177,
+          "title": "I've got some demands for our new woke overlords",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php-full",
+          "author": null,
+          "description": "I have made a tragic mistake in visiting House of Prime Rib’s kitchen two days before I get to actually eat at House of Prime Rib. I’m here early to meet co-owner Michael Betz, who, together with his brother Steven, took over the Nob Hill mainstay after their father, city legend Josef Betz, died in the fall of 2025. I’m also here to tour the kitchen and get a good, long look at all of the beef on display. This second part is the tactical error. I can talk about prime rib without working myself into an epicurean frenzy. But I cannot look at prime rib and maintain any sense of self-discipline. I cannot walk into the back of this restaurant, watch an HOPR chef unearth three palatial-sized rib roasts from a block of curing salt, and not want to pounce on that meat like I’m a starving puma.\n\nAl…",
+          "link": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php",
+          "publishedOn": "2026-12-16T22:02:41.611Z",
+          "wordCount": 177,
+          "title": "My brief, blinding love affair with House of Prime Rib",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php-full",
+          "author": null,
+          "description": "The NFL’s Coach of the Year is an inherently stupid award. Unless you’re 1989 George Seifert, a great head coaching job is one that’s performed over the span of many years. Isolating the honor to a single season often ends up rewarding men who, often owing to good fortune, coax a winning season out of a formerly losing team. Matt Nagy, who sucked, has won Coach of the Year. Brian Daboll, who also sucks, has won Coach of the Year. Kevin Stefanski, who sucks but is handsome, has also won Coach of the Year. Twice. Meanwhile, 49ers head coach Kyle Shanahan, who is far superior to the three men I just listed, has never won it.\n\nThat will change this winter, because Shanny will finally get his due. He may not win the Super Bowl — that’s an honor that has also eluded him thus far — but go ahead a…",
+          "link": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php",
+          "publishedOn": "2026-12-16T22:02:41.608Z",
+          "wordCount": 177,
+          "title": "Kyle Shanahan is insane, unlikable and the best coach in the NFL",
           "imageUrl": null
         }
       ]
@@ -885,7 +945,7 @@
           "description": "Appalachian Trail thru-hiker; 91; Bartlett, Tennessee",
           "link": "https://www.esquire.com/news-politics/a74615432/grey-beard-what-ive-learned/",
           "publishedOn": "2026-12-15T12:00:00.000Z",
-          "wordCount": 19023,
+          "wordCount": 19035,
           "title": "What I’ve Learned: F. Dale “Grey Beard” Saunders",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/473d968e-93d3-4c8b-adaa-6006e1514338.jpg?crop=1xw:0.5xh;0xw,0.097xh&resize=1200:*"
         },
@@ -895,7 +955,7 @@
           "description": "Put the politics away and try a hot buttered rum. Eat a fruitcake and sincerely pretend to enjoy it. Spare a thought for our old friend and yuletide inspiration Mark Twain.",
           "link": "https://www.esquire.com/news-politics/politics/a74701301/holiday-week-break/",
           "publishedOn": "2026-12-14T22:25:31.000Z",
-          "wordCount": 18680,
+          "wordCount": 18682,
           "title": "This Week, Set Aside the Blue and Red and Bask in the Silver and Gold",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/14f4f481-b04b-4410-9fd5-4baa40a7d282.jpeg?crop=1xw:0.75xh;0xw,0.175xh&resize=1200:*"
         },
@@ -905,7 +965,7 @@
           "description": "Former secretary of transportation; 44; Traverse City, Michigan",
           "link": "https://www.esquire.com/news-politics/a74616001/pete-buttigieg-what-ive-learned/",
           "publishedOn": "2026-12-14T12:00:00.000Z",
-          "wordCount": 19645,
+          "wordCount": 19659,
           "title": "What I’ve Learned: Pete Buttigieg",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/57bb6dde-193a-4e89-b9a1-25d5ea80cadd.jpg?crop=1xw:0.75xh;0xw,0.129xh&resize=1200:*"
         },
@@ -915,7 +975,7 @@
           "description": "Once again, Mr. International Sex Machine Goes to Washington does not go well.",
           "link": "https://www.esquire.com/news-politics/politics/a74679130/jensen-huang-congress/",
           "publishedOn": "2026-12-11T21:29:21.000Z",
-          "wordCount": 25620,
+          "wordCount": 25623,
           "title": "Jensen Huang May Be the Worst Witness on His Own Behalf the World Has Ever Seen",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/97d0cc0d-5274-4df6-a69c-25d4077aa734.jpeg?crop=1xw:0.75xh;0xw,0.223xh&resize=1200:*"
         },
@@ -925,7 +985,7 @@
           "description": "Opportunity is pounding on the Democrats’ door. History has its feet up in front of the burning Yule log and is watching.",
           "link": "https://www.esquire.com/news-politics/a74666372/midterm-republican-state-losses/",
           "publishedOn": "2026-12-10T19:39:52.000Z",
-          "wordCount": 22919,
+          "wordCount": 23828,
           "title": "Someone Finally Tallied Up All the State-Level GOP Midterm Losses, So Now We Can Officially Call it a Bloodbath",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/862d4cca-039b-46a9-a7e9-18173d12a50b.jpeg?crop=1xw:0.75xh;center,top&resize=1200:*"
         },
@@ -935,7 +995,7 @@
           "description": "Judges are being forced to railroad detainees or consider the legal equivalent of the ol’ self-deport.",
           "link": "https://www.esquire.com/news-politics/politics/a74664230/immigration-judges-pressured/",
           "publishedOn": "2026-12-10T16:55:20.000Z",
-          "wordCount": 19356,
+          "wordCount": 19361,
           "title": "Stephen Miller Is Remaking the Immigration Court System in His Image and It Ain’t Pretty",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/ca0fd4e5-2a07-442e-b979-42b598063b7c.jpeg?crop=1xw:0.75xh;0xw,0.144xh&resize=1200:*"
         },
@@ -945,7 +1005,7 @@
           "description": "Why am I not surprised?",
           "link": "https://www.esquire.com/news-politics/politics/a74656297/epstein-files-justice-department-missing/",
           "publishedOn": "2026-12-10T01:00:19.000Z",
-          "wordCount": 19136,
+          "wordCount": 19141,
           "title": "Whoops! Looks Like the Justice Department “Forgot” to Disclose a Couple Million Pages of the Epstein Files.",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/5a4e2d90-f19d-4174-aa86-b71f1539df74.jpeg?crop=1xw:0.750103092784xh;center,top&resize=1200:*"
         },
@@ -955,7 +1015,7 @@
           "description": "Ah, the president finally found his way over there. I guess his bone spurs cleared up after four or five decades.",
           "link": "https://www.esquire.com/news-politics/politics/a74652601/vietnam-trump-skyscraper/",
           "publishedOn": "2026-12-09T16:11:38.000Z",
-          "wordCount": 18986,
+          "wordCount": 18991,
           "title": "Why in God’s Name Does Vietnam Want a Trump-Branded Skyscraper?",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/5728e92c-4234-447f-8a62-40569610c447.jpeg?crop=1xw:0.75xh;center,top&resize=1200:*"
         },
@@ -965,7 +1025,7 @@
           "description": "The president went on TV to brag about it, which can only mean he knew what kind of BS he was pulling when he orchestrated CEO Jensen Huang’s return.",
           "link": "https://www.esquire.com/news-politics/politics/a74651650/trump-nvidia-stock-wealth-jensen-huang-return/",
           "publishedOn": "2026-12-09T15:58:44.000Z",
-          "wordCount": 19385,
+          "wordCount": 19390,
           "title": "You Don’t Want to Know How Much Money Trump Squeezed out of the Nvidia Scandal",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/214b7359-c52d-4ce8-bcb0-b05607e30b38.jpeg?crop=1xw:0.721420432966xh;center,top&resize=1200:*"
         },
@@ -975,7 +1035,7 @@
           "description": "The president is just making up numbers now, huh?",
           "link": "https://www.esquire.com/news-politics/politics/a74651585/trump-prescription-drug-website-rfk-jr-costs/",
           "publishedOn": "2026-12-09T15:56:46.000Z",
-          "wordCount": 18959,
+          "wordCount": 18961,
           "title": "Trump Claimed That His Prescription-Drug Program Will Reduce Costs by 600 Percent, Which Is Simply Not How Math Works",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/8dc44af6-2003-4650-8c72-a41cc46534da.jpeg?crop=1xw:0.750853242321xh;center,top&resize=1200:*"
         },
@@ -985,7 +1045,7 @@
           "description": "I’m sure it has nothing to do with the fact that he will soon have to vacate his position.",
           "link": "https://www.esquire.com/news-politics/politics/a74644198/john-thune-senate-majority-concessions/",
           "publishedOn": "2026-12-08T22:51:40.000Z",
-          "wordCount": 19521,
+          "wordCount": 19526,
           "title": "Gee, I Wonder Why Senate Majority Leader John Thune Has Suddenly Decided to Govern the Nation Properly",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/4f9beba6-b7bf-4b68-aa60-55cb5fbe99aa.jpeg?crop=1xw:0.74964838256xh;center,top&resize=1200:*"
         },
@@ -995,7 +1055,7 @@
           "description": "State after state has tumbled into an unregulated wild kingdom full of grabbers and grifters with occasionally comic results.",
           "link": "https://www.esquire.com/news-politics/politics/a74643726/education-reform-united-states-private-public-schools/",
           "publishedOn": "2026-12-08T21:50:03.000Z",
-          "wordCount": 20318,
+          "wordCount": 20323,
           "title": "This New Wave of “Education Reform” Is Even More Batsh*t Than I Thought",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/9cd2b64a-d3a6-485e-9c0b-0f083dc4d79e.jpeg?crop=1xw:0.669421487603xh;center,top&resize=1200:*"
         },
@@ -1005,7 +1065,7 @@
           "description": "Oh, good, they’re monitoring our social-media posts now.",
           "link": "https://www.esquire.com/news-politics/politics/a74641612/ice-social-media-monitoring-hunger-strikes/",
           "publishedOn": "2026-12-08T18:10:54.000Z",
-          "wordCount": 21313,
+          "wordCount": 21318,
           "title": "ICE Has Taken a Disturbing Step Toward Becoming the Real-Life Thought Police",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/3b096ff1-37cf-4f46-9fca-11df35f75f02.jpeg?crop=1xw:0.749937515621xh;center,top&resize=1200:*"
         },
@@ -1015,7 +1075,7 @@
           "description": "Lest we forget that Jensen Huang isn’t exactly the only scandal in town, let’s take a moment to count all the other griftaculars in Washington this week.",
           "link": "https://www.esquire.com/news-politics/politics/a74633647/trump-scandals-red-cross/",
           "publishedOn": "2026-12-07T22:09:48.000Z",
-          "wordCount": 21176,
+          "wordCount": 21181,
           "title": "Don’t Look Now, but Trump Is Trying to Steal the Red Cross",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/a44116af-ff93-4549-b388-78f763f0059d.jpeg?crop=1xw:0.749633967789xh;center,top&resize=1200:*"
         }
@@ -1154,22 +1214,6 @@
             "type": "audio/mpeg"
           },
           "imageUrl": null
-        },
-        {
-          "id": "https://www.flowstate.fm/p/liz-harris",
-          "author": "Flow State",
-          "description": "Today we’re listening to Liz Harris, an American ambient musician from California.",
-          "link": "https://www.flowstate.fm/p/liz-harris",
-          "publishedOn": "2026-12-07T08:02:09.000Z",
-          "wordCount": null,
-          "title": "Liz Harris",
-          "itunes": {},
-          "enclosure": {
-            "url": "https://substackcdn.com/image/fetch/$s_!aV0u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa87a550-2fd6-45b6-a14e-f4ee160478ad_1852x1470.png",
-            "length": "0",
-            "type": "image/jpeg"
-          },
-          "imageUrl": "https://substackcdn.com/image/fetch/$s_!aV0u!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa87a550-2fd6-45b6-a14e-f4ee160478ad_1852x1470.png"
         }
       ]
     },
