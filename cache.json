@@ -153,6 +153,16 @@
       "siteUrl": "https://planet.emacslife.com/",
       "articles": [
         {
+          "id": "https://thanosapollo.org/posts/romacs-over-9000/",
+          "author": null,
+          "description": "I wanted to call this post “IT’S OVER 9000!”\nThen I made the buffer bigger.\nRomacs 0.3.0 is out :)\nWitness the Power of Logarithms, Mortals\nBehold, the buffer that brought GNU Emacs to its knees.\n* Stage 01...\n* Stage 02...\n* Summary\n\n\nPut point on the first heading.  How do you get to the summary?\nC-n C-n\nI may have neglected to mention that each of those little ...\nhides 4 million lines of logs.  I even made them pretty.  Bold,\nitalic, bold, italic, all the way down.\nI had Elisp do the trip 24 times, jumping back to the top each time.\nGNU Emacs took 80 seconds.  Romacs took half a millisecond.\nThat’s roughly 157,000x faster for the 48 calls to next-line.\nA slower interpreter puts me at a disadvantage?\nWho decided that?\nLet’s increase n.\nLines per fold\n\t\t\t\t\tRomacs (ms)\n\t\t\t\t\tGNU Emacs 31.1…",
+          "link": "https://thanosapollo.org/posts/romacs-over-9000/",
+          "publishedOn": "2026-12-17T00:00:00.000Z",
+          "wordCount": 1022,
+          "title": "Thanos Apollo: Romacs 0.3.0: 157,000x Faster than GNU Emacs (I can keep going)",
+          "imageUrl": null
+        },
+        {
           "id": "https://irreal.org/blog/?p=14285",
           "author": null,
           "description": "An Emacs 0-day.\n\n\nIt turns out that Emacs will unconditionally execute any Elisp code it finds in an VDHL project file. Yes, yes, I hear you. You don’t use VDHL and maybe even only vaguely know what it’s for. It doesn’t matter. VDHL mode is built in and will autoload when it sees a VDHL file.\n\n\nAs Sean Whitton says in the linked report, such a file could be included in a tarball or git repository having nothing to do with VDHL and Emacs would duly execute the Elisp in it. Fortunately, this is fixed in the upcoming Emacs 31.2 release and in the meantime, Whitton provides a patch if you don’t want to wait for 31.2.\n\n\nAs a practical matter, the Emacs user base is probably too small and too smart to be a worthwhile target for this sort of thing but it takes only one loser with a silly grudge to try to cause some mischief just for the sake of hurting perceived enemies.",
@@ -178,7 +188,7 @@
           "description": "I tested richmd-mode.el, my Emacs package that renders Markdown with overlays, on a 4,080-line document.\nInitial activation took 0.26s, yet redrawing after an edit froze Emacs for 2.8s to 9s.\nThree lifecycle traps caused that stall: double-tracking overlays, running initial rendering before registering hooks, and leaving buffer-invisibility-spec altered on teardown.\nBefore the fix, commit 10e3e55 spanned 1,472 lines, passed all 40 cort assertions, and built with 0 byte-compile warnings, yet all three Emacs Lisp pitfalls sat intact in the code.\nconao3/richmd-mode.el: A minor mode that shows Markdown in Emacs the way GitHub renders it\n\nRead the full post on Conao3 Notes",
           "link": "https://s.conao3.com/blog/2026/3bbd37",
           "publishedOn": "2026-12-16T05:24:00.000Z",
-          "wordCount": 2561,
+          "wordCount": 2554,
           "title": "Conao3 Notes: 0.26s to Enable, Seconds to Redraw: Quadratic Emacs Overlay Bugs and Minor-Mode Traps",
           "imageUrl": "https://s.conao3.com/og/blog/2026/3bbd37.png"
         },
@@ -188,7 +198,7 @@
           "description": "My 2024 guide, Getting Started with Emacs for 2025 (Japanese), depended on 16 external packages outside language-specific tools.\nEmacs 29 through 31.1 pulled keybinding guides, inline completion preview, EditorConfig, LSP, Tree-sitter mode remapping, and Git package installs into core, so a modern 2026 setup starts from built-in features.\nThis guide tests two minimal configurations on GNU Emacs 31.1: a 31-line built-in init.el with zero external packages, and a 73-line daily setup that adds leaf plus four completion packages.\nSee Seven Fun New Features in Emacs 31 for broader release highlights and Minimal Tree-sitter Setup in Emacs 31 for grammar configuration details.\nemacs-mirror/emacs: Mirror of GNU Emacs\n\nRead the full post on Conao3 Notes",
           "link": "https://s.conao3.com/blog/2026/5aa352",
           "publishedOn": "2026-12-16T01:11:00.000Z",
-          "wordCount": 2145,
+          "wordCount": 2138,
           "title": "Conao3 Notes: Modern Emacs 31 init.el in 2026: Built-ins, leaf, 4 Packages",
           "imageUrl": "https://s.conao3.com/og/blog/2026/5aa352.png"
         },
@@ -218,7 +228,7 @@
           "description": "Introduction\nContinuing the exploration of what is possible with the current state of AI agents and LLMs (2026-12-15, because this space is moving so fast), I’ve put together a small Ralph looping tool in emacs (on top of Opencode) and attempted to use it to drive a locally-running model on a machine with 16GB of VRAM.\nA “Ralph loop” is the simplest kind of AI “full automation.” In concept, it is simply this: wrap a script around an AI agent that looks like:",
           "link": "https://blog.fixermark.com/posts/2026/ralph-loops-in-emacs/",
           "publishedOn": "2026-12-15T17:20:53.000Z",
-          "wordCount": null,
+          "wordCount": 3846,
           "title": "Mark Tomczak: Ralph Loops in Emacs and attempting local-model development",
           "imageUrl": null
         },
@@ -338,7 +348,7 @@
           "description": "First of all, thank you!  I did not expect Romacs to get anywhere\nnear this much attention.\nIn hindsight, having Neon write a blog post titled Emacs in Rust, 180x\nFaster and Finally Multi-threaded was a terrible way of getting people\nto ask me what I want to do with Romacs.\nSo this time I’m using Astra!\nAnyways, I want to play and mod Elden Ring from the comfort of Romacs.\nThe Everything Program\nI’m dead serious about Elden Ring.  I want an “Everything Program”\nthat I can extend in any language, using Elisp as glue.\nGNU Emacs was my favorite piece of software.  I maintained an XMPP\nclient for it, wrote a spaced repetition system, a YouTube frontend\nand God knows how many lines of Elisp to make all of this work the\nway I wanted.\nHow much do I care about compatibility with GNU Emacs?  Somewh…",
           "link": "https://thanosapollo.org/posts/romacs-back-to-the-future/",
           "publishedOn": "2026-12-13T00:00:00.000Z",
-          "wordCount": 1833,
+          "wordCount": 1845,
           "title": "Thanos Apollo: Romacs: Back to the Future",
           "imageUrl": null
         },
@@ -408,7 +418,7 @@
           "description": "Romacs is a Rust implementation of the Emacs Lisp runtime, and its author Thanos Apollo's introduction post drew a lot of discussion on Hacker News.\nThe post's title promises \"180x Faster\", and the official benchmarks report up to 181x speedups in syntax parsing and 147x when opening a huge C header.\nIn the HN thread, one comment questioned how these numbers were presented.\nIt pointed out that keep-lines special cases sped up by 1200x pull the mean up to 180x while the median is 2.4x, and that daily use such as file I/O, scrolling, and cursor movement is closer to 1.4x.\nTo see what drives those gaps, I benchmarked Romacs v0.1.2 against GNU Emacs 31.1 on an isolated cloud Linux host.\nEveryday editing operations sit at a median of 1.6x, and native-compiled GNU Emacs (.eln) runs up to 7.5x faster than Romacs on Lisp microbenchmarks.\nThe large speedups concentrate in four GNU Emacs bottlenecks, so I wrote patches for the two fixable in Emacs Lisp and defaults and sent them to bug-gnu-emacs@gnu.org.\nromacs-org/romacs: A Lisp machine in Rust with native agent orchestration.\n\nRead the full post on Conao3 Notes",
           "link": "https://s.conao3.com/blog/2026/60f065",
           "publishedOn": "2026-12-11T16:59:00.000Z",
-          "wordCount": 2418,
+          "wordCount": 2411,
           "title": "Conao3 Notes: Benchmarking Romacs (\"up to 181x\"): Where GNU Emacs (.eln) Is 7.5x Faster, Plus 16.6x and 2x Patches",
           "imageUrl": "https://s.conao3.com/og/blog/2026/60f065.png"
         },
@@ -438,7 +448,7 @@
           "description": "Submitting a new Emacs package to MELPA triggers review round-trips because the required rules span separate documents covering file headers, license lines, symbol prefixes, and function quoting.\nI checked 7,481 packages across MELPA, GNU ELPA, NonGNU ELPA, and GitHub through my package directory Elispore, and 33.1% of MELPA packages and 15.8% of GitHub-only packages pass their applicable required rules.\nThis guide covers the top failure points from those 7,481 packages, a minimal .el template that passes Emacs batch checks, and a two-step verification workflow combining Elispore with melpazoid.\nThe quoted sources for each rule live on the Elispore rule reference page, and the checker source code lives in conao3/ts-elispore.\nconao3/ts-elispore: Find Emacs packages hosted on GitHub\n\nRead the full post on Conao3 Notes",
           "link": "https://s.conao3.com/blog/2026/972250",
           "publishedOn": "2026-12-11T03:33:00.000Z",
-          "wordCount": 2067,
+          "wordCount": 2060,
           "title": "Conao3 Notes: Checklist for Passing MELPA Rules and melpazoid on Your Emacs Package",
           "imageUrl": "https://s.conao3.com/og/blog/2026/972250.png"
         },
@@ -461,16 +471,6 @@
           "wordCount": 1106,
           "title": "Sacha Chua: Plugging Cohere Transcribe 2 Nano into my sachac/whisper.el speech recognition setup for Emacs",
           "imageUrl": null
-        },
-        {
-          "id": "https://pablomurad.com/cozy-emacs-end-of-year/",
-          "author": null,
-          "description": "The last Emacs post of 2026: a calendar that knows Brazilian holidays and the moon, an amigo secreto and inimigo secreto draw in Org that nobody can cheat, a presents table, a look back at the year with Org, and the toys hiding inside Emacs.",
-          "link": "https://pablomurad.com/cozy-emacs-end-of-year/",
-          "publishedOn": "2026-12-09T17:14:18.000Z",
-          "wordCount": 13804,
-          "title": "Pablo Murad: A cozy Emacs for the end of the year",
-          "imageUrl": "https://pablomurad.com/img/GcPEYDIKza-1200.jpeg"
         },
         {
           "id": "https://lars.ingebrigtsen.no/2026/12/09/gnus-manual/",
@@ -508,9 +508,9 @@
           "description": "The minimal-emacs.d project is a fast and lightweight minimal Emacs starter kit (init.el and early-init.el) that gives you full control over your configuration. It provides better defaults, an optimized startup, and a clean foundation for building your own vanilla Emacs setup. Each setting in minimal-emacs.d is carefully chosen to answer this question: does it provide a better default that modernizes Emacs while keeping it lightweight, fast and stable? In just a few minutes of applying what's in this README.md file, you will have a fully functional, high-performance Emacs configuration ready for work. You will bypass hours of configuration and the … Continue reading →",
           "link": "https://www.jamescherti.com/minimal-emacs-d/",
           "publishedOn": "2026-12-09T15:18:33.000Z",
-          "wordCount": null,
+          "wordCount": 20293,
           "title": "James Cherti: minimal-emacs.d - A lightweight Emacs starter kit with better defaults and an optimized startup [Release 1.6.1]",
-          "imageUrl": null
+          "imageUrl": "https://jamescherti.com/misc/og-james-cherti.jpg"
         },
         {
           "id": "https://ray-on-emacs.blogspot.com/2026/12/trying-org-social-again.html",
@@ -521,16 +521,6 @@
           "wordCount": 3444,
           "title": "Raymond Zeitler: Trying org-social, Again",
           "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdebG4xqUsOL2AoaV091_-brLnRgLGvQxTsK8sfdwHoK2WIb6Bz3_5MuZXAcn_qamxviyjva40dPQDbzjJVeaxG4MWVdTy_55WBJds_TjUYfAcu4qKKk0S_aL0EkhKz011uPdIf6YVKy1krDeeEZIjwQMeFHiXbkxTFczYSDhMxY0NTdYOYMpzBdEq7hY/w1200-h630-p-k-no-nu/trying-org-social.gif"
-        },
-        {
-          "id": "https://bicycleforyourmind.com/writeroom_writes_markdown",
-          "author": null,
-          "description": "wr - icon\nProduct: WriteRoom: Distraction-free writing app for Mac\nThis seems to be season for revivals. nvALT first and now a new version of WriteRoom. With version 4, WriteRoom now does Markdown. It was plain text in its earlier incarnations. It has joined the growing coterie of Markdown-based text editors. Jesse Grosjean, the developer of Bike Outliner, TaskPaper, and WriteRoom brings his usual high standards to the iconic WriteRoom in its latest incarnation.\nwr-iconic\nThe road-map for this review:\nSetting up WriteRoom.\nThe features important to me.\nMarketplace.\nSuggestions for the Developer.\nConclusion.\nSetting Up WriteRoom\nWriteRoom gives you all the customizing options you need to setup a Markdown-based text editor which suits your needs. The preferences are well-thought out and well…",
-          "link": "https://bicycleforyourmind.com/writeroom_writes_markdown",
-          "publishedOn": "2026-12-07T16:43:20.000Z",
-          "wordCount": 1402,
-          "title": "Bicycle for Your Mind: WriteRoom Writes Markdown",
-          "imageUrl": null
         }
       ]
     },
@@ -753,53 +743,13 @@
       "siteUrl": "https://www.sfgate.com/author/drew-magary/",
       "articles": [
         {
-          "id": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php-full",
+          "id": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php-full",
           "author": null,
-          "description": "I have made a tragic mistake in visiting House of Prime Rib’s kitchen two days before I get to actually eat at House of Prime Rib. I’m here early to meet co-owner Michael Betz, who, together with his brother Steven, took over the Nob Hill mainstay after their father, city legend Josef Betz, died in the fall of 2025. I’m also here to tour the kitchen and get a good, long look at all of the beef on display. This second part is the tactical error. I can talk about prime rib without working myself into an epicurean frenzy. But I cannot look at prime rib and maintain any sense of self-discipline. I cannot walk into the back of this restaurant, watch an HOPR chef unearth three palatial-sized rib roasts from a block of curing salt, and not want to pounce on that meat like I’m a starving puma.\n\nAl…",
-          "link": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php",
-          "publishedOn": "2026-12-17T04:43:08.299Z",
+          "description": "You have heard about the two Anthropic employees who, this week, publicly informed America that artificial intelligence could eradicate the whole of humanity within a decade, which is less time than it takes for your average Seamless order to arrive. If these gentlemen, Jacob Coxon and Evan Hubinger, are correct in their assessment, the beginning of our destruction may well have commenced a month ago right here in San Francisco.\n\nThe first shot fired in this looming war happened at a seemingly innocuous Cow Hollow storefront known as Andon Market. Back in August, Luna, the AI bot that serves as that store’s manager, fired one of its own employees. The employee in question was dinged by their virtual boss for being late to work, abandoning their post once they got there, and charging snacks…",
+          "link": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php",
+          "publishedOn": "2026-12-17T12:24:13.235Z",
           "wordCount": 177,
-          "title": "My brief, blinding love affair with House of Prime Rib",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php-full",
-          "author": null,
-          "description": "Joy. Joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy.\n\nCan you feel the joy, dear reader? I can. Tuesday night, voters nationwide handed the Democratic Party decisive power in both chambers of Congress. Democrats won in California, as they always do. But they also won in Michigan, and Georgia, and Wisconsin, and Texas. They might even win in Mississippi once all of the ballots are tallied. Mississippi! I didn’t even know they HAD voting in Mississippi! Holy crap! I wanna kiss all of you on the mouth, I’m so happy!\n\nNow, what happened Tuesday night doesn’t au…",
-          "link": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php",
-          "publishedOn": "2026-12-17T04:43:08.288Z",
-          "wordCount": 177,
-          "title": "I've got some demands for our new woke overlords",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/collegesports/article/andrew-luck-stanford-bureaucrat-22414827.php-full",
-          "author": null,
-          "description": "Come with me now to Palo Alto. We’re hopping in the car to make the more than 30-mile drive south of San Francisco to the bucolic campus of Stanford University, where former NFL star Andrew Luck awaits us. The Stanford campus remains as gorgeous, and sheltered, as ever. This is the ideal setting for gifted minds to construct their own realities, and Luck remains one of the more gifted minds that the sport of football has ever produced. Smart enough to read the most complicated defenses at a glance, and smart enough to leave the NFL when he realized that the life of a pro quarterback was making both him, and his wife Nicole, miserable. You could argue that Andrew Luck was too smart for the NFL. But is he smart enough to turn Stanford football into a national powerhouse? That’s what I’m here…",
-          "link": "https://www.sfgate.com/collegesports/article/andrew-luck-stanford-bureaucrat-22414827.php",
-          "publishedOn": "2026-12-17T04:43:08.287Z",
-          "wordCount": 177,
-          "title": "Andrew Luck is just another bureaucrat now",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php-full",
-          "author": null,
-          "description": "Come with me to Amy Tan’s house for a brief moment, won’t you? We won’t be there long; just enough to time to sit down with the author of “The Joy Luck Club” and have a deeply enlightening chat that leaves you and me spiritually revived.\n\nIt’s not an arduous journey to Tan’s home. She lives just across the Golden Gate bridge in Sausalito, along a tight hillside road that feels a bit more LA than San Francisco. Tan and her husband Lou moved here after living in San Francisco proper for over 30 years. Here on a steep hillside overlooking the bay, the couple built a house that looks nothing like the custom-built McMansions the average celebrity is likely to erect in their own honor. The Tan home feels like a home, all warm woods, open-air architecture, and an array of elaborate bird feeders t…",
-          "link": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php",
-          "publishedOn": "2026-12-17T04:43:08.285Z",
-          "wordCount": 177,
-          "title": "A visit to author Amy Tan’s gorgeous Sausalito home",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php-full",
-          "author": null,
-          "description": "There’s a midterm election coming on Nov. 3, which includes a race here in California to determine who will replace Gov. Gavin Newsom. On the blue side of the ticket is unremarkable Democrat Xavier Becerra, whose chief positive attribute is that he is not a Republican. On the red side is Steve Hilton, an immigrant from the U.K. who gained U.S. citizenship in 2021. Hilton’s most high-profile political experience came back in the early 2010s, when he served as an adviser to then-U.K. prime minister and alleged porcine enthusiast David Cameron. But that experience, plus a lengthy stint as a commentator for Fox News, was enough to convince Hilton that he not only should run for governor, but that he WILL be the state’s next governor.\n\nOn the surface, he makes for an attractive candidate. Hilto…",
-          "link": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php",
-          "publishedOn": "2026-12-17T04:43:08.283Z",
-          "wordCount": 177,
-          "title": "Steve Hilton is convinced he's going to win. Hahahaha.",
+          "title": "SF's AI-run store is losing money fast. After a visit, I'm not surprised.",
           "imageUrl": null
         },
         {
@@ -807,69 +757,19 @@
           "author": null,
           "description": "Quick: name the best croissant filling. If you’re a basic American like me, you only encounter basic croissant flavors: chocolate, almond, and ham and cheese. These are the norm, and they do the job well if you’re hungry and want to feel 10% more French. But surely, you’ve thought, there must be room for more fillings than that in the American croissant repertoire. Surely there must be a, like, fourth thing we can put into one. \n\nReader, I’m pleased to report that I have found one such worthy croissant filling, and it’s nothing you’d guess off the top of your head. But take one bite of it, and you’ll know I’m right. \n\nThe croissant in question is dubbed “brown butter cornmeal twice-baked,” and the bakery that sells it is San Francisco’s Butter & Crumble, owned by chef and self-dubbed “girl…",
           "link": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php",
-          "publishedOn": "2026-12-17T04:43:08.283Z",
+          "publishedOn": "2026-12-17T12:24:13.234Z",
           "wordCount": 177,
           "title": "I found one of America's best croissants in San Francisco",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php-full",
+          "id": "https://www.sfgate.com/collegesports/article/andrew-luck-stanford-bureaucrat-22414827.php-full",
           "author": null,
-          "description": "NOTE: This review contains spoilers for “You Can See Everything.”\n\nSometimes the best journalists are people who don’t even purport to be journalists. The late Anthony Bourdain was one such accidental herald, as was “Borat” star Sacha Baron Cohen before the gonzo comedian became recognizably famous no matter his alter ego. Let’s go ahead and add writer/performer Nathan Fielder to the list. You and I know Fielder best from “Nathan For You” and “The Rehearsal.” Everyone else is about to know him for “You Can See Everything,” a tag team effort with documentarian Lance Oppenheim that is not only the best film of 2026 so far, but also one of the finest works of journalism I’ve ever seen.\n\nThis movie arrives in theaters with plenty of deserved Oscar buzz. But in this case, a mere filmmaking awar…",
-          "link": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php",
-          "publishedOn": "2026-12-17T04:43:08.282Z",
+          "description": "Come with me now to Palo Alto. We’re hopping in the car to make the more than 30-mile drive south of San Francisco to the bucolic campus of Stanford University, where former NFL star Andrew Luck awaits us. The Stanford campus remains as gorgeous, and sheltered, as ever. This is the ideal setting for gifted minds to construct their own realities, and Luck remains one of the more gifted minds that the sport of football has ever produced. Smart enough to read the most complicated defenses at a glance, and smart enough to leave the NFL when he realized that the life of a pro quarterback was making both him, and his wife Nicole, miserable. You could argue that Andrew Luck was too smart for the NFL. But is he smart enough to turn Stanford football into a national powerhouse? That’s what I’m here…",
+          "link": "https://www.sfgate.com/collegesports/article/andrew-luck-stanford-bureaucrat-22414827.php",
+          "publishedOn": "2026-12-17T12:24:13.233Z",
           "wordCount": 177,
-          "title": "Elizabeth Holmes' fiance is the worst man in America. Now we have him on tape.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/food/article/californios-review-22484061.php-full",
-          "author": null,
-          "description": "There is exactly one three-starred Michelin-rated Mexican restaurant in the world, and somewhat rudely, it’s not in Mexico. It’s Californios, a $450 prix fixe gastronomic temple tucked away on 11th Street in the SoMa neighborhood of San Francisco. \n\nYou already know this kind of restaurant simply from the price point (which rose $50 since my visit, from $325 to $375 before tax/tip/drinks), and from the fact that it got the notice of the fabled Michelin judges this year, who went so far as to declare it the best Mexican restaurant in the world. Is this the kind of place custom made for its patrons to boast about having dined there? Of course. Does the 12-course tasting menu include fantasy novel ingredients such as “chickweed”? You bet it does. Do certain dishes come with tweezers? Bitch, y…",
-          "link": "https://www.sfgate.com/food/article/californios-review-22484061.php",
-          "publishedOn": "2026-12-17T04:43:08.281Z",
-          "wordCount": 177,
-          "title": "The 'best Mexican restaurant in the world' is in SF. It only cost me $500.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php-full",
-          "author": null,
-          "description": "If you’re an American man of a certain age, the pedigree behind “The Further Mis-Adventures of Cliff Booth” (which opens theatrically this week before streaming on Netflix in late December) had you downing Big Kahuna Burgers in celebration before the trailer had even dropped. Here’s a movie directed by the legendary David Fincher, who was also behind the camera for “Fight Club,” one of the defining bro movies of my generation. Better yet, this movie was scripted by Quentin Tarantino, who wrote and directed every other defining bro movie of my generation: “Reservoir Dogs,” “Pulp Fiction,” the “Kill Bill” saga, and on and on. Tarantino rarely lets other directors shoot his credited scripts. One previous example, 1993’s “True Romance,” just happens to be one of my favorite movies of all time.…",
-          "link": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php",
-          "publishedOn": "2026-12-17T04:43:08.280Z",
-          "wordCount": 177,
-          "title": "Quentin Tarantino goes back to his bad old habits in his new sequel",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php-full",
-          "author": null,
-          "description": "You have heard about the two Anthropic employees who, this week, publicly informed America that artificial intelligence could eradicate the whole of humanity within a decade, which is less time than it takes for your average Seamless order to arrive. If these gentlemen, Jacob Coxon and Evan Hubinger, are correct in their assessment, the beginning of our destruction may well have commenced a month ago right here in San Francisco.\n\nThe first shot fired in this looming war happened at a seemingly innocuous Cow Hollow storefront known as Andon Market. Back in August, Luna, the AI bot that serves as that store’s manager, fired one of its own employees. The employee in question was dinged by their virtual boss for being late to work, abandoning their post once they got there, and charging snacks…",
-          "link": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php",
-          "publishedOn": "2026-12-17T04:43:08.278Z",
-          "wordCount": 177,
-          "title": "SF's AI-run store is losing money fast. After a visit, I'm not surprised.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php-full",
-          "author": null,
-          "description": "I am not a rock star, although I like to imagine myself as one. I imagine it so, so hard: packed stadiums, crowds numbering five figures going wild as I take my shirt off, shady managers hanging out backstage ready to ply me with Hefty bags full of pharmaceutical cocaine. But it’s too late for me, on the cusp of 50, to actually become a rock star — it certainly couldn’t be a skill or charisma issue, no sir — which is why there’s a tiny slice of the hospitality industry that exists to make patrons like me FEEL like rock stars, if only for a brief moment. \n\nThis is where the legendary Phoenix Hotel, plopped down on Eddy Street right in the middle of San Francisco’s Tenderloin neighborhood, comes in.\n\nI have stayed at many hotels in San Francisco, but all of them were hotel hotels. Elevator b…",
-          "link": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php",
-          "publishedOn": "2026-12-17T04:43:08.277Z",
-          "wordCount": 177,
-          "title": "San Francisco's best hotel cannot be killed",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php-full",
-          "author": null,
-          "description": "The NFL’s Coach of the Year is an inherently stupid award. Unless you’re 1989 George Seifert, a great head coaching job is one that’s performed over the span of many years. Isolating the honor to a single season often ends up rewarding men who, often owing to good fortune, coax a winning season out of a formerly losing team. Matt Nagy, who sucked, has won Coach of the Year. Brian Daboll, who also sucks, has won Coach of the Year. Kevin Stefanski, who sucks but is handsome, has also won Coach of the Year. Twice. Meanwhile, 49ers head coach Kyle Shanahan, who is far superior to the three men I just listed, has never won it.\n\nThat will change this winter, because Shanny will finally get his due. He may not win the Super Bowl — that’s an honor that has also eluded him thus far — but go ahead a…",
-          "link": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php",
-          "publishedOn": "2026-12-17T04:43:08.275Z",
-          "wordCount": 177,
-          "title": "Kyle Shanahan is insane, unlikable and the best coach in the NFL",
+          "title": "Andrew Luck is just another bureaucrat now",
           "imageUrl": null
         },
         {
@@ -877,19 +777,49 @@
           "author": null,
           "description": "There’s a good chance you’ve heard of Tadich Grill, given that the restaurant is older than San Francisco itself. It’s existed in one form or another since 1849, when it opened under the name Coffee Stand. That was one year before the city of San Francisco was formally incorporated, and 118 years before the restaurant moved to its current location on California Street in the Financial District. Tadich has been doling out fresh seafood and mesquite-grilled slabs of meat to patrons through a lifespan that has included multiple earthquakes, two world wars, Prohibition and multiple pandemics. It’s not merely the oldest restaurant in San Francisco, but in all of California. An eternal landmark. I only needed to walk through its doors on an early evening this August to understand why.\n\nActually,…",
           "link": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php",
-          "publishedOn": "2026-12-17T04:43:08.272Z",
+          "publishedOn": "2026-12-17T12:24:13.229Z",
           "wordCount": 177,
           "title": "I tried the $60 cioppino at San Francisco's oldest restaurant",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php-full",
+          "id": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php-full",
           "author": null,
-          "description": "A few days ago, you were minding your own business, unconcerned about Jensen Huang or his penis. Perhaps you were still celebrating last week’s election results, and the mild improvement to civilization those results portended. When suddenly, out of nowhere, the name JENSEN HUANG was all over your internet, your nightly news, perhaps even your group text chains. Now you can’t stop hearing about this man, or about how he and his libido got trapped in a byzantine web of international intrigue that involves multitrillion-dollar companies, Silicon Valley, China, the president of the United States, and the growing scourge of artificial intelligence. Who is this Jensen Huang fella, and what exactly has he gotten America into?\n\nReader, fear not. I am a licensed journaltician, and I have a penis o…",
-          "link": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php",
-          "publishedOn": "2026-12-17T04:43:08.269Z",
+          "description": "There’s a midterm election coming on Nov. 3, which includes a race here in California to determine who will replace Gov. Gavin Newsom. On the blue side of the ticket is unremarkable Democrat Xavier Becerra, whose chief positive attribute is that he is not a Republican. On the red side is Steve Hilton, an immigrant from the U.K. who gained U.S. citizenship in 2021. Hilton’s most high-profile political experience came back in the early 2010s, when he served as an adviser to then-U.K. prime minister and alleged porcine enthusiast David Cameron. But that experience, plus a lengthy stint as a commentator for Fox News, was enough to convince Hilton that he not only should run for governor, but that he WILL be the state’s next governor.\n\nOn the surface, he makes for an attractive candidate. Hilto…",
+          "link": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php",
+          "publishedOn": "2026-12-17T12:24:13.228Z",
           "wordCount": 177,
-          "title": "It turns out Jensen Huang is just as awful as the other tech overlords",
+          "title": "Steve Hilton is convinced he's going to win. Hahahaha.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/food/article/californios-review-22484061.php-full",
+          "author": null,
+          "description": "There is exactly one three-starred Michelin-rated Mexican restaurant in the world, and somewhat rudely, it’s not in Mexico. It’s Californios, a $450 prix fixe gastronomic temple tucked away on 11th Street in the SoMa neighborhood of San Francisco. \n\nYou already know this kind of restaurant simply from the price point (which rose $50 since my visit, from $325 to $375 before tax/tip/drinks), and from the fact that it got the notice of the fabled Michelin judges this year, who went so far as to declare it the best Mexican restaurant in the world. Is this the kind of place custom made for its patrons to boast about having dined there? Of course. Does the 12-course tasting menu include fantasy novel ingredients such as “chickweed”? You bet it does. Do certain dishes come with tweezers? Bitch, y…",
+          "link": "https://www.sfgate.com/food/article/californios-review-22484061.php",
+          "publishedOn": "2026-12-17T12:24:13.224Z",
+          "wordCount": 177,
+          "title": "The 'best Mexican restaurant in the world' is in SF. It only cost me $500.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php-full",
+          "author": null,
+          "description": "NOTE: This review contains spoilers for “You Can See Everything.”\n\nSometimes the best journalists are people who don’t even purport to be journalists. The late Anthony Bourdain was one such accidental herald, as was “Borat” star Sacha Baron Cohen before the gonzo comedian became recognizably famous no matter his alter ego. Let’s go ahead and add writer/performer Nathan Fielder to the list. You and I know Fielder best from “Nathan For You” and “The Rehearsal.” Everyone else is about to know him for “You Can See Everything,” a tag team effort with documentarian Lance Oppenheim that is not only the best film of 2026 so far, but also one of the finest works of journalism I’ve ever seen.\n\nThis movie arrives in theaters with plenty of deserved Oscar buzz. But in this case, a mere filmmaking awar…",
+          "link": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php",
+          "publishedOn": "2026-12-17T12:24:13.222Z",
+          "wordCount": 177,
+          "title": "Elizabeth Holmes' fiance is the worst man in America. Now we have him on tape.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php-full",
+          "author": null,
+          "description": "I am not a rock star, although I like to imagine myself as one. I imagine it so, so hard: packed stadiums, crowds numbering five figures going wild as I take my shirt off, shady managers hanging out backstage ready to ply me with Hefty bags full of pharmaceutical cocaine. But it’s too late for me, on the cusp of 50, to actually become a rock star — it certainly couldn’t be a skill or charisma issue, no sir — which is why there’s a tiny slice of the hospitality industry that exists to make patrons like me FEEL like rock stars, if only for a brief moment. \n\nThis is where the legendary Phoenix Hotel, plopped down on Eddy Street right in the middle of San Francisco’s Tenderloin neighborhood, comes in.\n\nI have stayed at many hotels in San Francisco, but all of them were hotel hotels. Elevator b…",
+          "link": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php",
+          "publishedOn": "2026-12-17T12:24:13.218Z",
+          "wordCount": 177,
+          "title": "San Francisco's best hotel cannot be killed",
           "imageUrl": null
         },
         {
@@ -897,9 +827,69 @@
           "author": null,
           "description": "There’s an election next week, which means that you and I are currently being bombarded, ceaselessly, with unwanted voices. Here’s one such voice that, alas, we cannot vote out of office come Tuesday:\n\nThat’s ESPN commentator and one-man pandemic Pat McAfee. If you’re unfamiliar with McAfee’s work, I envy you. No seriously, if I could trade bodies with you right now, I’d do it in a heartbeat. I don’t even care if you’re 85 and dying of gonorrhea, I’d still do it. That’s just how much I can’t stand Pat McAfee.\n\n\nAdvertisement\nArticle continues below this ad\n\n\nAnd I’m hardly alone. The clip you see up above is McAfee’s response to the harassment (NOTE: term used with ultimate generosity) he endured before co-hosting “College GameDay” for the four-letter live from the Salt Lake City campus of…",
           "link": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php",
-          "publishedOn": "2026-12-17T04:43:08.261Z",
+          "publishedOn": "2026-12-17T12:24:13.198Z",
           "wordCount": 177,
           "title": "Everybody hates Pat McAfee",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php-full",
+          "author": null,
+          "description": "Joy. Joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy.\n\nCan you feel the joy, dear reader? I can. Tuesday night, voters nationwide handed the Democratic Party decisive power in both chambers of Congress. Democrats won in California, as they always do. But they also won in Michigan, and Georgia, and Wisconsin, and Texas. They might even win in Mississippi once all of the ballots are tallied. Mississippi! I didn’t even know they HAD voting in Mississippi! Holy crap! I wanna kiss all of you on the mouth, I’m so happy!\n\nNow, what happened Tuesday night doesn’t au…",
+          "link": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php",
+          "publishedOn": "2026-12-17T12:24:13.196Z",
+          "wordCount": 177,
+          "title": "I've got some demands for our new woke overlords",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php-full",
+          "author": null,
+          "description": "A few days ago, you were minding your own business, unconcerned about Jensen Huang or his penis. Perhaps you were still celebrating last week’s election results, and the mild improvement to civilization those results portended. When suddenly, out of nowhere, the name JENSEN HUANG was all over your internet, your nightly news, perhaps even your group text chains. Now you can’t stop hearing about this man, or about how he and his libido got trapped in a byzantine web of international intrigue that involves multitrillion-dollar companies, Silicon Valley, China, the president of the United States, and the growing scourge of artificial intelligence. Who is this Jensen Huang fella, and what exactly has he gotten America into?\n\nReader, fear not. I am a licensed journaltician, and I have a penis o…",
+          "link": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php",
+          "publishedOn": "2026-12-17T12:24:13.194Z",
+          "wordCount": 177,
+          "title": "It turns out Jensen Huang is just as awful as the other tech overlords",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php-full",
+          "author": null,
+          "description": "Come with me to Amy Tan’s house for a brief moment, won’t you? We won’t be there long; just enough to time to sit down with the author of “The Joy Luck Club” and have a deeply enlightening chat that leaves you and me spiritually revived.\n\nIt’s not an arduous journey to Tan’s home. She lives just across the Golden Gate bridge in Sausalito, along a tight hillside road that feels a bit more LA than San Francisco. Tan and her husband Lou moved here after living in San Francisco proper for over 30 years. Here on a steep hillside overlooking the bay, the couple built a house that looks nothing like the custom-built McMansions the average celebrity is likely to erect in their own honor. The Tan home feels like a home, all warm woods, open-air architecture, and an array of elaborate bird feeders t…",
+          "link": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php",
+          "publishedOn": "2026-12-17T12:24:13.190Z",
+          "wordCount": 177,
+          "title": "A visit to author Amy Tan’s gorgeous Sausalito home",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php-full",
+          "author": null,
+          "description": "If you’re an American man of a certain age, the pedigree behind “The Further Mis-Adventures of Cliff Booth” (which opens theatrically this week before streaming on Netflix in late December) had you downing Big Kahuna Burgers in celebration before the trailer had even dropped. Here’s a movie directed by the legendary David Fincher, who was also behind the camera for “Fight Club,” one of the defining bro movies of my generation. Better yet, this movie was scripted by Quentin Tarantino, who wrote and directed every other defining bro movie of my generation: “Reservoir Dogs,” “Pulp Fiction,” the “Kill Bill” saga, and on and on. Tarantino rarely lets other directors shoot his credited scripts. One previous example, 1993’s “True Romance,” just happens to be one of my favorite movies of all time.…",
+          "link": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php",
+          "publishedOn": "2026-12-17T12:24:13.188Z",
+          "wordCount": 177,
+          "title": "Quentin Tarantino goes back to his bad old habits in his new sequel",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php-full",
+          "author": null,
+          "description": "I have made a tragic mistake in visiting House of Prime Rib’s kitchen two days before I get to actually eat at House of Prime Rib. I’m here early to meet co-owner Michael Betz, who, together with his brother Steven, took over the Nob Hill mainstay after their father, city legend Josef Betz, died in the fall of 2025. I’m also here to tour the kitchen and get a good, long look at all of the beef on display. This second part is the tactical error. I can talk about prime rib without working myself into an epicurean frenzy. But I cannot look at prime rib and maintain any sense of self-discipline. I cannot walk into the back of this restaurant, watch an HOPR chef unearth three palatial-sized rib roasts from a block of curing salt, and not want to pounce on that meat like I’m a starving puma.\n\nAl…",
+          "link": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php",
+          "publishedOn": "2026-12-17T12:24:13.181Z",
+          "wordCount": 177,
+          "title": "My brief, blinding love affair with House of Prime Rib",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php-full",
+          "author": null,
+          "description": "The NFL’s Coach of the Year is an inherently stupid award. Unless you’re 1989 George Seifert, a great head coaching job is one that’s performed over the span of many years. Isolating the honor to a single season often ends up rewarding men who, often owing to good fortune, coax a winning season out of a formerly losing team. Matt Nagy, who sucked, has won Coach of the Year. Brian Daboll, who also sucks, has won Coach of the Year. Kevin Stefanski, who sucks but is handsome, has also won Coach of the Year. Twice. Meanwhile, 49ers head coach Kyle Shanahan, who is far superior to the three men I just listed, has never won it.\n\nThat will change this winter, because Shanny will finally get his due. He may not win the Super Bowl — that’s an honor that has also eluded him thus far — but go ahead a…",
+          "link": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php",
+          "publishedOn": "2026-12-17T12:24:13.173Z",
+          "wordCount": 177,
+          "title": "Kyle Shanahan is insane, unlikable and the best coach in the NFL",
           "imageUrl": null
         }
       ]
@@ -910,12 +900,22 @@
       "siteUrl": "https://www.esquire.com/news-politics/",
       "articles": [
         {
+          "id": "http://www.esquire.com/news-politics/a74616214/deb-haaland-what-ive-learned/",
+          "author": null,
+          "description": "Governor-elect of New Mexico, 66, Albuquerque",
+          "link": "https://www.esquire.com/news-politics/a74616214/deb-haaland-what-ive-learned/",
+          "publishedOn": "2026-12-17T12:00:00.000Z",
+          "wordCount": 19085,
+          "title": "What I’ve Learned: Deb Haaland",
+          "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/00f14834-d740-46b0-8e0b-32819e62003a.jpg?crop=0.964xw:0.387xh;0.015xw,0.098xh&resize=1200:*"
+        },
+        {
           "id": "http://www.esquire.com/news-politics/a74615432/grey-beard-what-ive-learned/",
           "author": null,
           "description": "Appalachian Trail thru-hiker; 91; Bartlett, Tennessee",
           "link": "https://www.esquire.com/news-politics/a74615432/grey-beard-what-ive-learned/",
           "publishedOn": "2026-12-15T12:00:00.000Z",
-          "wordCount": 19037,
+          "wordCount": 18996,
           "title": "What I’ve Learned: F. Dale “Grey Beard” Saunders",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/473d968e-93d3-4c8b-adaa-6006e1514338.jpg?crop=1xw:0.5xh;0xw,0.097xh&resize=1200:*"
         },
@@ -945,7 +945,7 @@
           "description": "Once again, Mr. International Sex Machine Goes to Washington does not go well.",
           "link": "https://www.esquire.com/news-politics/politics/a74679130/jensen-huang-congress/",
           "publishedOn": "2026-12-11T21:29:21.000Z",
-          "wordCount": 25625,
+          "wordCount": 25651,
           "title": "Jensen Huang May Be the Worst Witness on His Own Behalf the World Has Ever Seen",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/97d0cc0d-5274-4df6-a69c-25d4077aa734.jpeg?crop=1xw:0.75xh;0xw,0.223xh&resize=1200:*"
         },
@@ -995,7 +995,7 @@
           "description": "The president went on TV to brag about it, which can only mean he knew what kind of BS he was pulling when he orchestrated CEO Jensen Huang’s return.",
           "link": "https://www.esquire.com/news-politics/politics/a74651650/trump-nvidia-stock-wealth-jensen-huang-return/",
           "publishedOn": "2026-12-09T15:58:44.000Z",
-          "wordCount": 19341,
+          "wordCount": 20369,
           "title": "You Don’t Want to Know How Much Money Trump Squeezed out of the Nvidia Scandal",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/214b7359-c52d-4ce8-bcb0-b05607e30b38.jpeg?crop=1xw:0.721420432966xh;center,top&resize=1200:*"
         },
@@ -1005,7 +1005,7 @@
           "description": "The president is just making up numbers now, huh?",
           "link": "https://www.esquire.com/news-politics/politics/a74651585/trump-prescription-drug-website-rfk-jr-costs/",
           "publishedOn": "2026-12-09T15:56:46.000Z",
-          "wordCount": 18958,
+          "wordCount": 18961,
           "title": "Trump Claimed That His Prescription-Drug Program Will Reduce Costs by 600 Percent, Which Is Simply Not How Math Works",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/8dc44af6-2003-4650-8c72-a41cc46534da.jpeg?crop=1xw:0.750853242321xh;center,top&resize=1200:*"
         },
@@ -1015,7 +1015,7 @@
           "description": "I’m sure it has nothing to do with the fact that he will soon have to vacate his position.",
           "link": "https://www.esquire.com/news-politics/politics/a74644198/john-thune-senate-majority-concessions/",
           "publishedOn": "2026-12-08T22:51:40.000Z",
-          "wordCount": 19549,
+          "wordCount": 19552,
           "title": "Gee, I Wonder Why Senate Majority Leader John Thune Has Suddenly Decided to Govern the Nation Properly",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/4f9beba6-b7bf-4b68-aa60-55cb5fbe99aa.jpeg?crop=1xw:0.74964838256xh;center,top&resize=1200:*"
         },
@@ -1025,7 +1025,7 @@
           "description": "State after state has tumbled into an unregulated wild kingdom full of grabbers and grifters with occasionally comic results.",
           "link": "https://www.esquire.com/news-politics/politics/a74643726/education-reform-united-states-private-public-schools/",
           "publishedOn": "2026-12-08T21:50:03.000Z",
-          "wordCount": 20339,
+          "wordCount": 20342,
           "title": "This New Wave of “Education Reform” Is Even More Batsh*t Than I Thought",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/9cd2b64a-d3a6-485e-9c0b-0f083dc4d79e.jpeg?crop=1xw:0.669421487603xh;center,top&resize=1200:*"
         },
@@ -1035,19 +1035,26 @@
           "description": "Oh, good, they’re monitoring our social-media posts now.",
           "link": "https://www.esquire.com/news-politics/politics/a74641612/ice-social-media-monitoring-hunger-strikes/",
           "publishedOn": "2026-12-08T18:10:54.000Z",
-          "wordCount": 21315,
+          "wordCount": 21318,
           "title": "ICE Has Taken a Disturbing Step Toward Becoming the Real-Life Thought Police",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/3b096ff1-37cf-4f46-9fca-11df35f75f02.jpeg?crop=1xw:0.749937515621xh;center,top&resize=1200:*"
-        },
+        }
+      ]
+    },
+    {
+      "title": "Old School Hop-Hop",
+      "feedUrl": "https://oldschool-hiphop.com/feed/",
+      "siteUrl": "https://oldschool-hiphop.com",
+      "articles": [
         {
-          "id": "http://www.esquire.com/news-politics/politics/a74633647/trump-scandals-red-cross/",
-          "author": null,
-          "description": "Lest we forget that Jensen Huang isn’t exactly the only scandal in town, let’s take a moment to count all the other griftaculars in Washington this week.",
-          "link": "https://www.esquire.com/news-politics/politics/a74633647/trump-scandals-red-cross/",
-          "publishedOn": "2026-12-07T22:09:48.000Z",
-          "wordCount": 21190,
-          "title": "Don’t Look Now, but Trump Is Trying to Steal the Red Cross",
-          "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/a44116af-ff93-4549-b388-78f763f0059d.jpeg?crop=1xw:0.749633967789xh;center,top&resize=1200:*"
+          "id": "https://oldschool-hiphop.com/?p=979",
+          "author": "schill",
+          "description": "Hip-hop has produced thousands of talented MCs, but only a select group has changed the way the art form is",
+          "link": "https://oldschool-hiphop.com/eric-b-rakim/the-25-best-mcs-in-hip-hop-history/",
+          "publishedOn": "2026-12-15T00:48:13.000Z",
+          "wordCount": 6658,
+          "title": "The 25 Best MCs in Hip-Hop History",
+          "imageUrl": null
         }
       ]
     },
@@ -1056,6 +1063,22 @@
       "feedUrl": "https://www.flowstate.fm/feed",
       "siteUrl": "https://www.flowstate.fm",
       "articles": [
+        {
+          "id": "https://www.flowstate.fm/p/pete-jolly",
+          "author": "Flow State",
+          "description": "Today we’re listening to Pete Jolly, an American pianist and composer from New Haven.",
+          "link": "https://www.flowstate.fm/p/pete-jolly",
+          "publishedOn": "2026-12-17T08:02:02.000Z",
+          "wordCount": null,
+          "title": "Pete Jolly",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!B6gL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392e206c-fa8b-44ae-85d5-63dbd8bb6f19_1982x1136.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!B6gL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F392e206c-fa8b-44ae-85d5-63dbd8bb6f19_1982x1136.png"
+        },
         {
           "id": "https://www.flowstate.fm/p/ayami-suzuki",
           "author": "Flow State",
