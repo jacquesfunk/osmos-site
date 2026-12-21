@@ -103,12 +103,22 @@
       "siteUrl": "https://planet.emacslife.com/",
       "articles": [
         {
+          "id": "https://emacs.dyerdwelling.family/emacs/20261218102235-emacs--trying-opencode-el-detached-worktrees-magit-and-a-fast-forward-by-hash/",
+          "author": null,
+          "description": "opencode.el a bit of a run out (now available on MELPA), I currently use opencode in the terminal and I think I have found a good workflow (readline certainly helps!) but it would be nice to find a package/workflow that I can use in Emacs - the ones I have tried so far just haven't quite felt right and I don't want to run it through a terminal emulator.\n\n\n\n\n\n\n\n\n\nI gave opencode.el a small job on my emeld project: I'm also currently playing around with worktrees in git and getting more famililar with magit, so there is a lot going on here, its Christmas, I have some free time, so why not!\n\n\n\nIn Emacs, I initially created a new session with the opencode.el command opencode-new-worktree so this points OpenCode to a new worktree which did not touch my working checkout in /home/jdyer/source/rep…",
+          "link": "https://emacs.dyerdwelling.family/emacs/20261218102235-emacs--trying-opencode-el-detached-worktrees-magit-and-a-fast-forward-by-hash/",
+          "publishedOn": "2026-12-21T09:40:00.000Z",
+          "wordCount": null,
+          "title": "James Dyer: Trying opencode.el: Detached Worktrees and a Magit Fast-Forward by Hash!",
+          "imageUrl": null
+        },
+        {
           "id": "http://en.andros.dev/blog/76095fbd/emacs-pricing-plans/",
           "author": null,
           "description": "Just for fun, let's imagine for a moment that Emacs wasn't free. What would it cost? What features would each plan include? We could split it into subscription plans, where the most basic features would be free, and the advanced ones would be limited in the cheap plans and unlimited in the expensive ones.\nPlans\nFree\n€0/month. Forever.\n1 buffer: *scratch*.\n1 window.\n1 theme: light theme only.\nKill ring with 1 item: you can only paste the last thing you cut.\nM-x limited to 10 commands.\nfill-column set to 40 columns.\nM-x doctor: 3 therapy sessions per month.\nM-x tetris with ads between pieces.\nCommunity support.\nBasic\n€4.99/month. Perfect for personal projects.\nEverything in Free, plus:\nUnlimited buffers.\n2 windows (C-x 2 or C-x 3, not both).\nSyntax highlighting with font-lock-mode.\nIncrement…",
           "link": "http://en.andros.dev/blog/76095fbd/emacs-pricing-plans/",
           "publishedOn": "2026-12-20T15:28:02.000Z",
-          "wordCount": 1611,
+          "wordCount": 1603,
           "title": "Andros Fenollosa: Emacs Pricing Plans",
           "imageUrl": "https://img.andros.dev/nBgRNg17UB_JOm4H0xVbgc4r7Pg=/600x0/filters:format(avif):quality(85)/https://andros.dev/media/thumbnails/ai_thumbnail_94e69e19.png"
         },
@@ -171,16 +181,6 @@
           "wordCount": 1975,
           "title": "Alvaro Ramirez: agent-shell 1.0",
           "imageUrl": "https://xenodium.com/share.png"
-        },
-        {
-          "id": "https://pablomurad.com/tramp-in-depth/",
-          "author": null,
-          "description": "TRAMP turns a file name into a trip: SSH, sudo, a jump host or a Docker container, all from inside Emacs. How the paths work, what the first connection does, multi-hop chains, root edits, containers, big files and speed settings, all tested on real servers.",
-          "link": "https://pablomurad.com/tramp-in-depth/",
-          "publishedOn": "2026-12-18T14:32:21.000Z",
-          "wordCount": 13222,
-          "title": "Pablo Murad: TRAMP in depth: every server inside Emacs",
-          "imageUrl": "https://pablomurad.com/img/7A33cjIBHi-1200.jpeg"
         },
         {
           "id": "https://xenodium.com/from-scansnap-home-to-miniscan",
@@ -451,36 +451,6 @@
           "wordCount": 528,
           "title": "Protesilaos: Emacs: denote-sequence version 0.4.0",
           "imageUrl": "https://protesilaos.com/assets/images/brand/protesilaos-logo.png"
-        },
-        {
-          "id": "https://rahuljuliato.com/posts/smolnet",
-          "author": null,
-          "description": "Back in June I announced a Gemini mirror of this\nblog. It started as a side thing, a script that turned my Markdown posts into\ngemtext, and it pulled me further in than I expected.\nBefore the year ends, here is the bigger version. This blog now also has a home\non the small net, with three protocols on one address:\ngemini://smolnet.rahuljuliato.com\ngopher://smolnet.rahuljuliato.com\nfinger rahul@smolnet.rahuljuliato.com\n\nThe old gemini://gemini.rahuljuliato.com keeps working with the same\ncertificate, so your bookmarks stay fine.\n\"Small net\" is what people call this corner of the internet: Gemini,\nGopher, finger and the folks around them, living next to the web\ninstead of on it.  \"Smolnet\" is the same thing with internet slang's\ncute spelling of \"small\", that's why the subdomain got that one…",
-          "link": "https://rahuljuliato.com/posts/smolnet",
-          "publishedOn": "2026-12-11T20:51:00.000Z",
-          "wordCount": 2909,
-          "title": "Rahul Juliato: Expanding on the Smolnet",
-          "imageUrl": "/assets/blog/posts/smolnet.png"
-        },
-        {
-          "id": "https://www.blogbyben.com/2026/12/claude-code-in-emacs-three-frustrations.html",
-          "author": null,
-          "description": "This is a Just the Facts (JTF) post: generated by AI from my own raw material (voice memos, session notes) and a short outline I wrote, then checked by me. What's a JTF?\nClaude Code is my main way of using AI, and I run it inside Emacs with claude-code-ide. It mostly works out of the box, but a few small frustrations piled up over time, and these are the three I finally fixed.\nThe setup\nRunning Claude inside Emacs means it sits right next to everything else I do. Editing, shell work and org work all happen in the same place.\nFixes 1 and 2 are small pieces of elisp. Fix 3 is elisp plus one shell script, claudeassist.\nOne decision first: EAT over vterm\nClaude Code is a terminal app, so Emacs needs a terminal package to run it. I used vterm for a while, then switched to EAT.\nEAT is written en…",
-          "link": "https://www.blogbyben.com/2026/12/claude-code-in-emacs-three-frustrations.html",
-          "publishedOn": "2026-12-11T19:57:00.000Z",
-          "wordCount": null,
-          "title": "Ben Simon: Claude Code in Emacs: Three Frustrations, Three Fixes",
-          "imageUrl": null
-        },
-        {
-          "id": "https://s.conao3.com/blog/2026/60f065",
-          "author": null,
-          "description": "Romacs is a Rust implementation of the Emacs Lisp runtime, and its author Thanos Apollo's introduction post drew a lot of discussion on Hacker News.\nThe post's title promises \"180x Faster\", and the official benchmarks report up to 181x speedups in syntax parsing and 147x when opening a huge C header.\nIn the HN thread, one comment questioned how these numbers were presented.\nIt pointed out that keep-lines special cases sped up by 1200x pull the mean up to 180x while the median is 2.4x, and that daily use such as file I/O, scrolling, and cursor movement is closer to 1.4x.\nTo see what drives those gaps, I benchmarked Romacs v0.1.2 against GNU Emacs 31.1 on an isolated cloud Linux host.\nEveryday editing operations sit at a median of 1.6x, and native-compiled GNU Emacs (.eln) runs up to 7.5x faster than Romacs on Lisp microbenchmarks.\nThe large speedups concentrate in four GNU Emacs bottlenecks, so I wrote patches for the two fixable in Emacs Lisp and defaults and sent them to bug-gnu-emacs@gnu.org.\nromacs-org/romacs: A Lisp machine in Rust with native agent orchestration.\n\nRead the full post on Conao3 Notes",
-          "link": "https://s.conao3.com/blog/2026/60f065",
-          "publishedOn": "2026-12-11T16:59:00.000Z",
-          "wordCount": 2416,
-          "title": "Conao3 Notes: Romacs vs GNU Emacs (.eln): Real Benchmarks and 16.6x Fixes",
-          "imageUrl": "https://s.conao3.com/og/blog/2026/60f065.png"
         }
       ]
     },
@@ -492,40 +462,40 @@
         {
           "id": "https://defector.com/?p=245399",
           "author": "David Roth",
-          "description": "On what was almost the decisive play in the last game of Saturday's College Football Playoff slate, Miami DE Marquise Lightfoot hit Texas Tech QB Thomas Castellanos about as hard as I have ever seen a quarterback get hit. Late in the fourth quarter, with the game tied at 17 and Tech facing a third down on Miami's 16, Lightfoot arrived very violently at Castellanos's sternum, unblocked and apparently unseen. \nThe resulting tackle was clean, vigorous, and got Castellanos much closer to parallel with the turf than is advisable. The ball popped out of his hand and was scooped up by Hurricanes DT Ahmad Moten Sr., who was on his way to a supremely leisurely touchdown return when officials whistled the play dead. The call, which was upheld by review to the instant and resounding disbelief of TNT's broadcasting crew and rules expert, was that Castellanos had been down before the ball came loose. In certain frames of the replay, Castellanos appears to have control of the ball, albeit more or less by holding its narrowest end between his index finger and his thumb. In motion, it looked very much like Lightfoot's tackle had succeeded in dislodging both the ball and Castellanos's immortal soul. \n\nhttps://bsky.app/profile/cjzero.bsky.social/post/3n535hao5w22f",
+          "description": "On what was almost the decisive play in the last game of Saturday's College Football Playoff slate, Miami DE Marquise Lightfoot hit Texas Tech QB Thomas Castellanos about as hard as I have ever seen a quarterback get hit. Late in the fourth quarter, with the game tied at 17 and Tech facing a third down on Miami's 16, Lightfoot arrived very violently at Castellanos's sternum, unblocked and apparently unseen. \nThe resulting tackle was clean, vigorous, and got Castellanos much closer to parallel with the turf than is advisable. The ball popped out of his hand and was scooped up by Hurricanes DT Ahmad Moten Sr., who was on his way to a supremely leisurely touchdown return when officials whistled the play dead. The call, which was upheld by review to the instant and resounding disbelief of TNT's broadcasting crew and rules expert, was that Castellanos had been down before the ball came loose. In certain frames of the replay, Castellanos appears to have control of the ball, albeit more or less by holding its narrowest end between his index finger and his thumb. In motion, it looked very much like Lightfoot's tackle had succeeded in dislodging both the ball and Castellanos's immortal soul.\n\nhttps://bsky.app/profile/cjzero.bsky.social/post/3n535hao5w22f",
           "link": "https://defector.com/texas-tech-and-miami-counterpunched-their-way-to-a-classic",
           "publishedOn": "2026-12-20T21:51:06.000Z",
-          "wordCount": 6609,
+          "wordCount": 6555,
           "title": "Texas Tech And Miami Counterpunched Their Way To A Classic",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2310072019.jpg"
         },
         {
           "id": "https://defector.com/?p=245410",
           "author": "Giri Nathan",
-          "description": "There's not a whole lot that American lawmakers can agree on, but add this noble agenda to the list: crushing the labor power of college athletes. To achieve this feat, they will toil deep into the night, reaching across the aisle on the cusp of the holiday season, making the absolute most of their final moments in public office. That's how important it was for Congress to limit the rights and compensation of Division I athletes.\nAfter six years and over 40 failed bills, and a protracted cycle of defeat and resurrection in this Congress, and after some electeds and staffers reportedly tuned in for Saturday's lively college football playoff slate, Senators stayed up late to pass the Protect College Sports Act early Sunday morning. \"Thousands of student athletes are counting on us,\" said Sen. Ted Cruz, as voting started up after midnight. \"Let's sign it at one of the playoff games,\" said Sen. Eric Schmitt, after the Senate approved the bill, having just spoken on the phone to an \"excited\" President Donald Trump.\nThis bill looked dead at various points, and would have stayed dead if not for some astounding, shameful persistence. In September, the bill stalled out in the House of Representatives. In November, Democrats made big electoral gains, which increased the sense of urgency for the unholy coalition keen on pushing through this bit of signature Trump legislation. After another misfire on December 10, the House finally passed an amended version of the bill on December 15. This weekend in the Senate, both parties worked from Saturday into Sunday to push through remaining legislation in the traditional attempt to do a year's worth of governance in 36 or so bleary hours. The 71-27 vote will send the PCSA to Trump's desk, where he will sign it while nine or so 57-year-old men in identical suits stand behind him nodding and laughing at whatever he says.",
+          "description": "There's not a whole lot that American lawmakers can agree on, but add this noble agenda to the list: crushing the labor power of college athletes. To achieve this feat, they will toil deep into the night, reaching across the aisle on the cusp of the holiday season, making the absolute most of their final moments in public office. That's how important it was for Congress to limit the rights and compensation of Division I athletes.\nAfter six years and over 40 failed bills, and a protracted cycle of defeat and resurrection in this Congress, and after some electeds and staffers reportedly tuned in for Saturday's lively college football playoff slate, senators stayed up late to pass the Protect College Sports Act early Sunday morning. \"Thousands of student athletes are counting on us,\" said Sen. Ted Cruz, as voting started up after midnight. \"Let's sign it at one of the playoff games,\" Sen. Eric Schmitt said, after the Senate approved the bill, having just spoken on the phone to an \"excited\" President Donald Trump.\nThis bill looked dead at various points, and would have stayed dead if not for some astounding, shameful persistence. In September, the bill stalled out in the House of Representatives. In November, Democrats made big electoral gains, which increased the sense of urgency for the unholy coalition keen on pushing through this bit of signature Trump legislation. After another misfire on Dec. 10, the House finally passed an amended version of the bill on Dec.15. This weekend in the Senate, both parties worked from Saturday into Sunday to push through remaining legislation in the traditional attempt to do a year's worth of governance in 36 or so bleary hours. The 71-27 vote will send the PCSA to Trump's desk, where he will sign it while nine or so 57-year-old men in identical suits stand behind him nodding and laughing at whatever he says.",
           "link": "https://defector.com/thank-god-college-sports-have-finally-been-protected",
           "publishedOn": "2026-12-20T19:02:11.000Z",
-          "wordCount": 5581,
+          "wordCount": 5535,
           "title": "Thank God, College Sports Have Finally Been Protected",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2294856394.jpg"
         },
         {
           "id": "https://defector.com/?p=245404",
           "author": "Giri Nathan",
-          "description": "There was never any doubt that the Milwaukee Bucks had circumvented the NBA's salary cap. The only question was how sloppy they'd been in covering their tracks, and how hard the league office would smack them. \nThat's because there really is no non-circumvention explanation for the team's decision to sign guard Gary Trent Jr. to a bizarrely rich four-year, $64 million contract this offseason. The 27-year-old Trent did not quintuple his value to an NBA team while also slipping out of its rotation and generally getting worse at basketball. The huge contract was very obviously meant to offset the two previous years he had spent underpaid on minimum and near-minimum contracts as the Bucks strained to surround a restless Giannis Antetokounmpo with all the talent they could rustle up. (Injuries and dysfunction nuked those two seasons anyway, and Giannis of course split for Miami.)\nThe league's collective bargaining agreement forbids teams from making under-the-table agreements with players about future contracts. On Saturday the league claimed its investigation turned up evidence of exactly that in this case, and announced its punishment. The Bucks were stripped of their first-round picks in 2031 and 2032; the organization was fined $15 million; general manager Jon Horst was suspended for the remainder of the season. Also, Trent's contract will be voided in its last three years, making him a free agent after the current season, while still counting against the salary cap for the Bucks. That's a whole lot of pain for retaining the services of one Gary Trent Jr. Imagine if Icarus fell to his death while trying to lock in a role player putting up 8.1 points a game and 36 percent shooting from three.\nTeam owners Wes Edens and Jimmy Haslam have their tails between their legs: “We accept the NBA’s findings and take full responsibility,” they said in a statement. \"To ensure that nothing like this happens again, we’re taking a hard look at how we operate as an organization.”",
+          "description": "There was never any doubt that the Milwaukee Bucks had circumvented the NBA's salary cap. The only question was how sloppy they'd been in covering their tracks, and how hard the league office would smack them. \nThat's because there really is no non-circumvention explanation for the team's decision to sign guard Gary Trent Jr. to a bizarrely rich four-year, $64 million contract this offseason. The 27-year-old Trent did not quintuple his value to an NBA team while also slipping out of its rotation and generally getting worse at basketball. The huge contract was very obviously meant to offset the two previous years he had spent underpaid on minimum and near-minimum contracts as the Bucks strained to surround a restless Giannis Antetokounmpo with all the talent they could rustle up. (Injuries and dysfunction nuked those two seasons anyway, and Giannis of course split for Miami.)\nThe league's collective bargaining agreement forbids teams from making under-the-table agreements with players about future contracts. On Saturday, the league claimed its investigation turned up evidence of exactly that in this case, and announced its punishment. The Bucks were stripped of their first-round picks in 2031 and 2032; the organization was fined $15 million; general manager Jon Horst was suspended for the remainder of the season. Also, Trent's contract will be voided in its last three years, making him a free agent after the current season, while still counting against the salary cap for the Bucks. That's a whole lot of pain for retaining the services of one Gary Trent Jr. Imagine if Icarus fell to his death while trying to lock in a role player putting up 8.1 points a game and 36 percent shooting from three.",
           "link": "https://defector.com/milwaukee-bucks-punished-for-hubris-of-signing-middling-floor-spacer",
           "publishedOn": "2026-12-20T17:12:20.000Z",
-          "wordCount": 4525,
+          "wordCount": 4443,
           "title": "Milwaukee Bucks Punished For Hubris Of Signing Middling Floor Spacer",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2310615267.jpg"
         },
         {
           "id": "https://defector.com/?p=245395",
           "author": "David Roth",
-          "description": "It remains just a theory at this point, because the necessary metrics are still imperfect and because so many of the sadly limited resources devoted to the study of this sort of thing have been diverted to less urgent and essential areas of inquiry. But it amounts to this: there is only so much College Football Stuff in every week of the college football season, but that amount is constant. This is not a matter of quantity, as in how many teams or games, but one of quantum—the quantity of that unstable and essential stuff that exists within a discrete competitive window. We've got our best people on it.\nUntil we get something concrete on this, we can only go off what we see. In the average week of college football, that share of College Football Stuff is divided amongst all the teams playing. Some games have none of it, and some have notably more, but given the unknown but significant amount of this stuff and the number of games on the card, it all tends to work out. Some teams do more and some do less, but it all gets out there into the world, one duffed punt and overdetermined coaching blunder and giddy comeback at a time. \nThis stasis becomes more unstable once the number of games starts shrinking; some of the remaining games are more meaningful than others, and some of the meaningful ones won't be interesting despite those stakes. On Friday night, in the opening game of the College Football Playoffs, BYU beat defending national champion Indiana in a game in which, for all Curt Cignetti's complaints about the \"corrupted and rigged\" process that sent his team to Provo to play it, the Cougars were very clearly the better team; give or take a 100-yard pick six, it wasn't very interesting. On Saturday afternoon, Texas whomped Boise State in a game that whose outcome felt inevitable almost instantly. This left a lot of that College Football Stuff to the other two opening round games.",
+          "description": "It remains just a theory at this point, because the necessary metrics are still imperfect and because so many of the sadly limited resources devoted to the study of this sort of thing have been diverted to less urgent and essential areas of inquiry. But it amounts to this: There is only so much College Football Stuff in every week of the college football season, but that amount is constant. This is not a matter of quantity, as in how many teams or games, but one of quantum—the quantity of that unstable and essential stuff that exists within a discrete competitive window. We've got our best people on it.\nUntil we get something concrete on this, we can only go off what we see. In the average week of college football, that share of College Football Stuff is divided amongst all the teams playing. Some games have none of it, and some have notably more, but given the unknown but significant amount of this stuff and the number of games on the card, it all tends to work out. Some teams do more and some do less, but it all gets out there into the world, one duffed punt and overdetermined coaching blunder and giddy comeback at a time. \nThis stasis becomes more unstable once the number of games starts shrinking; some of the remaining games are more meaningful than others, and some of the meaningful ones won't be interesting despite those stakes. On Friday night, in the opening game of the College Football Playoff, BYU beat defending national champion Indiana in a game in which, for all Curt Cignetti's complaints about the \"corrupted and rigged\" process that sent his team to Provo to play it, the Cougars were very clearly the better team; give or take a 100-yard pick-six, it wasn't very interesting. On Saturday afternoon, Texas whomped Boise State in a game where the outcome felt inevitable almost instantly. This left a lot of that College Football Stuff to the other two opening-round games.",
           "link": "https://defector.com/iowa-tennessee-contained-a-frankly-worrying-amount-of-college-football",
           "publishedOn": "2026-12-20T16:24:33.000Z",
-          "wordCount": 6119,
+          "wordCount": 6078,
           "title": "Iowa-Tennessee Contained A Frankly Worrying Amount Of College Football",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2310736174.jpg"
         },
@@ -535,7 +505,7 @@
           "description": "NBA commissioner Adam Silver joined TBPN, the OpenAI-owned technology show, alongside AT&T CEO John Stankey for a short interview Thursday about their strategic partnership. Mostly, it was very boring. A pallid Silver spoke about how cool it was to use AT&T hardware to broadcast games, and Stankey emitted a dense cloud of jargon to say the inverse of what Silver said. At one point, Silver said the NBA is \"paying a lot of attention to the richness of GTA VI,\" because \"the marketplace is telling us that people love that content,\" presenting the league with license to \"present our players more holistically.\" He drew a contrast between GTA-style storytelling and the NBA's earlier hesitancy to shy away from controversy. Perhaps this will form a new paradigm where the league releases highlight reels of Isaiah Stewart brawls.\nThe conversation finally became interesting toward the end, when the hosts asked Silver about AI. The commissioner said that the \"holy grail\" of NBA broadcasting is \"hyper-personalization.\" In practice, what that might mean is fans getting to customize how they watch a game, to the point that they're watching something fundamentally different from professional basketball.\nTBPN host Jordi Hays mentioned that his son is a big fan of Knicks star Jalen Brunson, and that he could imagine a consumption experience where a fan simply watches a single player throughout the game. Silver was jazzed about this idea. \"I would just add to that—then a breakdown of exactly what you're seeing ... both graphically and then through an announcer, whether that's a real person or an AI voice, that's explaining to you exactly why he's doing what he's doing on the floor, statistical probabilities of the positioning and the shot he's taking,\" Silver said, bemoaning the limits of a play-by-play announcer's ability to \"explain what's really happening.\"",
           "link": "https://defector.com/adam-silver-wants-you-to-hate-basketball-as-much-as-he-does",
           "publishedOn": "2026-12-18T19:58:16.000Z",
-          "wordCount": 5571,
+          "wordCount": 5451,
           "title": "Adam Silver Wants You To Hate Basketball As Much As He Does",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/silveerrrrrr.jpg"
         },
@@ -545,7 +515,7 @@
           "description": "Tempers are running hotter than usual in Philadelphia. The Eagles are shit, the Flyers are shit, and the Phillies are locked out. The 76ers are an expensive star-laden team, but the vulnerabilities were visible in their four-game losing streak, and a title-or-bust footing dictates that they can't afford to be very patient. Second-tier NBA insider Marc Stein reported this week, in scoop-hound argle-bargle, that the Sixers are considered interested in seeing whether it is possible to pry Anthony Davis loose from the Washington Wizards. Perhaps.\nThe 76ers, who sank from first to third in the East thanks to Monday's game results, have not been verifiably mentioned as a potential Anthony Davis trade suitor this season. Until now. As the clock crept Monday toward Dec. 15, league sources stressed to me that the Sixers should indeed be described as a team to watch as the Davis trade market begins to form in earnest.\nTo make the salaries work in a Davis acquisition, the Sixers would have to send out Joel Embiid. To get another team to take on the current version of Embiid, and in particular in exchange for a player with any positive value whatsoever, the Sixers would also have to send out at least one future draft pick. Stein said that because Embiid has an additional player-option year tacked onto his existing contract, one worth $67 million, the Wizards would demand \"at least two\" future first-round draft picks.",
           "link": "https://defector.com/philadelphia-thrown-into-disarray-with-one-vague-joel-embiid-trade-rumor",
           "publishedOn": "2026-12-18T18:11:16.000Z",
-          "wordCount": 5881,
+          "wordCount": 5761,
           "title": "Philadelphia Thrown Into Disarray With One Vague Joel Embiid Trade Rumor",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2310448362.jpg"
         },
@@ -555,7 +525,7 @@
           "description": "Jane Austen’s beloved 1813 novel Pride and Prejudice has been adapted for the screen so many times, the movies and shows have developed their own conventions. Count the long shots of golden-lit meadows on the English countryside, the ballroom scenes, tracking shots of Lizzy running in the mud, the bonnets, the various ways Darcy can be damp. Above all, expect the yearning, that word made synonymous with Austen by marketing copy and fan edits. \nThat these story clichés exist at all makes it difficult to justify yet another Pride and Prejudice. Any new retelling should offer something new: some new interpretation (zombies?), some strong performance (Renée Zellweger?), some visual inventiveness (...?). I knew from the outset that Netflix’s Pride and Prejudice was unlikely to offer unique visuals; I expected the six-part series, written by the British memoirist Dolly Alderton, to go down easy.\nThe miniseries is charming and often pretty funny, particularly in its depiction of the drab Mr. Collins, played with sharp wit by comedian Jamie Demetriou. From the first frame, it announces itself as just the thing to watch while nursing a fever, fighting a bad hangover, or feeling sad. The series regards its own obedience with a good sense of humor, staying within the parameters of what we might expect of the cinematic equivalent to those twee covers they put on Austen’s books at Barnes & Noble, so they can sell them in the young adult section.",
           "link": "https://defector.com/mrs-bennet-is-supposed-to-be-insufferable",
           "publishedOn": "2026-12-18T17:09:54.000Z",
-          "wordCount": 6836,
+          "wordCount": 6796,
           "title": "Mrs. Bennet Is Supposed To Be Insufferable",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/Pride-Prejudice.jpg"
         },
@@ -565,7 +535,7 @@
           "description": "On Wednesday night, the San Jose Sharks beat the Vegas Golden Knights, 4-3, following a shootout. To celebrate such a great win while in Las Vegas, the Sharks decided to invite a notable fan who was in attendance into the locker room. That fan goes by the name Tekashi69, or 6ix9ine if you prefer. But what happened in Vegas did not stay in Vegas, and now the Sharks are scrambling to apologize. On Thursday, the team released the following statement:\nWe are aware of the regrettable event that took place in the team dressing room following last night’s game in Las Vegas, and the incident is being addressed internally.\nNow maybe you're a hockey fan and not a rap fan, or maybe you are anyone over the age of 40, and you're thinking to yourself: Why is this a big deal? Well, Tekashi69 (real name Daniel Hernandez) is more than your typical run-of-the-mill controversial rapper. In 2018, he was sentenced to four years of probation and ordered to do 1,000 hours of community service after a 2015 arrest for making and disseminating videos that featured a 13-year-old girl having sex. Hernandez pleaded guilty to a felony count of use of a child in a sexual performance.",
           "link": "https://defector.com/ideas-dont-get-much-worse-than-inviting-tekashi69-into-your-locker-room",
           "publishedOn": "2026-12-18T16:47:26.000Z",
-          "wordCount": 4958,
+          "wordCount": 4918,
           "title": "Ideas Don’t Get Much Worse Than Inviting Tekashi69 Into Your Locker Room",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2246445212.jpg"
         },
@@ -575,7 +545,7 @@
           "description": "Defector readers know Lauren Theisen’s prodigious talent for writing about anything—paintings, wrestling, a trip to the theatre, whoever these hockey guys are—so it was impressive but hardly surprising that she emerged from a bout of COVID three years ago with a pensive 3,000-word essay on The Donna Reed Show. Lauren was drawn to the clever, spunky woman at the show’s center, but also unnerved by her “superheroic allure” and the vision of womanhood the show seemed to affirm. “How could one strive for that life without being touched by its venom?” she wrote.\nIn that essay, Lauren also noted that she knew Donna Reed best as Mary Bailey, “the heart and soul” of Frank Capra’s 1946 Christmas classic It’s A Wonderful Life, which also stars Jimmy Stewart and is, Lauren wrote, “the single greatest…",
           "link": "https://defector.com/its-a-wonderful-interview-with-our-wonderful-lauren-theisen-about-her-wonderful-new-book",
           "publishedOn": "2026-12-18T16:21:17.000Z",
-          "wordCount": 12127,
+          "wordCount": 12087,
           "title": "It’s A Wonderful Interview With Our Wonderful Lauren Theisen About Her WONDERFUL New Book",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/wonderfullife.jpg"
         },
@@ -585,7 +555,7 @@
           "description": "It's the most wonderful time of year, and we at Defector are proud to bring back our series discussing some of the most ... televised holiday movies. This week, we are joined by a very special guest: Leigh McKenna.\nLeigh: Hi, this is Leigh McKenna. My computer is being difficult. On my phone but will hopefully shift to my computer in a few.\nSabrina: Hi Leigh! We can also wait to talk until your computer is working, I'm not in a rush. I know Dave's also experiencing some computer troubles.",
           "link": "https://defector.com/christmas-movie-in-a-holidaze",
           "publishedOn": "2026-12-18T16:04:14.000Z",
-          "wordCount": 11357,
+          "wordCount": 11317,
           "title": "Defector Watches A Christmas Movie: ‘In A Holidaze’",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/Screenshot-2026-12-17-at-5.16.52-PM.png"
         }
@@ -691,6 +661,169 @@
       "articles": []
     },
     {
+      "title": "Amanda Marcotte - Salon.com",
+      "feedUrl": "https://rss-funnel.onrender.com/salon-amanda-marcotte.xml",
+      "siteUrl": "https://www.salon.com/writer/amanda_marcotte",
+      "articles": []
+    },
+    {
+      "title": "Drew Magary, Columnist - SFGATE",
+      "feedUrl": "https://rss-funnel.onrender.com/sfgate-drew-magary.xml",
+      "siteUrl": "https://www.sfgate.com/author/drew-magary/",
+      "articles": [
+        {
+          "id": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php-full",
+          "author": null,
+          "description": "There’s a good chance you’ve heard of Tadich Grill, given that the restaurant is older than San Francisco itself. It’s existed in one form or another since 1849, when it opened under the name Coffee Stand. That was one year before the city of San Francisco was formally incorporated, and 118 years before the restaurant moved to its current location on California Street in the Financial District. Tadich has been doling out fresh seafood and mesquite-grilled slabs of meat to patrons through a lifespan that has included multiple earthquakes, two world wars, Prohibition and multiple pandemics. It’s not merely the oldest restaurant in San Francisco, but in all of California. An eternal landmark. I only needed to walk through its doors on an early evening this August to understand why.\n\nActually,…",
+          "link": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php",
+          "publishedOn": "2026-12-21T11:41:01.640Z",
+          "wordCount": 177,
+          "title": "I tried the $60 cioppino at San Francisco's oldest restaurant",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php-full",
+          "author": null,
+          "description": "Quick: name the best croissant filling. If you’re a basic American like me, you only encounter basic croissant flavors: chocolate, almond, and ham and cheese. These are the norm, and they do the job well if you’re hungry and want to feel 10% more French. But surely, you’ve thought, there must be room for more fillings than that in the American croissant repertoire. Surely there must be a, like, fourth thing we can put into one. \n\nReader, I’m pleased to report that I have found one such worthy croissant filling, and it’s nothing you’d guess off the top of your head. But take one bite of it, and you’ll know I’m right. \n\nThe croissant in question is dubbed “brown butter cornmeal twice-baked,” and the bakery that sells it is San Francisco’s Butter & Crumble, owned by chef and self-dubbed “girl…",
+          "link": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php",
+          "publishedOn": "2026-12-21T11:41:01.620Z",
+          "wordCount": 177,
+          "title": "I found one of America's best croissants in San Francisco",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php-full",
+          "author": null,
+          "description": "There’s a midterm election coming on Nov. 3, which includes a race here in California to determine who will replace Gov. Gavin Newsom. On the blue side of the ticket is unremarkable Democrat Xavier Becerra, whose chief positive attribute is that he is not a Republican. On the red side is Steve Hilton, an immigrant from the U.K. who gained U.S. citizenship in 2021. Hilton’s most high-profile political experience came back in the early 2010s, when he served as an adviser to then-U.K. prime minister and alleged porcine enthusiast David Cameron. But that experience, plus a lengthy stint as a commentator for Fox News, was enough to convince Hilton that he not only should run for governor, but that he WILL be the state’s next governor.\n\nOn the surface, he makes for an attractive candidate. Hilto…",
+          "link": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php",
+          "publishedOn": "2026-12-21T11:41:01.605Z",
+          "wordCount": 177,
+          "title": "Steve Hilton is convinced he's going to win. Hahahaha.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php-full",
+          "author": null,
+          "description": "I am not a rock star, although I like to imagine myself as one. I imagine it so, so hard: packed stadiums, crowds numbering five figures going wild as I take my shirt off, shady managers hanging out backstage ready to ply me with Hefty bags full of pharmaceutical cocaine. But it’s too late for me, on the cusp of 50, to actually become a rock star — it certainly couldn’t be a skill or charisma issue, no sir — which is why there’s a tiny slice of the hospitality industry that exists to make patrons like me FEEL like rock stars, if only for a brief moment. \n\nThis is where the legendary Phoenix Hotel, plopped down on Eddy Street right in the middle of San Francisco’s Tenderloin neighborhood, comes in.\n\nI have stayed at many hotels in San Francisco, but all of them were hotel hotels. Elevator b…",
+          "link": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php",
+          "publishedOn": "2026-12-21T11:41:01.605Z",
+          "wordCount": 177,
+          "title": "San Francisco's best hotel cannot be killed",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/food/article/californios-review-22484061.php-full",
+          "author": null,
+          "description": "There is exactly one three-starred Michelin-rated Mexican restaurant in the world, and somewhat rudely, it’s not in Mexico. It’s Californios, a $450 prix fixe gastronomic temple tucked away on 11th Street in the SoMa neighborhood of San Francisco. \n\nYou already know this kind of restaurant simply from the price point (which rose $50 since my visit, from $325 to $375 before tax/tip/drinks), and from the fact that it got the notice of the fabled Michelin judges this year, who went so far as to declare it the best Mexican restaurant in the world. Is this the kind of place custom made for its patrons to boast about having dined there? Of course. Does the 12-course tasting menu include fantasy novel ingredients such as “chickweed”? You bet it does. Do certain dishes come with tweezers? Bitch, y…",
+          "link": "https://www.sfgate.com/food/article/californios-review-22484061.php",
+          "publishedOn": "2026-12-21T11:41:01.604Z",
+          "wordCount": 177,
+          "title": "The 'best Mexican restaurant in the world' is in SF. It only cost me $500.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php-full",
+          "author": null,
+          "description": "You have heard about the two Anthropic employees who, this week, publicly informed America that artificial intelligence could eradicate the whole of humanity within a decade, which is less time than it takes for your average Seamless order to arrive. If these gentlemen, Jacob Coxon and Evan Hubinger, are correct in their assessment, the beginning of our destruction may well have commenced a month ago right here in San Francisco.\n\nThe first shot fired in this looming war happened at a seemingly innocuous Cow Hollow storefront known as Andon Market. Back in August, Luna, the AI bot that serves as that store’s manager, fired one of its own employees. The employee in question was dinged by their virtual boss for being late to work, abandoning their post once they got there, and charging snacks…",
+          "link": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php",
+          "publishedOn": "2026-12-21T11:41:01.604Z",
+          "wordCount": 177,
+          "title": "SF's AI-run store is losing money fast. After a visit, I'm not surprised.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php-full",
+          "author": null,
+          "description": "The NFL’s Coach of the Year is an inherently stupid award. Unless you’re 1989 George Seifert, a great head coaching job is one that’s performed over the span of many years. Isolating the honor to a single season often ends up rewarding men who, often owing to good fortune, coax a winning season out of a formerly losing team. Matt Nagy, who sucked, has won Coach of the Year. Brian Daboll, who also sucks, has won Coach of the Year. Kevin Stefanski, who sucks but is handsome, has also won Coach of the Year. Twice. Meanwhile, 49ers head coach Kyle Shanahan, who is far superior to the three men I just listed, has never won it.\n\nThat will change this winter, because Shanny will finally get his due. He may not win the Super Bowl — that’s an honor that has also eluded him thus far — but go ahead a…",
+          "link": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php",
+          "publishedOn": "2026-12-21T11:41:01.603Z",
+          "wordCount": 177,
+          "title": "Kyle Shanahan is insane, unlikable and the best coach in the NFL",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php-full",
+          "author": null,
+          "description": "Joy. Joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy.\n\nCan you feel the joy, dear reader? I can. Tuesday night, voters nationwide handed the Democratic Party decisive power in both chambers of Congress. Democrats won in California, as they always do. But they also won in Michigan, and Georgia, and Wisconsin, and Texas. They might even win in Mississippi once all of the ballots are tallied. Mississippi! I didn’t even know they HAD voting in Mississippi! Holy crap! I wanna kiss all of you on the mouth, I’m so happy!\n\nNow, what happened Tuesday night doesn’t au…",
+          "link": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php",
+          "publishedOn": "2026-12-21T11:41:01.599Z",
+          "wordCount": 177,
+          "title": "I've got some demands for our new woke overlords",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/dune-doomsday-movie-review-22569595.php-full",
+          "author": null,
+          "description": "Three years ago, Americans were treated to the cinematic phenomenon that was Barbenheimer: two blockbuster studio films released on the same day. Both “Barbie” and “Oppenheimer” would go on to earn hundreds of millions at the box office and amass widespread critical acclaim, with Christopher Nolan’s nuclear bomb epic snagging a Best Picture Oscar a few months later. It turned out that pitting those two movies against one another benefited all parties involved. And so Hollywood, always eager to copy itself, asked, “What if, in 2026, we did another portmanteau?” And thus the arrival of Dunesday is upon us.\n\nWhat IS “Dunesday,” you ask, because I’m pretending you’ve been locked in a fruit cellar for years on end? It’s the concurrent release of two new huge franchise movies. The first, “Dune: …",
+          "link": "https://www.sfgate.com/sf-culture/article/dune-doomsday-movie-review-22569595.php",
+          "publishedOn": "2026-12-21T11:41:01.598Z",
+          "wordCount": 177,
+          "title": "I saw 'Dune 3' and 'Doomsday.' One is a clear money grab.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php-full",
+          "author": null,
+          "description": "A few days ago, you were minding your own business, unconcerned about Jensen Huang or his penis. Perhaps you were still celebrating last week’s election results, and the mild improvement to civilization those results portended. When suddenly, out of nowhere, the name JENSEN HUANG was all over your internet, your nightly news, perhaps even your group text chains. Now you can’t stop hearing about this man, or about how he and his libido got trapped in a byzantine web of international intrigue that involves multitrillion-dollar companies, Silicon Valley, China, the president of the United States, and the growing scourge of artificial intelligence. Who is this Jensen Huang fella, and what exactly has he gotten America into?\n\nReader, fear not. I am a licensed journaltician, and I have a penis o…",
+          "link": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php",
+          "publishedOn": "2026-12-21T11:41:01.598Z",
+          "wordCount": 177,
+          "title": "It turns out Jensen Huang is just as awful as the other tech overlords",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php-full",
+          "author": null,
+          "description": "There’s an election next week, which means that you and I are currently being bombarded, ceaselessly, with unwanted voices. Here’s one such voice that, alas, we cannot vote out of office come Tuesday:\n\nThat’s ESPN commentator and one-man pandemic Pat McAfee. If you’re unfamiliar with McAfee’s work, I envy you. No seriously, if I could trade bodies with you right now, I’d do it in a heartbeat. I don’t even care if you’re 85 and dying of gonorrhea, I’d still do it. That’s just how much I can’t stand Pat McAfee.\n\n\nAdvertisement\nArticle continues below this ad\n\n\nAnd I’m hardly alone. The clip you see up above is McAfee’s response to the harassment (NOTE: term used with ultimate generosity) he endured before co-hosting “College GameDay” for the four-letter live from the Salt Lake City campus of…",
+          "link": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php",
+          "publishedOn": "2026-12-21T11:41:01.597Z",
+          "wordCount": 177,
+          "title": "Everybody hates Pat McAfee",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php-full",
+          "author": null,
+          "description": "NOTE: This review contains spoilers for “You Can See Everything.”\n\nSometimes the best journalists are people who don’t even purport to be journalists. The late Anthony Bourdain was one such accidental herald, as was “Borat” star Sacha Baron Cohen before the gonzo comedian became recognizably famous no matter his alter ego. Let’s go ahead and add writer/performer Nathan Fielder to the list. You and I know Fielder best from “Nathan For You” and “The Rehearsal.” Everyone else is about to know him for “You Can See Everything,” a tag team effort with documentarian Lance Oppenheim that is not only the best film of 2026 so far, but also one of the finest works of journalism I’ve ever seen.\n\nThis movie arrives in theaters with plenty of deserved Oscar buzz. But in this case, a mere filmmaking awar…",
+          "link": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php",
+          "publishedOn": "2026-12-21T11:41:01.597Z",
+          "wordCount": 177,
+          "title": "Elizabeth Holmes' fiance is the worst man in America. Now we have him on tape.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php-full",
+          "author": null,
+          "description": "I have made a tragic mistake in visiting House of Prime Rib’s kitchen two days before I get to actually eat at House of Prime Rib. I’m here early to meet co-owner Michael Betz, who, together with his brother Steven, took over the Nob Hill mainstay after their father, city legend Josef Betz, died in the fall of 2025. I’m also here to tour the kitchen and get a good, long look at all of the beef on display. This second part is the tactical error. I can talk about prime rib without working myself into an epicurean frenzy. But I cannot look at prime rib and maintain any sense of self-discipline. I cannot walk into the back of this restaurant, watch an HOPR chef unearth three palatial-sized rib roasts from a block of curing salt, and not want to pounce on that meat like I’m a starving puma.\n\nAl…",
+          "link": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php",
+          "publishedOn": "2026-12-21T11:41:01.596Z",
+          "wordCount": 177,
+          "title": "My brief, blinding love affair with House of Prime Rib",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php-full",
+          "author": null,
+          "description": "Come with me to Amy Tan’s house for a brief moment, won’t you? We won’t be there long; just enough to time to sit down with the author of “The Joy Luck Club” and have a deeply enlightening chat that leaves you and me spiritually revived.\n\nIt’s not an arduous journey to Tan’s home. She lives just across the Golden Gate bridge in Sausalito, along a tight hillside road that feels a bit more LA than San Francisco. Tan and her husband Lou moved here after living in San Francisco proper for over 30 years. Here on a steep hillside overlooking the bay, the couple built a house that looks nothing like the custom-built McMansions the average celebrity is likely to erect in their own honor. The Tan home feels like a home, all warm woods, open-air architecture, and an array of elaborate bird feeders t…",
+          "link": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php",
+          "publishedOn": "2026-12-21T11:41:01.596Z",
+          "wordCount": 177,
+          "title": "A visit to author Amy Tan’s gorgeous Sausalito home",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php-full",
+          "author": null,
+          "description": "If you’re an American man of a certain age, the pedigree behind “The Further Mis-Adventures of Cliff Booth” (which opens theatrically this week before streaming on Netflix in late December) had you downing Big Kahuna Burgers in celebration before the trailer had even dropped. Here’s a movie directed by the legendary David Fincher, who was also behind the camera for “Fight Club,” one of the defining bro movies of my generation. Better yet, this movie was scripted by Quentin Tarantino, who wrote and directed every other defining bro movie of my generation: “Reservoir Dogs,” “Pulp Fiction,” the “Kill Bill” saga, and on and on. Tarantino rarely lets other directors shoot his credited scripts. One previous example, 1993’s “True Romance,” just happens to be one of my favorite movies of all time.…",
+          "link": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php",
+          "publishedOn": "2026-12-21T11:41:01.595Z",
+          "wordCount": 177,
+          "title": "Quentin Tarantino goes back to his bad old habits in his new sequel",
+          "imageUrl": null
+        }
+      ]
+    },
+    {
       "title": "News-Politics - Esquire",
       "feedUrl": "https://www.esquire.com/rss/news-politics.xml",
       "siteUrl": "https://www.esquire.com/news-politics/",
@@ -721,7 +854,7 @@
           "description": "Appalachian Trail thru-hiker; 91; Bartlett, Tennessee",
           "link": "https://www.esquire.com/news-politics/a74615432/grey-beard-what-ive-learned/",
           "publishedOn": "2026-12-15T12:00:00.000Z",
-          "wordCount": 18911,
+          "wordCount": 20490,
           "title": "What I’ve Learned: F. Dale “Grey Beard” Saunders",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/473d968e-93d3-4c8b-adaa-6006e1514338.jpg?crop=1xw:0.5xh;0xw,0.097xh&resize=1200:*"
         },
@@ -744,33 +877,6 @@
           "wordCount": 19562,
           "title": "What I’ve Learned: Pete Buttigieg",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/57bb6dde-193a-4e89-b9a1-25d5ea80cadd.jpg?crop=1xw:0.75xh;0xw,0.129xh&resize=1200:*"
-        },
-        {
-          "id": "http://www.esquire.com/news-politics/politics/a74679130/jensen-huang-congress/",
-          "author": null,
-          "description": "Once again, Mr. International Sex Machine Goes to Washington does not go well.",
-          "link": "https://www.esquire.com/news-politics/politics/a74679130/jensen-huang-congress/",
-          "publishedOn": "2026-12-11T21:29:21.000Z",
-          "wordCount": 25491,
-          "title": "Jensen Huang May Be the Worst Witness on His Own Behalf the World Has Ever Seen",
-          "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/97d0cc0d-5274-4df6-a69c-25d4077aa734.jpeg?crop=1xw:0.75xh;0xw,0.223xh&resize=1200:*"
-        }
-      ]
-    },
-    {
-      "title": "Old School Hop-Hop",
-      "feedUrl": "https://oldschool-hiphop.com/feed/",
-      "siteUrl": "https://oldschool-hiphop.com",
-      "articles": [
-        {
-          "id": "https://oldschool-hiphop.com/?p=979",
-          "author": "schill",
-          "description": "Hip-hop has produced thousands of talented MCs, but only a select group has changed the way the art form is",
-          "link": "https://oldschool-hiphop.com/eric-b-rakim/the-25-best-mcs-in-hip-hop-history/",
-          "publishedOn": "2026-12-15T00:48:13.000Z",
-          "wordCount": 6658,
-          "title": "The 25 Best MCs in Hip-Hop History",
-          "imageUrl": null
         }
       ]
     },
@@ -779,6 +885,22 @@
       "feedUrl": "https://www.flowstate.fm/feed",
       "siteUrl": "https://www.flowstate.fm",
       "articles": [
+        {
+          "id": "https://www.flowstate.fm/p/john-thayer",
+          "author": "Flow State",
+          "description": "Today we’re listening to John Thayer, an American drummer and producer based in New York.",
+          "link": "https://www.flowstate.fm/p/john-thayer",
+          "publishedOn": "2026-12-21T08:02:01.000Z",
+          "wordCount": null,
+          "title": "John Thayer",
+          "itunes": {},
+          "enclosure": {
+            "url": "https://substackcdn.com/image/fetch/$s_!XFUt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde1bcd7b-2cff-41ea-badf-5d60605e3a43_2164x1294.png",
+            "length": "0",
+            "type": "image/jpeg"
+          },
+          "imageUrl": "https://substackcdn.com/image/fetch/$s_!XFUt!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde1bcd7b-2cff-41ea-badf-5d60605e3a43_2164x1294.png"
+        },
         {
           "id": "https://www.flowstate.fm/p/justice",
           "author": "Flow State",
