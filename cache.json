@@ -6,6 +6,16 @@
       "siteUrl": "https://baty.net/index.xml",
       "articles": [
         {
+          "id": "https://baty.net/journal/26Dec26/",
+          "author": null,
+          "description": "TheBrain continues to confound my relationship with Emacs. For a minute, I had decided to go all-in with TheBrain for everything. It was to be my \"Hub of Everything\". Then, Emacs called be back, as it always does. Now I'm in that space between two \"everything\" apps. I spend too much time in spaces like this.\nI don't want to write capital-B Blog posts. I want to write whatever I'm thinking about and have it show up here on the blog. Does that make sense? That is how daily.baty.net works and why it is still around. If I'm to keep only one blog, this one needs to work more like that one.\nI'd like to expand locally and withdraw globally. I'm not even sure what that means. It's just a feeling.\n✍️ Reply by email",
+          "link": "https://baty.net/journal/26Dec26/",
+          "publishedOn": "2026-12-26T11:04:33.000Z",
+          "wordCount": 290,
+          "title": "Saturday, December 26, 2026",
+          "imageUrl": "https://baty.net/img/2026/20261226-lincoln-feet.webp"
+        },
+        {
           "id": "https://baty.net/journal/25Dec26/",
           "author": null,
           "description": "Merry\nI hope everyone has a great day, today.\nThe ability to simply ask my computer to do something or to make something for me, anything, is kind of a miracle. I'm finding that, once the novelty wears off, it also takes a lot of the fun out of using computers.\n✍️ Reply by email",
@@ -53,6 +63,26 @@
       "siteUrl": "https://planet.emacslife.com/",
       "articles": [
         {
+          "id": "https://irreal.org/blog/?p=14308",
+          "author": null,
+          "description": "he has a Git script to check for too many deleted lines and that it just saved him from not noticing. He has everything in Git so of course any missing lines can be recovered but you have to notice that they’re gone so that you can recover. It’s especially easy to miss that fact in Org files where folding both makes it easy to delete more than you intended and also hides the fact that they’ve been deleted.\n\n\nHis script is a Git post-commit script that basically diffs the version being committed to the previous one and compares the line count. You can see a couple versions of the script in this previous post of his. The script arranges for a warning to appear in your Org agenda. The number of deleted lines necessary to trigger a warning is, of course, configurable. The script is a normal shell script so installation is trivial.\n\n\nThis is a nice solution to a small problem but once you install the script, it’s basically free. And who knows, one day it may alert you to inadvertently deleted lines and give you a timely opportunity to fix the problem before it gets buried in a mass of other changes and their commits.",
+          "link": "https://irreal.org/blog/?p=14308",
+          "publishedOn": "2026-12-26T15:21:20.000Z",
+          "wordCount": 1445,
+          "title": "Irreal: Warning About Too Many Deleted Lines",
+          "imageUrl": null
+        },
+        {
+          "id": "https://pablomurad.com/dired-in-depth/",
+          "author": null,
+          "description": "Dired turns a folder into a buffer: mark files, act on them with one letter, rename dozens by editing text, run shell commands, search and replace across files and copy between servers as root. Keys, settings and real screenshots from a messy folder of trip photos.",
+          "link": "https://pablomurad.com/dired-in-depth/",
+          "publishedOn": "2026-12-26T12:00:00.000Z",
+          "wordCount": 13407,
+          "title": "Pablo Murad: Dired in depth: the file manager inside Emacs",
+          "imageUrl": "https://pablomurad.com/img/0fJmcXVeoc-1200.jpeg"
+        },
+        {
           "id": "https://emacs-apac.gitlab.io/announcements/december-2026/",
           "author": null,
           "description": "Emacs Asia-Pacific (APAC) virtual\nmeetup will not be happening this month. Regular meetups will resume\nnext month, in January 2027.\nIn the meantime, you can enjoy the talks from EmacsConf 2026 here:\nhttps://emacsconf.org/2026/watch/",
@@ -68,9 +98,29 @@
           "description": "I am rebuilding my doric-themes on top of my modus-themes. Since\nabout a year ago, Modus can be used as the basis for other themes.\nUsers should not notice any difference out-of-the-box with default\nsettings. Though the following will be affected:\nUsers will benefit from all the user options that Modus provides.\nPalette overrides, headings with different heights and weights, and\nmuch more.\nAccess to all Modus commands, such as modus-themes-rotate as well\nas modus-themes-preview-colors, among others.\nThe option to enable the existing modus-themes-include-derivatives-mode\nso as to have, for example, the value of modus-themes-to-rotate\nset to '(modus-operandi doric-oak ef-dream).\nSupport for a wider range of faces as well as semantic palette\nmappings.\nThe macro doric-themes-with-colors will b…",
           "link": "https://protesilaos.com/codelog/2026-12-26-emacs-doric-next-modus/",
           "publishedOn": "2026-12-26T00:00:00.000Z",
-          "wordCount": 628,
+          "wordCount": 627,
           "title": "Protesilaos: Emacs: the next version of the ‘doric-themes’ will be Modus derived",
           "imageUrl": "https://protesilaos.com/assets/images/brand/protesilaos-logo.png"
+        },
+        {
+          "id": "https://protesilaos.com/codelog/2026-12-26-chatprot-ai-introduction/",
+          "author": null,
+          "description": "…where “AI” stands for “All Inclusive” 🙃, among others. Why, yes,\nthere are backronyms!\nThis is my livestreaming initiative for 2027. The idea is as follows:\nSend an email to chatprot@protesilaos.com. Life is too short to be shy!\nWrite your question about ANYTHING. Just stick to the point.\nI will collect the messages and answer them live. Complete answers!\nNo tricks; no gimmicks.\nBefore streaming, I will announce it here. Maybe a week ahead of time.\nYou are anonymous by default: I will not share your email address or\nname. Though do tell me if you want me to mention your name or a pseudonym.\nThe livestream cadence will depend on how many emails I receive. Two\ntimes a month sounds good for starters.\nBackronyms (ChatPROT AI): Chat…Prot Realistically Obviates The…\nAI; Connect Human Agent To…PROT…Act Immediately; ChatPROT…All\nInclusive.",
+          "link": "https://protesilaos.com/codelog/2026-12-26-chatprot-ai-introduction/",
+          "publishedOn": "2026-12-26T00:00:00.000Z",
+          "wordCount": 256,
+          "title": "Protesilaos: ChatPROT: my new sophisticated ‘AI’ service",
+          "imageUrl": "https://protesilaos.com/assets/images/brand/protesilaos-logo.png"
+        },
+        {
+          "id": "https://tony-zorman.com/sneakernet.html",
+          "author": null,
+          "description": "26th Dec 2026\n      ·  pub 26th Dec 2026  ·   3 min read  ·  #emacs\n  \nSneakernet in Notmuch and Emacs\n\n    \nI’m excited to try out sneakernet at 40C3!\nHere’s just some configs to set it up inside of Emacs, using notmuch.el as my mail client.\nRight now, I basically have the default configuration that one adds after running sneaker genconf -i.1\nMy ~/.config/sneaker/config.ini looks like\n[peer]\npublic=«PUBLIC_KEY»\nprivate=«PRIVATE_KEY»\n\n[org.sneakernet.mail]\ncmd=snprocmail\n\n[org.sneakernet.news]\ncmd=snprocnews\nand in my ~/.config/sneaker/mail.ini I have\n[solid@«PUBLIC_KEY».alt]\nmaildir=~/.config/mail/sneaker/mail/INBOX\n\n[news]\nmaildir=~/.config/mail/sneaker/news/\n\n[subscriptions]\n*=\nIn ~/.config/notmuch-config, all one has to do is to add solid@«PUBLIC_KEY».alt to other_email, and everything…",
+          "link": "https://tony-zorman.com/sneakernet.html",
+          "publishedOn": "2026-12-26T00:00:00.000Z",
+          "wordCount": 624,
+          "title": "Tony Zorman: Sneakernet in Notmuch and Emacs",
+          "imageUrl": "https://tony-zorman.com/images/thumbnail.webp"
         },
         {
           "id": "https://dev.iostream.pl/posts/2026-12-24/",
@@ -88,7 +138,7 @@
           "description": "the second release candidate for Emacs 31.2 is available for testing. If you’re interested in what’s in the new release, take a look at the NEWS file.\n\n\nAs always, thanks to all the developers and contributors who work so hard to keep our editor the best there is. If you can, help with the testing by downloading RC2 and reporting any bugs you find in the usual way. This is the second release candidate so it’s bound to be pretty stable and ready for day-to-day use.",
           "link": "https://irreal.org/blog/?p=14302",
           "publishedOn": "2026-12-23T16:26:39.000Z",
-          "wordCount": 1335,
+          "wordCount": 1334,
           "title": "Irreal: Emacs 31.2 RC2",
           "imageUrl": null
         },
@@ -138,7 +188,7 @@
           "description": "sunrise-sunset command to get the times. That’s made even nicer for Mac users by Choi’s Aquí package that I wrote about before but even without it, sunrise-sunset is a useful command.\n\n\nChoi’s tip is how to make the sunrise/sunset times appear in the Org agenda. It’s pretty simple. You just add a magic incantation to any of the files used to build the agenda and the sunrise/sunset times will appear.",
           "link": "https://irreal.org/blog/?p=14299",
           "publishedOn": "2026-12-22T15:45:10.000Z",
-          "wordCount": 1369,
+          "wordCount": 1368,
           "title": "Irreal: Sunrise/Sunset In The Agenda",
           "imageUrl": null
         },
@@ -228,7 +278,7 @@
           "description": "this delightful piece of parody. The TL;DR is that it asks the question, “What if Emacs wasn’t free (as in beer) but had a multitier pricing plan. What would it look like?” You can read one answer at the link.\n\n\nIt’s pretty funny but it got me thinking that it was all too real. It’s exactly what such a plan would look like and what numerous such plans actually do look like. Why is that? All the capability is there but artificially disabled in the cheaper tiers.\n\n\nI’m all for developers making money and feeding their families, of course, but why have so many levels? I can see a free tier to lure people in with the hope that they will upgrade to the real version but why so many different levels? It’s not like a service that charges more for increased use of their infrastructure. In the “Emacs plan” and its real-life look-alikes the cost to the developer is exactly the same across tiers. Really, it seems like gouging.\n\n\nHappily for us Emacers, there is no Emacs pricing plan. The only “cost” is that you’re required to be as generous with those downstream as those upstream were with you.",
           "link": "https://irreal.org/blog/?p=14297",
           "publishedOn": "2026-12-21T15:32:36.000Z",
-          "wordCount": 1472,
+          "wordCount": 1471,
           "title": "Irreal: What If Emacs Had A Pricing Plan",
           "imageUrl": null
         },
@@ -258,7 +308,7 @@
           "description": "Just for fun, let's imagine for a moment that Emacs wasn't free. What would it cost? What features would each plan include? We could split it into subscription plans, where the most basic features would be free, and the advanced ones would be limited in the cheap plans and unlimited in the expensive ones.\nPlans\nFree\n€0/month. Forever.\n1 buffer: *scratch*.\n1 window.\n1 theme: light theme only.\nKill ring with 1 item: you can only paste the last thing you cut.\nM-x limited to 10 commands.\nfill-column set to 40 columns.\nM-x doctor: 3 therapy sessions per month.\nM-x tetris with ads between pieces.\nCommunity support.\nBasic\n€4.99/month. Perfect for personal projects.\nEverything in Free, plus:\nUnlimited buffers.\n2 windows (C-x 2 or C-x 3, not both).\nSyntax highlighting with font-lock-mode.\nIncrement…",
           "link": "http://en.andros.dev/blog/76095fbd/emacs-pricing-plans/",
           "publishedOn": "2026-12-20T15:28:02.000Z",
-          "wordCount": 1663,
+          "wordCount": 1655,
           "title": "Andros Fenollosa: Emacs Pricing Plans",
           "imageUrl": "https://img.andros.dev/nBgRNg17UB_JOm4H0xVbgc4r7Pg=/600x0/filters:format(avif):quality(85)/https://andros.dev/media/thumbnails/ai_thumbnail_94e69e19.png"
         },
@@ -298,7 +348,7 @@
           "description": "the ins and outs of TRAMP. Most Emacs users are at least vaguely familiar with TRAMP. The TL;DR is that it’s a way making files on a remote machine appear as if they are local as far as Emacs is concerned. It’s hard to overstate how useful this can be.\n\n\nMany people make use of only its basic capabilities: accessing a file on a single remote machine, very often on the same LAN. But TRAMP is much more capable. It can speak many different protocols so, for instance, it can talk to a Docker image as well as other containers.\n\n\nFor me, one of its nicest capabilities is being able to access a machine that’s behind a gateway on a foreign LAN. TRAMP can logon to the target machine through the gateway as long as you know the appropriate passwords.\n\n\nAll of this is enabled by prefixing the file name with an indication of the desired protocol and a path to the remote machine. It’s pretty simple but the details can be a little fussy. Murad’s write up about all this is excellent. He covers the simple cases as well as the more complicated situations involving gateways and other protocols.\n\n\nHe also has some advice and how to speed up certain operations. One of the major complaints that I see about TRAMP is that it doesn’t work very well over slow connections so that advice could be very useful depending on your circumstances.\n\n\nIf you’re a TRAMP user or would like to be, Murad’s post is definitely worth a few minutes of your time.",
           "link": "https://irreal.org/blog/?p=14293",
           "publishedOn": "2026-12-19T15:44:50.000Z",
-          "wordCount": 1531,
+          "wordCount": 1530,
           "title": "Irreal: TRAMP In Depth",
           "imageUrl": null
         },
@@ -308,7 +358,7 @@
           "description": "Recently I published the denote-data package, which provides an\noptional in-memory cache for Denote. As I have already hinted at, this\nallows us to perform certain operations faster, such as to have\nintegration with completion-at-point-functions for in-buffer\ncompletion. I have discussed this functionality at length here:\nhttps://protesilaos.com/codelog/2026-07-19-emacs-completion-at-point-functions/\nhttps://protesilaos.com/codelog/2026-07-29-emacs-default-minibuffer-completion-overview/\nhttps://protesilaos.com/codelog/2026-08-29-emacs-completion-preview-mode/\nMy plan was to write denote-completion during a livestream but this\nhas been the coldest December ever, so I did it privately. It is a\npity, but the functionality is nice anyway.\nWhat denote-completion does\nThis package defines compl…",
           "link": "https://protesilaos.com/codelog/2026-12-19-emacs-denote-completion-intro/",
           "publishedOn": "2026-12-19T00:00:00.000Z",
-          "wordCount": 563,
+          "wordCount": 560,
           "title": "Protesilaos: Emacs: I am working on the new denote-completion package",
           "imageUrl": "https://protesilaos.com/assets/images/brand/protesilaos-logo.png"
         },
@@ -338,7 +388,7 @@
           "description": "Emacs Dwelling has a short offering about something that I didn’t know about. His post discusses auto-revert-tail-mode. It’s like the Unix tail command with the -f option. It monitors a file and continuously displays whatever is added at the end of the file. A typical use is to monitor log files in real time.\n\n\nThe auto-revert-tail-mode mode does the same thing but within Emacs. That’s valuable to those of us who want to stay in Emacs, of course, but it’s better than the Unix tail command because the file is being displayed in an Emacs buffer, which means you can scroll back, search, copy, and do all the other things that you can always do in a buffer.\n\n\nThe mode is built in so there’s nothing to add. It always there for you if you need it. Dyer has a note on how to turn off the revert notices if they become too annoying. Take a look at his post for the details.",
           "link": "https://irreal.org/blog/?p=14287",
           "publishedOn": "2026-12-17T15:57:46.000Z",
-          "wordCount": 1418,
+          "wordCount": 1417,
           "title": "Irreal: Auto Revert Tail Mode",
           "imageUrl": null
         }
@@ -517,19 +567,9 @@
           "author": null,
           "description": "You have heard about the two Anthropic employees who, this week, publicly informed America that artificial intelligence could eradicate the whole of humanity within a decade, which is less time than it takes for your average Seamless order to arrive. If these gentlemen, Jacob Coxon and Evan Hubinger, are correct in their assessment, the beginning of our destruction may well have commenced a month ago right here in San Francisco.\n\nThe first shot fired in this looming war happened at a seemingly innocuous Cow Hollow storefront known as Andon Market. Back in August, Luna, the AI bot that serves as that store’s manager, fired one of its own employees. The employee in question was dinged by their virtual boss for being late to work, abandoning their post once they got there, and charging snacks…",
           "link": "https://www.sfgate.com/local/article/san-francisco-market-ai-22424349.php",
-          "publishedOn": "2026-12-26T12:28:05.762Z",
+          "publishedOn": "2026-12-26T18:38:35.637Z",
           "wordCount": 177,
           "title": "SF's AI-run store is losing money fast. After a visit, I'm not surprised.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php-full",
-          "author": null,
-          "description": "Quick: name the best croissant filling. If you’re a basic American like me, you only encounter basic croissant flavors: chocolate, almond, and ham and cheese. These are the norm, and they do the job well if you’re hungry and want to feel 10% more French. But surely, you’ve thought, there must be room for more fillings than that in the American croissant repertoire. Surely there must be a, like, fourth thing we can put into one. \n\nReader, I’m pleased to report that I have found one such worthy croissant filling, and it’s nothing you’d guess off the top of your head. But take one bite of it, and you’ll know I’m right. \n\nThe croissant in question is dubbed “brown butter cornmeal twice-baked,” and the bakery that sells it is San Francisco’s Butter & Crumble, owned by chef and self-dubbed “girl…",
-          "link": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php",
-          "publishedOn": "2026-12-26T12:28:05.746Z",
-          "wordCount": 177,
-          "title": "I found one of America's best croissants in San Francisco",
           "imageUrl": null
         },
         {
@@ -537,7 +577,7 @@
           "author": null,
           "description": "There’s a good chance you’ve heard of Tadich Grill, given that the restaurant is older than San Francisco itself. It’s existed in one form or another since 1849, when it opened under the name Coffee Stand. That was one year before the city of San Francisco was formally incorporated, and 118 years before the restaurant moved to its current location on California Street in the Financial District. Tadich has been doling out fresh seafood and mesquite-grilled slabs of meat to patrons through a lifespan that has included multiple earthquakes, two world wars, Prohibition and multiple pandemics. It’s not merely the oldest restaurant in San Francisco, but in all of California. An eternal landmark. I only needed to walk through its doors on an early evening this August to understand why.\n\nActually,…",
           "link": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php",
-          "publishedOn": "2026-12-26T12:28:05.744Z",
+          "publishedOn": "2026-12-26T18:38:35.628Z",
           "wordCount": 177,
           "title": "I tried the $60 cioppino at San Francisco's oldest restaurant",
           "imageUrl": null
@@ -547,29 +587,9 @@
           "author": null,
           "description": "There’s a midterm election coming on Nov. 3, which includes a race here in California to determine who will replace Gov. Gavin Newsom. On the blue side of the ticket is unremarkable Democrat Xavier Becerra, whose chief positive attribute is that he is not a Republican. On the red side is Steve Hilton, an immigrant from the U.K. who gained U.S. citizenship in 2021. Hilton’s most high-profile political experience came back in the early 2010s, when he served as an adviser to then-U.K. prime minister and alleged porcine enthusiast David Cameron. But that experience, plus a lengthy stint as a commentator for Fox News, was enough to convince Hilton that he not only should run for governor, but that he WILL be the state’s next governor.\n\nOn the surface, he makes for an attractive candidate. Hilto…",
           "link": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php",
-          "publishedOn": "2026-12-26T12:28:05.724Z",
+          "publishedOn": "2026-12-26T18:38:35.627Z",
           "wordCount": 177,
           "title": "Steve Hilton is convinced he's going to win. Hahahaha.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php-full",
-          "author": null,
-          "description": "I am not a rock star, although I like to imagine myself as one. I imagine it so, so hard: packed stadiums, crowds numbering five figures going wild as I take my shirt off, shady managers hanging out backstage ready to ply me with Hefty bags full of pharmaceutical cocaine. But it’s too late for me, on the cusp of 50, to actually become a rock star — it certainly couldn’t be a skill or charisma issue, no sir — which is why there’s a tiny slice of the hospitality industry that exists to make patrons like me FEEL like rock stars, if only for a brief moment. \n\nThis is where the legendary Phoenix Hotel, plopped down on Eddy Street right in the middle of San Francisco’s Tenderloin neighborhood, comes in.\n\nI have stayed at many hotels in San Francisco, but all of them were hotel hotels. Elevator b…",
-          "link": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php",
-          "publishedOn": "2026-12-26T12:28:05.720Z",
-          "wordCount": 177,
-          "title": "San Francisco's best hotel cannot be killed",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/food/article/californios-review-22484061.php-full",
-          "author": null,
-          "description": "There is exactly one three-starred Michelin-rated Mexican restaurant in the world, and somewhat rudely, it’s not in Mexico. It’s Californios, a $450 prix fixe gastronomic temple tucked away on 11th Street in the SoMa neighborhood of San Francisco. \n\nYou already know this kind of restaurant simply from the price point (which rose $50 since my visit, from $325 to $375 before tax/tip/drinks), and from the fact that it got the notice of the fabled Michelin judges this year, who went so far as to declare it the best Mexican restaurant in the world. Is this the kind of place custom made for its patrons to boast about having dined there? Of course. Does the 12-course tasting menu include fantasy novel ingredients such as “chickweed”? You bet it does. Do certain dishes come with tweezers? Bitch, y…",
-          "link": "https://www.sfgate.com/food/article/californios-review-22484061.php",
-          "publishedOn": "2026-12-26T12:28:05.717Z",
-          "wordCount": 177,
-          "title": "The 'best Mexican restaurant in the world' is in SF. It only cost me $500.",
           "imageUrl": null
         },
         {
@@ -577,39 +597,39 @@
           "author": null,
           "description": "NOTE: This review contains spoilers for “You Can See Everything.”\n\nSometimes the best journalists are people who don’t even purport to be journalists. The late Anthony Bourdain was one such accidental herald, as was “Borat” star Sacha Baron Cohen before the gonzo comedian became recognizably famous no matter his alter ego. Let’s go ahead and add writer/performer Nathan Fielder to the list. You and I know Fielder best from “Nathan For You” and “The Rehearsal.” Everyone else is about to know him for “You Can See Everything,” a tag team effort with documentarian Lance Oppenheim that is not only the best film of 2026 so far, but also one of the finest works of journalism I’ve ever seen.\n\nThis movie arrives in theaters with plenty of deserved Oscar buzz. But in this case, a mere filmmaking awar…",
           "link": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php",
-          "publishedOn": "2026-12-26T12:28:05.708Z",
+          "publishedOn": "2026-12-26T18:38:35.623Z",
           "wordCount": 177,
           "title": "Elizabeth Holmes' fiance is the worst man in America. Now we have him on tape.",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php-full",
+          "id": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php-full",
           "author": null,
-          "description": "A few days ago, you were minding your own business, unconcerned about Jensen Huang or his penis. Perhaps you were still celebrating last week’s election results, and the mild improvement to civilization those results portended. When suddenly, out of nowhere, the name JENSEN HUANG was all over your internet, your nightly news, perhaps even your group text chains. Now you can’t stop hearing about this man, or about how he and his libido got trapped in a byzantine web of international intrigue that involves multitrillion-dollar companies, Silicon Valley, China, the president of the United States, and the growing scourge of artificial intelligence. Who is this Jensen Huang fella, and what exactly has he gotten America into?\n\nReader, fear not. I am a licensed journaltician, and I have a penis o…",
-          "link": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php",
-          "publishedOn": "2026-12-26T12:28:05.703Z",
+          "description": "Quick: name the best croissant filling. If you’re a basic American like me, you only encounter basic croissant flavors: chocolate, almond, and ham and cheese. These are the norm, and they do the job well if you’re hungry and want to feel 10% more French. But surely, you’ve thought, there must be room for more fillings than that in the American croissant repertoire. Surely there must be a, like, fourth thing we can put into one. \n\nReader, I’m pleased to report that I have found one such worthy croissant filling, and it’s nothing you’d guess off the top of your head. But take one bite of it, and you’ll know I’m right. \n\nThe croissant in question is dubbed “brown butter cornmeal twice-baked,” and the bakery that sells it is San Francisco’s Butter & Crumble, owned by chef and self-dubbed “girl…",
+          "link": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php",
+          "publishedOn": "2026-12-26T18:38:35.621Z",
           "wordCount": 177,
-          "title": "It turns out Jensen Huang is just as awful as the other tech overlords",
+          "title": "I found one of America's best croissants in San Francisco",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php-full",
+          "id": "https://www.sfgate.com/food/article/californios-review-22484061.php-full",
           "author": null,
-          "description": "There’s an election next week, which means that you and I are currently being bombarded, ceaselessly, with unwanted voices. Here’s one such voice that, alas, we cannot vote out of office come Tuesday:\n\nThat’s ESPN commentator and one-man pandemic Pat McAfee. If you’re unfamiliar with McAfee’s work, I envy you. No seriously, if I could trade bodies with you right now, I’d do it in a heartbeat. I don’t even care if you’re 85 and dying of gonorrhea, I’d still do it. That’s just how much I can’t stand Pat McAfee.\n\n\nAdvertisement\nArticle continues below this ad\n\n\nAnd I’m hardly alone. The clip you see up above is McAfee’s response to the harassment (NOTE: term used with ultimate generosity) he endured before co-hosting “College GameDay” for the four-letter live from the Salt Lake City campus of…",
-          "link": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php",
-          "publishedOn": "2026-12-26T12:28:05.703Z",
+          "description": "There is exactly one three-starred Michelin-rated Mexican restaurant in the world, and somewhat rudely, it’s not in Mexico. It’s Californios, a $450 prix fixe gastronomic temple tucked away on 11th Street in the SoMa neighborhood of San Francisco. \n\nYou already know this kind of restaurant simply from the price point (which rose $50 since my visit, from $325 to $375 before tax/tip/drinks), and from the fact that it got the notice of the fabled Michelin judges this year, who went so far as to declare it the best Mexican restaurant in the world. Is this the kind of place custom made for its patrons to boast about having dined there? Of course. Does the 12-course tasting menu include fantasy novel ingredients such as “chickweed”? You bet it does. Do certain dishes come with tweezers? Bitch, y…",
+          "link": "https://www.sfgate.com/food/article/californios-review-22484061.php",
+          "publishedOn": "2026-12-26T18:38:35.607Z",
           "wordCount": 177,
-          "title": "Everybody hates Pat McAfee",
+          "title": "The 'best Mexican restaurant in the world' is in SF. It only cost me $500.",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php-full",
+          "id": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php-full",
           "author": null,
-          "description": "If you’re an American man of a certain age, the pedigree behind “The Further Mis-Adventures of Cliff Booth” (which opens theatrically this week before streaming on Netflix in late December) had you downing Big Kahuna Burgers in celebration before the trailer had even dropped. Here’s a movie directed by the legendary David Fincher, who was also behind the camera for “Fight Club,” one of the defining bro movies of my generation. Better yet, this movie was scripted by Quentin Tarantino, who wrote and directed every other defining bro movie of my generation: “Reservoir Dogs,” “Pulp Fiction,” the “Kill Bill” saga, and on and on. Tarantino rarely lets other directors shoot his credited scripts. One previous example, 1993’s “True Romance,” just happens to be one of my favorite movies of all time.…",
-          "link": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php",
-          "publishedOn": "2026-12-26T12:28:05.701Z",
+          "description": "I am not a rock star, although I like to imagine myself as one. I imagine it so, so hard: packed stadiums, crowds numbering five figures going wild as I take my shirt off, shady managers hanging out backstage ready to ply me with Hefty bags full of pharmaceutical cocaine. But it’s too late for me, on the cusp of 50, to actually become a rock star — it certainly couldn’t be a skill or charisma issue, no sir — which is why there’s a tiny slice of the hospitality industry that exists to make patrons like me FEEL like rock stars, if only for a brief moment. \n\nThis is where the legendary Phoenix Hotel, plopped down on Eddy Street right in the middle of San Francisco’s Tenderloin neighborhood, comes in.\n\nI have stayed at many hotels in San Francisco, but all of them were hotel hotels. Elevator b…",
+          "link": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php",
+          "publishedOn": "2026-12-26T18:38:35.603Z",
           "wordCount": 177,
-          "title": "Quentin Tarantino goes back to his bad old habits in his new sequel",
+          "title": "San Francisco's best hotel cannot be killed",
           "imageUrl": null
         },
         {
@@ -617,9 +637,19 @@
           "author": null,
           "description": "Come with me to Amy Tan’s house for a brief moment, won’t you? We won’t be there long; just enough to time to sit down with the author of “The Joy Luck Club” and have a deeply enlightening chat that leaves you and me spiritually revived.\n\nIt’s not an arduous journey to Tan’s home. She lives just across the Golden Gate bridge in Sausalito, along a tight hillside road that feels a bit more LA than San Francisco. Tan and her husband Lou moved here after living in San Francisco proper for over 30 years. Here on a steep hillside overlooking the bay, the couple built a house that looks nothing like the custom-built McMansions the average celebrity is likely to erect in their own honor. The Tan home feels like a home, all warm woods, open-air architecture, and an array of elaborate bird feeders t…",
           "link": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php",
-          "publishedOn": "2026-12-26T12:28:05.700Z",
+          "publishedOn": "2026-12-26T18:38:35.601Z",
           "wordCount": 177,
           "title": "A visit to author Amy Tan’s gorgeous Sausalito home",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php-full",
+          "author": null,
+          "description": "If you’re an American man of a certain age, the pedigree behind “The Further Mis-Adventures of Cliff Booth” (which opens theatrically this week before streaming on Netflix in late December) had you downing Big Kahuna Burgers in celebration before the trailer had even dropped. Here’s a movie directed by the legendary David Fincher, who was also behind the camera for “Fight Club,” one of the defining bro movies of my generation. Better yet, this movie was scripted by Quentin Tarantino, who wrote and directed every other defining bro movie of my generation: “Reservoir Dogs,” “Pulp Fiction,” the “Kill Bill” saga, and on and on. Tarantino rarely lets other directors shoot his credited scripts. One previous example, 1993’s “True Romance,” just happens to be one of my favorite movies of all time.…",
+          "link": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php",
+          "publishedOn": "2026-12-26T18:38:35.599Z",
+          "wordCount": 177,
+          "title": "Quentin Tarantino goes back to his bad old habits in his new sequel",
           "imageUrl": null
         },
         {
@@ -627,9 +657,19 @@
           "author": null,
           "description": "The NFL’s Coach of the Year is an inherently stupid award. Unless you’re 1989 George Seifert, a great head coaching job is one that’s performed over the span of many years. Isolating the honor to a single season often ends up rewarding men who, often owing to good fortune, coax a winning season out of a formerly losing team. Matt Nagy, who sucked, has won Coach of the Year. Brian Daboll, who also sucks, has won Coach of the Year. Kevin Stefanski, who sucks but is handsome, has also won Coach of the Year. Twice. Meanwhile, 49ers head coach Kyle Shanahan, who is far superior to the three men I just listed, has never won it.\n\nThat will change this winter, because Shanny will finally get his due. He may not win the Super Bowl — that’s an honor that has also eluded him thus far — but go ahead a…",
           "link": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php",
-          "publishedOn": "2026-12-26T12:28:05.696Z",
+          "publishedOn": "2026-12-26T18:38:35.597Z",
           "wordCount": 177,
           "title": "Kyle Shanahan is insane, unlikable and the best coach in the NFL",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php-full",
+          "author": null,
+          "description": "There’s an election next week, which means that you and I are currently being bombarded, ceaselessly, with unwanted voices. Here’s one such voice that, alas, we cannot vote out of office come Tuesday:\n\nThat’s ESPN commentator and one-man pandemic Pat McAfee. If you’re unfamiliar with McAfee’s work, I envy you. No seriously, if I could trade bodies with you right now, I’d do it in a heartbeat. I don’t even care if you’re 85 and dying of gonorrhea, I’d still do it. That’s just how much I can’t stand Pat McAfee.\n\n\nAdvertisement\nArticle continues below this ad\n\n\nAnd I’m hardly alone. The clip you see up above is McAfee’s response to the harassment (NOTE: term used with ultimate generosity) he endured before co-hosting “College GameDay” for the four-letter live from the Salt Lake City campus of…",
+          "link": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php",
+          "publishedOn": "2026-12-26T18:38:35.596Z",
+          "wordCount": 177,
+          "title": "Everybody hates Pat McAfee",
           "imageUrl": null
         },
         {
@@ -637,9 +677,19 @@
           "author": null,
           "description": "Joy. Joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy.\n\nCan you feel the joy, dear reader? I can. Tuesday night, voters nationwide handed the Democratic Party decisive power in both chambers of Congress. Democrats won in California, as they always do. But they also won in Michigan, and Georgia, and Wisconsin, and Texas. They might even win in Mississippi once all of the ballots are tallied. Mississippi! I didn’t even know they HAD voting in Mississippi! Holy crap! I wanna kiss all of you on the mouth, I’m so happy!\n\nNow, what happened Tuesday night doesn’t au…",
           "link": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php",
-          "publishedOn": "2026-12-26T12:28:05.693Z",
+          "publishedOn": "2026-12-26T18:38:35.594Z",
           "wordCount": 177,
           "title": "I've got some demands for our new woke overlords",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php-full",
+          "author": null,
+          "description": "A few days ago, you were minding your own business, unconcerned about Jensen Huang or his penis. Perhaps you were still celebrating last week’s election results, and the mild improvement to civilization those results portended. When suddenly, out of nowhere, the name JENSEN HUANG was all over your internet, your nightly news, perhaps even your group text chains. Now you can’t stop hearing about this man, or about how he and his libido got trapped in a byzantine web of international intrigue that involves multitrillion-dollar companies, Silicon Valley, China, the president of the United States, and the growing scourge of artificial intelligence. Who is this Jensen Huang fella, and what exactly has he gotten America into?\n\nReader, fear not. I am a licensed journaltician, and I have a penis o…",
+          "link": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php",
+          "publishedOn": "2026-12-26T18:38:35.592Z",
+          "wordCount": 177,
+          "title": "It turns out Jensen Huang is just as awful as the other tech overlords",
           "imageUrl": null
         },
         {
@@ -647,7 +697,7 @@
           "author": null,
           "description": "I have made a tragic mistake in visiting House of Prime Rib’s kitchen two days before I get to actually eat at House of Prime Rib. I’m here early to meet co-owner Michael Betz, who, together with his brother Steven, took over the Nob Hill mainstay after their father, city legend Josef Betz, died in the fall of 2025. I’m also here to tour the kitchen and get a good, long look at all of the beef on display. This second part is the tactical error. I can talk about prime rib without working myself into an epicurean frenzy. But I cannot look at prime rib and maintain any sense of self-discipline. I cannot walk into the back of this restaurant, watch an HOPR chef unearth three palatial-sized rib roasts from a block of curing salt, and not want to pounce on that meat like I’m a starving puma.\n\nAl…",
           "link": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php",
-          "publishedOn": "2026-12-26T12:28:05.691Z",
+          "publishedOn": "2026-12-26T18:38:35.579Z",
           "wordCount": 177,
           "title": "My brief, blinding love affair with House of Prime Rib",
           "imageUrl": null
@@ -657,7 +707,7 @@
           "author": null,
           "description": "Three years ago, Americans were treated to the cinematic phenomenon that was Barbenheimer: two blockbuster studio films released on the same day. Both “Barbie” and “Oppenheimer” would go on to earn hundreds of millions at the box office and amass widespread critical acclaim, with Christopher Nolan’s nuclear bomb epic snagging a Best Picture Oscar a few months later. It turned out that pitting those two movies against one another benefited all parties involved. And so Hollywood, always eager to copy itself, asked, “What if, in 2026, we did another portmanteau?” And thus the arrival of Dunesday is upon us.\n\nWhat IS “Dunesday,” you ask, because I’m pretending you’ve been locked in a fruit cellar for years on end? It’s the concurrent release of two new huge franchise movies. The first, “Dune: …",
           "link": "https://www.sfgate.com/sf-culture/article/dune-doomsday-movie-review-22569595.php",
-          "publishedOn": "2026-12-26T12:28:05.689Z",
+          "publishedOn": "2026-12-26T18:38:35.571Z",
           "wordCount": 177,
           "title": "I saw 'Dune 3' and 'Doomsday.' One is a clear money grab.",
           "imageUrl": null
@@ -685,7 +735,7 @@
           "description": "A story of hope, history, tradition, gratitude, and charity—all of which we could stand to remind ourselves of this year.",
           "link": "https://www.esquire.com/news-politics/politics/a74782544/christmas-tree-boston-halifax-history-tradition-hope/",
           "publishedOn": "2026-12-24T11:00:00.000Z",
-          "wordCount": 21232,
+          "wordCount": 21247,
           "title": "What One Special Christmas Tree in Boston Can Teach Us About the Spirit of the Holiday",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/27bc97e5-6fe8-4e1e-abf3-95ab888be349.jpeg?crop=1xw:0.751xh;0xw,0xh&resize=1200:*"
         },
@@ -695,7 +745,7 @@
           "description": "The idea of this terrible president having a permanent presence in the heart of a city he's done so much to destroy is one public insult too many.",
           "link": "https://www.esquire.com/news-politics/politics/a74774244/trump-washington-dc-red-cross-building-real-estate-deal/",
           "publishedOn": "2026-12-22T20:23:51.000Z",
-          "wordCount": 22298,
+          "wordCount": 20982,
           "title": "Trump Has Found the Shadiest Way Possible to Defile a National Historic Site in Our Nation’s Capital",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/1e243d9f-f218-4cfd-b68b-d20efad7f3ff.jpeg?crop=1xw:0.75xh;center,top&resize=1200:*"
         },
