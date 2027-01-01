@@ -163,6 +163,16 @@
       "siteUrl": "https://planet.emacslife.com/",
       "articles": [
         {
+          "id": "https://sachachua.com/blog/2027/01/emacsconf-2026-notes/",
+          "author": null,
+          "description": "The videos have been uploaded and thank-you notes have been sent, so now I get to write quick notes on EmacsConf 2026 and reuse some of my code from previous years' posts:\n\n\n\nEmacsConf 2025 notes\nEmacsConf 2024 notes\nEmacsConf - 2023 - EmacsConf 2023 Report\na wonderful excuse for people to put together presentations and demos of cool things they've been exploring over the past year\na place for connection so that people can bump into other people who are interested in similar things, have more of a sense of people as they collaborate throughout the year, and enjoy being with other people who get them\nan ongoing source of inspiration and ideas\na great way to challenge myself to tinker with Emacs and automation\nalso a great way to learn more about working with other people and making somethin…",
+          "link": "https://sachachua.com/blog/2027/01/emacsconf-2026-notes/",
+          "publishedOn": "2027-01-01T14:30:57.000Z",
+          "wordCount": 3150,
+          "title": "Sacha Chua: EmacsConf 2026 notes",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.xn--wxay.net/blog/261231.html",
           "author": null,
           "description": "./_blog/ directory of my project is marked with a leading underscore, allowing it to be deleted. This is indeed the case. I can delete this directory and all its blog files inside at any time, because it is generated with all its contents from the ./src/org/weblog.org source file – the one and only real source file of my Weblog project.\n    \n(org-babel-do-load-languages 'org-babel-load-languages '((emacs-lisp . t) (org . t) (shell . t) (plantuml . t) (js . t))) ELisp code.\n    \n:tangle option. Then, the org-babel-tangle function can be used to extract the Org code, which is then extracted into the specified file. Here's an example of what the code for a blog post, written as an Org source block, could look like.\n    \nListing 1: An Org source Org code block example.\n* 261231, My Org Babel's ~:tangle~ approach  \n    #+BEGIN_SRC org :tangle ../../_blog/261231.org\n    Some readers may have wondered why the ~./_blog/~ directory ...\n    \n    ,#+NAME: weblog-project-elisp-babel-setup\n    ,#+CAPTION: The ~weblog-project-elisp-babel-setup~ listing.\n    ,#+BEGIN_SRC emacs-lisp\n    (org-babel-do-load-languages\n     'org-babel-load-languages\n     '((emacs-lisp . t) (org . t) (shell . t) (plantuml . t)))\n    ,#+END_SRC\n    #+END_SRC\n    \n./_blog/ directory. But from an Org coder's point of view, this is definitely the right way to create the files. However, I will use Org Babel frequently in future posts to create other files for my website, for example, the sitemap.xml file, but I will use a different approach to create the blog posts.\n    \n#+BEGIN_SRC and #+END_SRC keywords. After much thought, research and investigation, I finally found a simpler way to export Org code from my ./src/org/weblog.org file.",
@@ -178,7 +188,7 @@
           "description": "my chat with Linkarzu (relevant clip 13:50), I showed how I use Emacs to edit videos with subed-record. The way subed-record works is that I can\ndefine various directives in comments. The subtitle start and end times specify which parts of the audio or video to include. Example:\n\n\n\n\nWEBVTT\n\nNOTE\n[[/home/sacha/recordings/2026-12-29_07-15-32.mkv]]\n#+AUDIO: /home/sacha/recordings/2026-12-29_07-15-32-sacha.aac\n#+WIDTH: 1080\n#+HEIGHT: 1920\n#+OPEN_CAPTIONS :align \"top left\" :font-size 80\n#+CROP: 712 643 926 877\n#+OUTPUT: 2026-12-29-prononciation-clips.webm\n#+OPTIONS: same-edits\n\n00:00:40.160 --> 00:00:46.960\nDes serveurs de virtualisation qui partagent une même baie de disques sans jamais se parler entre eux.\n\n00:00:48.020 --> 00:00:54.060\nabandonne VMware pour une solution moins contraignante e…",
           "link": "https://sachachua.com/blog/2026/12/subed-record-trimming-video-with-emacs/",
           "publishedOn": "2026-12-31T16:19:30.000Z",
-          "wordCount": 863,
+          "wordCount": 871,
           "title": "Sacha Chua: subed-record: trimming video with Emacs",
           "imageUrl": null
         },
@@ -258,7 +268,7 @@
           "description": "Table of Contents\nWriting Chinese characters\nExporting to LaTeX\nTranslation\nWriting Chinese characters\nM-x set-input-method gives you a wide variety of\ndifferent input schemes to input either simplified or traditional\ntext, with or without explicit tonal markers. I mostly use\nchinese-py-punct for simplified and chinese-py-punct-b5 for\ntraditional, where you write the Pinyin pronunciation of the character\nand are then prompted to select a number corresponding to the correct\ncharacter in the echo area. The traditional variant also requires you\nto enter the tonal marker (a number between 1 and 5) which narrows\ndown the possible candidates considerably.\n\n\n\nWriting in this way is fairly slow for me. Partly this is from\ninexperience, but also because the prompts that appear do so far away\nfrom t…",
           "link": "https://joarvarndt.se/chinese-org.html",
           "publishedOn": "2026-12-29T16:00:00.000Z",
-          "wordCount": 1519,
+          "wordCount": 1538,
           "title": "Joar von Arndt: Mixing Chinese and Latin Script in Org-Mode and LaTeX",
           "imageUrl": "https://joarvarndt.se/post-images/chinese-org.png"
         },
@@ -508,18 +518,8 @@
           "description": "1\n\n\n\nI've never seen this marked on any calendar, and it's not defined in\nEmacs, either.  So I added it to holiday-other-holidays using\ncustomize: ((holiday-fixed 12 23 \"Festivus\")).\n\n\n\nThen when I view my diary with M-x diary, I see this:\n\n\n\n\n\n\n\n\nSince I view diary entries in Org Agenda, I also see this:\n\n\n\n\n\n\n\n\nAnyway, Happy Festivus!\n\n\n\n  1 https://en.wikipedia.org/wiki/Festivus",
           "link": "https://ray-on-emacs.blogspot.com/2026/12/happy-festivus.html",
           "publishedOn": "2026-12-23T15:27:14.476Z",
-          "wordCount": 2633,
+          "wordCount": null,
           "title": "Raymond Zeitler: Happy Festivus",
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiOz9PuqlLbNeE3TYZRbXg3IkFP32uUYhAecjINnKtyeETnwAXqBOrl5vrSfTsjaW7CM_k8cRJE8fs3Pg96wusGL5myXrMGXo6wX0GGPnttOcINGMpD64wTcehY5FgY6w-WfxiCvg45Op85_kQneSIPzsd6YFh75lXRpl76hZu9MbVSb6DzLCZo9OBdBgE/w1200-h630-p-k-no-nu/festivus_in_diary.gif"
-        },
-        {
-          "id": "https://blog.amypillow.net/emacs/NEWS/gnu-elpa-org-agenda-notify.html",
-          "author": null,
-          "description": "It is now distributed on the default package lists",
-          "link": "https://blog.amypillow.net/emacs/NEWS/gnu-elpa-org-agenda-notify.html",
-          "publishedOn": "2026-12-23T00:00:00.000Z",
-          "wordCount": 77,
-          "title": "Amy Pillow: Org Agenda Notify was added to GNU ELPA",
           "imageUrl": null
         }
       ]
@@ -529,6 +529,16 @@
       "feedUrl": "https://defector.com/feed",
       "siteUrl": "https://defector.com/",
       "articles": [
+        {
+          "id": "https://defector.com/?p=243901",
+          "author": "Barry Petchesky",
+          "description": "It's a new year. You've dragged yourself out of bed. Your head is pounding. Light hurts your eyes. You wish you were dead. What the hell did you do to yourself last night? Whatever it was, it wasn't as bad as the foolhardy or unlucky Americans listed below, who completely destroyed their own dicks and balls.\nAll descriptions are taken verbatim from the U.S. Consumer Product Safety Commission’s database of emergency room visits:\nATTEMPTED TO JUMP OVER A CHRISTMAS DECORATION THAT HAD A POINTY TIP WHEN HE CUT HIS SCROTUM\nPLACED A PLASTIC BOTTLENECK AROUND HIS PENIS AND IT GOT STUCK\nWAS AT CHESS CAMP TWISTED HIS LEFT TESTICLE WHILE PLAYING A GAME OF CHESS\nHAD A FALL OFF OF A SWAMP BUGGY STRIKING AN IRON BUMPER NOW HAS AN INJURY TO HIS PENIS\nTRIPPED OVER A VACUUM AND FELL INTO A TROPHY SHELF, S…",
+          "link": "https://defector.com/what-horrible-things-did-we-do-to-our-penises-last-year-2026",
+          "publishedOn": "2027-01-01T14:05:01.000Z",
+          "wordCount": 5549,
+          "title": "What Horrible Things Did We Do To Our Penises Last Year?",
+          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-1388642758-e1796748211932.jpg"
+        },
         {
           "id": "https://defector.com/?p=246241",
           "author": "Defector Staff",
@@ -545,7 +555,7 @@
           "description": "The Utah Utes throttled the Miami Hurricanes in fine fashion, winning the Fiesta Bowl 35-18. It was easy to expect a shootout between two dynamic quarterbacks against two pedestrian defenses, but the playoffs rarely go as expected, and we didn't see much offense until the fourth quarter. For two quarters, this was a tightly contested and frustrating defensive battle, one that Miami led 10-7 at halftime. It was fitting that I watched this game shortly after attending a screening of Robert Eggers's new film, Werwulf. Much like that movie, this game could feel pointless, relentlessly bleak in spots, exhaustingly punishing, and stuck up its own ass (certainly in terms of Miami’s play-calling). At least we got a cool 85-yard touchdown run by Utah's Wayshawn Parker.\n\nhttps://bsky.app/profile/cjzero.bsky.social/post/3n5wjq6rrlc2z\n\n\nIn the second half, Utah hit a second gear, and it turned out that Miami had no other gears to reach. Utah quarterback Devon Dampier turned up the heat, leading the Utes as they scored 28 points to Miami’s eight. Dampier ended the night with two touchdowns through the air and one on the ground. He completed 17-of-26 passes for 171 yards, and added another 44 yards rushing. Dampier was so good, it doesn't even matter that he said the totally made-up word \"preparated\" instead of \"prepared\" during his postgame interview. Words mean whatever you want them to when you can play like that.",
           "link": "https://defector.com/its-all-about-the-utah-utes",
           "publishedOn": "2026-12-31T15:06:46.000Z",
-          "wordCount": 5117,
+          "wordCount": 5060,
           "title": "It’s All About The U(tah Utes)",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2312349703.jpg"
         },
@@ -555,7 +565,7 @@
           "description": "Drew Magary’s Thursday Afternoon NFL Dick Joke Jamboroo runs every Thursday at Defector during the NFL season. Got something you wanna contribute? Email the Roo. You can also read Drew over at SFGATE, and buy Drew’s books while you’re at it.\nI don’t care much for the Christmas season, but there IS something I love about December: Year-end lists. The older I get, the more I want to cleanly demarcate the passage of time, and lists help my brain stack the growing years in orderly piles. I spend the month of December consuming every list and year-end wrap-up I can get my eyes on.\nI want to know the 10 best movies of the year, even though I’ve only seen one of them and will watch maybe two more before the Oscars. I want to know the year’s best TV shows, so that I can watch them eight months from now and post about them online well after anyone cares about my take. I’ll even read the 87 most egregious crimes committed by the Trump administration, because I’ve surely forgotten some of the stuff that happened in April. Heck, throw in Rolling Stone’s list of the 20 best albums of the year, spread across four web pages that load like molasses, just so I can check to see where Olivia Rodrigo and Phoebe Bridgers ended up. A list of 73 quotes collected in 2026 retweeted into my timeline? Gimme!",
           "link": "https://defector.com/list-season-is-the-best-season",
           "publishedOn": "2026-12-31T14:05:16.000Z",
-          "wordCount": 11537,
+          "wordCount": 11480,
           "title": "List Season Is The Best Season",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-563961369.jpg"
         },
@@ -565,7 +575,7 @@
           "description": "We all know that deserving the crown, or being good at the duties that come with the crown, have nothing to do with determining who actually gets to wear that crown. Who better to illustrate this point than the profoundly mid, son-of-a-boymom known to history as Henry Tudor? \nOur final episode of Royal Gossip revolves around Margaret Beaufort’s quest to get her failson on the throne. Sure, Henry Tudor was late to his own rebellion, but after a certain amount of upheaval and strife, even this human incarnation of a Nilla wafer has the capacity to look refreshing. We assume. Perhaps you too can’t fathom trading Richard III for this guy, but it happened. Fear not: Your loyal bard Rachelle and our dowager queen Kelsey are here to close out the tale of the Wars of the Roses, no matter how personally distasteful we find the ultimate victor.",
           "link": "https://defector.com/can-you-really-be-king-if-youre-late-to-your-own-rebellion",
           "publishedOn": "2026-12-30T19:32:57.000Z",
-          "wordCount": 4836,
+          "wordCount": 4779,
           "title": "Can You Really Be King If You’re Late To Your Own Rebellion?",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-2256078578.jpg"
         },
@@ -605,7 +615,7 @@
           "description": "This year marked the 10th anniversary of both Frank Ocean's Blonde and his lesser-regarded project, Endless: two projects that changed music, pointing the way forward for a melding of pop songwriting, indie rock, R&B, and musical world-building. Their influence can be found today in the music of SZA, Rosalia, Don Toliver, and more. Blonde, specifically, is one of the best albums of the century, an achievement in storytelling, production, and branding. It's also the last full-length project Frank Ocean has released.\nIn the interim, we got Blonded Radio on Apple Music (and Grand Theft Auto V), the occasional new single, a couple club nights in different cities, and a couple of pump fakes—starts and stops around another album that were ultimately and tragically interrupted by the death of Oce…",
           "link": "https://defector.com/frank-ocean-has-returned-sort-of",
           "publishedOn": "2026-12-30T17:33:46.000Z",
-          "wordCount": 5744,
+          "wordCount": 5720,
           "title": "Frank Ocean Has Returned, Sort Of",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-824119714.jpg"
         },
@@ -615,19 +625,9 @@
           "description": "In early December, I underwent a surgery that left me couch-ridden for about two-and-a-half weeks. I will not violate my own privacy except to say that I'm fine, recovery went and is going well, and that I watched far too much bad TV in that time. I also spent roughly 70 hours playing Path of Exile 2, which, after two years, finally had its full release on Dec. 11. Thanks to surprisingly good controller support and a cheap lap desk for my laptop, PoE 2 served as a welcome distraction that forced my pain medication-addled brain to lock in on something far beyond its capacity.\n\nhttps://www.youtube.com/watch?v=NpK-q2hoazc\n\n\nPoE 2 is the sequel to 2013's Path of Exile, widely considered one of the very best action role-playing games of all time. ARPGs are different from RPGs that feature action (like, say, Elden Ring) in that they prioritize fast-paced gameplay that eventually evolves (or devolves, depending on your perspective of the genre) into massive, screen-clearing attacks and ever-increasing challenges. The main gameplay loop across ARPGs has idiosyncrasies depending on the game, but it can best be summarized as \"kill things, get loot to kill things faster, repeat forever.\" The series's most famous franchise, Diablo, has been refining that loop dating back to 1997, and Diablo II is considered the standard-bearer of ARPGs. By the time PoE came around in 2013, developer Grinding Gear Games had a sturdy base to work from, and the results were beloved by ARPG purists.",
           "link": "https://defector.com/path-of-exile-2-is-an-unforgiving-often-infuriating-delight",
           "publishedOn": "2026-12-30T17:12:01.000Z",
-          "wordCount": 6312,
+          "wordCount": 6288,
           "title": "‘Path Of Exile 2’ Is An Unforgiving, Often Infuriating Delight",
           "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/Shadow_WhirlingBladesCinematic2.png"
-        },
-        {
-          "id": "https://defector.com/?p=246257",
-          "author": "Lauren Theisen",
-          "description": "Jonathan Castagna is nobody's top prospect. A third-round pick out of Cornell, he was one of several pieces in the trade that sent MacKenzie Weegar to Utah last season, and at 21 years old he made his NHL debut for the Calgary Flames in October. He'd be in the AHL right now in a deeper organization. Even on a team with the third-worst record in the West and the third-worst goal differential in the NHL, the center is averaging the least ice time per game of any of the regulars. Heading into Tuesday's clash against the Sharks, he'd managed four goals and four assists in 36 appearances. I'm not going to stick my nose up at those contributions, but I just want to emphasize that, for Jonathan Castagna to earn a blog, he had to show the world (or at least southern Alberta) something that he hadn't before. That something was one of my favorite goals of the year.\nTuesday was an unexpectedly easy romp at home for the Flames. Their 5-1 victory was only their fifth win of the month, and the first time they'd won a game by multiple goals since Dec. 1. Castagna's contribution came in the opening period, with the score 1-0 and the Sharks wrapping a power play. From his own blue line, Castagna helped his team finish a clearance, then he chased a slow-moving puck across the neutral zone and into San Jose territory. Tyler Toffoli raced to the same spot and gave Castagna a hit for his intrusion, but the young Flame spun around in recovery and got right back on the puck, leaving his enemy completely out of position. San Jose's Mason Marchment was also in the area and went to close Castagna out, but the kid maneuvered just in front of him and sent a determined shot on net. Eric Comrie did nothing to stop it, and Castagna had his fifth of the year.\nThis goal was pure hustle, but on the replay you could also appreciate the instincts of Castagna's little tap on the puck just as he anticipates the Toffoli hit, setting it up just right for him to regain possession.",
-          "link": "https://defector.com/this-is-how-a-rookie-makes-a-name",
-          "publishedOn": "2026-12-30T16:53:23.000Z",
-          "wordCount": 4856,
-          "title": "This Is How A Rookie Makes A Name",
-          "imageUrl": "https://lede-admin.defector.com/wp-content/uploads/sites/28/2026/12/GettyImages-23112867371-1-e1798644983682.jpg"
         }
       ]
     },
@@ -717,19 +717,19 @@
           "author": null,
           "description": "Quick: name the best croissant filling. If you’re a basic American like me, you only encounter basic croissant flavors: chocolate, almond, and ham and cheese. These are the norm, and they do the job well if you’re hungry and want to feel 10% more French. But surely, you’ve thought, there must be room for more fillings than that in the American croissant repertoire. Surely there must be a, like, fourth thing we can put into one. \n\nReader, I’m pleased to report that I have found one such worthy croissant filling, and it’s nothing you’d guess off the top of your head. But take one bite of it, and you’ll know I’m right. \n\nThe croissant in question is dubbed “brown butter cornmeal twice-baked,” and the bakery that sells it is San Francisco’s Butter & Crumble, owned by chef and self-dubbed “girl…",
           "link": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php",
-          "publishedOn": "2027-01-01T09:19:29.884Z",
+          "publishedOn": "2027-01-01T17:56:38.166Z",
           "wordCount": 177,
           "title": "I found one of America's best croissants in San Francisco",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php-full",
+          "id": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php-full",
           "author": null,
-          "description": "I am not a rock star, although I like to imagine myself as one. I imagine it so, so hard: packed stadiums, crowds numbering five figures going wild as I take my shirt off, shady managers hanging out backstage ready to ply me with Hefty bags full of pharmaceutical cocaine. But it’s too late for me, on the cusp of 50, to actually become a rock star — it certainly couldn’t be a skill or charisma issue, no sir — which is why there’s a tiny slice of the hospitality industry that exists to make patrons like me FEEL like rock stars, if only for a brief moment. \n\nThis is where the legendary Phoenix Hotel, plopped down on Eddy Street right in the middle of San Francisco’s Tenderloin neighborhood, comes in.\n\nI have stayed at many hotels in San Francisco, but all of them were hotel hotels. Elevator b…",
-          "link": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php",
-          "publishedOn": "2027-01-01T09:19:29.880Z",
+          "description": "NOTE: This review contains spoilers for “You Can See Everything.”\n\nSometimes the best journalists are people who don’t even purport to be journalists. The late Anthony Bourdain was one such accidental herald, as was “Borat” star Sacha Baron Cohen before the gonzo comedian became recognizably famous no matter his alter ego. Let’s go ahead and add writer/performer Nathan Fielder to the list. You and I know Fielder best from “Nathan For You” and “The Rehearsal.” Everyone else is about to know him for “You Can See Everything,” a tag team effort with documentarian Lance Oppenheim that is not only the best film of 2026 so far, but also one of the finest works of journalism I’ve ever seen.\n\nThis movie arrives in theaters with plenty of deserved Oscar buzz. But in this case, a mere filmmaking awar…",
+          "link": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php",
+          "publishedOn": "2027-01-01T17:56:38.149Z",
           "wordCount": 177,
-          "title": "San Francisco's best hotel cannot be killed",
+          "title": "Elizabeth Holmes' fiance is the worst man in America. Now we have him on tape.",
           "imageUrl": null
         },
         {
@@ -737,9 +737,29 @@
           "author": null,
           "description": "There’s a good chance you’ve heard of Tadich Grill, given that the restaurant is older than San Francisco itself. It’s existed in one form or another since 1849, when it opened under the name Coffee Stand. That was one year before the city of San Francisco was formally incorporated, and 118 years before the restaurant moved to its current location on California Street in the Financial District. Tadich has been doling out fresh seafood and mesquite-grilled slabs of meat to patrons through a lifespan that has included multiple earthquakes, two world wars, Prohibition and multiple pandemics. It’s not merely the oldest restaurant in San Francisco, but in all of California. An eternal landmark. I only needed to walk through its doors on an early evening this August to understand why.\n\nActually,…",
           "link": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php",
-          "publishedOn": "2027-01-01T09:19:29.878Z",
+          "publishedOn": "2027-01-01T17:56:38.147Z",
           "wordCount": 177,
           "title": "I tried the $60 cioppino at San Francisco's oldest restaurant",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php-full",
+          "author": null,
+          "description": "There’s a midterm election coming on Nov. 3, which includes a race here in California to determine who will replace Gov. Gavin Newsom. On the blue side of the ticket is unremarkable Democrat Xavier Becerra, whose chief positive attribute is that he is not a Republican. On the red side is Steve Hilton, an immigrant from the U.K. who gained U.S. citizenship in 2021. Hilton’s most high-profile political experience came back in the early 2010s, when he served as an adviser to then-U.K. prime minister and alleged porcine enthusiast David Cameron. But that experience, plus a lengthy stint as a commentator for Fox News, was enough to convince Hilton that he not only should run for governor, but that he WILL be the state’s next governor.\n\nOn the surface, he makes for an attractive candidate. Hilto…",
+          "link": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php",
+          "publishedOn": "2027-01-01T17:56:38.145Z",
+          "wordCount": 177,
+          "title": "Steve Hilton is convinced he's going to win. Hahahaha.",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php-full",
+          "author": null,
+          "description": "I am not a rock star, although I like to imagine myself as one. I imagine it so, so hard: packed stadiums, crowds numbering five figures going wild as I take my shirt off, shady managers hanging out backstage ready to ply me with Hefty bags full of pharmaceutical cocaine. But it’s too late for me, on the cusp of 50, to actually become a rock star — it certainly couldn’t be a skill or charisma issue, no sir — which is why there’s a tiny slice of the hospitality industry that exists to make patrons like me FEEL like rock stars, if only for a brief moment. \n\nThis is where the legendary Phoenix Hotel, plopped down on Eddy Street right in the middle of San Francisco’s Tenderloin neighborhood, comes in.\n\nI have stayed at many hotels in San Francisco, but all of them were hotel hotels. Elevator b…",
+          "link": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php",
+          "publishedOn": "2027-01-01T17:56:38.138Z",
+          "wordCount": 177,
+          "title": "San Francisco's best hotel cannot be killed",
           "imageUrl": null
         },
         {
@@ -747,19 +767,9 @@
           "author": null,
           "description": "There is exactly one three-starred Michelin-rated Mexican restaurant in the world, and somewhat rudely, it’s not in Mexico. It’s Californios, a $450 prix fixe gastronomic temple tucked away on 11th Street in the SoMa neighborhood of San Francisco. \n\nYou already know this kind of restaurant simply from the price point (which rose $50 since my visit, from $325 to $375 before tax/tip/drinks), and from the fact that it got the notice of the fabled Michelin judges this year, who went so far as to declare it the best Mexican restaurant in the world. Is this the kind of place custom made for its patrons to boast about having dined there? Of course. Does the 12-course tasting menu include fantasy novel ingredients such as “chickweed”? You bet it does. Do certain dishes come with tweezers? Bitch, y…",
           "link": "https://www.sfgate.com/food/article/californios-review-22484061.php",
-          "publishedOn": "2027-01-01T09:19:29.876Z",
+          "publishedOn": "2027-01-01T17:56:38.130Z",
           "wordCount": 177,
           "title": "The 'best Mexican restaurant in the world' is in SF. It only cost me $500.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php-full",
-          "author": null,
-          "description": "If you’re an American man of a certain age, the pedigree behind “The Further Mis-Adventures of Cliff Booth” (which opens theatrically this week before streaming on Netflix in late December) had you downing Big Kahuna Burgers in celebration before the trailer had even dropped. Here’s a movie directed by the legendary David Fincher, who was also behind the camera for “Fight Club,” one of the defining bro movies of my generation. Better yet, this movie was scripted by Quentin Tarantino, who wrote and directed every other defining bro movie of my generation: “Reservoir Dogs,” “Pulp Fiction,” the “Kill Bill” saga, and on and on. Tarantino rarely lets other directors shoot his credited scripts. One previous example, 1993’s “True Romance,” just happens to be one of my favorite movies of all time.…",
-          "link": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php",
-          "publishedOn": "2027-01-01T09:19:29.875Z",
-          "wordCount": 177,
-          "title": "Quentin Tarantino goes back to his bad old habits in his new sequel",
           "imageUrl": null
         },
         {
@@ -767,7 +777,7 @@
           "author": null,
           "description": "There’s an election next week, which means that you and I are currently being bombarded, ceaselessly, with unwanted voices. Here’s one such voice that, alas, we cannot vote out of office come Tuesday:\n\nThat’s ESPN commentator and one-man pandemic Pat McAfee. If you’re unfamiliar with McAfee’s work, I envy you. No seriously, if I could trade bodies with you right now, I’d do it in a heartbeat. I don’t even care if you’re 85 and dying of gonorrhea, I’d still do it. That’s just how much I can’t stand Pat McAfee.\n\n\nAdvertisement\nArticle continues below this ad\n\n\nAnd I’m hardly alone. The clip you see up above is McAfee’s response to the harassment (NOTE: term used with ultimate generosity) he endured before co-hosting “College GameDay” for the four-letter live from the Salt Lake City campus of…",
           "link": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php",
-          "publishedOn": "2027-01-01T09:19:29.873Z",
+          "publishedOn": "2027-01-01T17:56:38.115Z",
           "wordCount": 177,
           "title": "Everybody hates Pat McAfee",
           "imageUrl": null
@@ -777,59 +787,9 @@
           "author": null,
           "description": "A few days ago, you were minding your own business, unconcerned about Jensen Huang or his penis. Perhaps you were still celebrating last week’s election results, and the mild improvement to civilization those results portended. When suddenly, out of nowhere, the name JENSEN HUANG was all over your internet, your nightly news, perhaps even your group text chains. Now you can’t stop hearing about this man, or about how he and his libido got trapped in a byzantine web of international intrigue that involves multitrillion-dollar companies, Silicon Valley, China, the president of the United States, and the growing scourge of artificial intelligence. Who is this Jensen Huang fella, and what exactly has he gotten America into?\n\nReader, fear not. I am a licensed journaltician, and I have a penis o…",
           "link": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php",
-          "publishedOn": "2027-01-01T09:19:29.872Z",
+          "publishedOn": "2027-01-01T17:56:38.102Z",
           "wordCount": 177,
           "title": "It turns out Jensen Huang is just as awful as the other tech overlords",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/sf-culture/article/dune-doomsday-movie-review-22569595.php-full",
-          "author": null,
-          "description": "Three years ago, Americans were treated to the cinematic phenomenon that was Barbenheimer: two blockbuster studio films released on the same day. Both “Barbie” and “Oppenheimer” would go on to earn hundreds of millions at the box office and amass widespread critical acclaim, with Christopher Nolan’s nuclear bomb epic snagging a Best Picture Oscar a few months later. It turned out that pitting those two movies against one another benefited all parties involved. And so Hollywood, always eager to copy itself, asked, “What if, in 2026, we did another portmanteau?” And thus the arrival of Dunesday is upon us.\n\nWhat IS “Dunesday,” you ask, because I’m pretending you’ve been locked in a fruit cellar for years on end? It’s the concurrent release of two new huge franchise movies. The first, “Dune: …",
-          "link": "https://www.sfgate.com/sf-culture/article/dune-doomsday-movie-review-22569595.php",
-          "publishedOn": "2027-01-01T09:19:29.871Z",
-          "wordCount": 177,
-          "title": "I saw 'Dune 3' and 'Doomsday.' One is a clear money grab.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php-full",
-          "author": null,
-          "description": "The NFL’s Coach of the Year is an inherently stupid award. Unless you’re 1989 George Seifert, a great head coaching job is one that’s performed over the span of many years. Isolating the honor to a single season often ends up rewarding men who, often owing to good fortune, coax a winning season out of a formerly losing team. Matt Nagy, who sucked, has won Coach of the Year. Brian Daboll, who also sucks, has won Coach of the Year. Kevin Stefanski, who sucks but is handsome, has also won Coach of the Year. Twice. Meanwhile, 49ers head coach Kyle Shanahan, who is far superior to the three men I just listed, has never won it.\n\nThat will change this winter, because Shanny will finally get his due. He may not win the Super Bowl — that’s an honor that has also eluded him thus far — but go ahead a…",
-          "link": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php",
-          "publishedOn": "2027-01-01T09:19:29.869Z",
-          "wordCount": 177,
-          "title": "Kyle Shanahan is insane, unlikable and the best coach in the NFL",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php-full",
-          "author": null,
-          "description": "There’s a midterm election coming on Nov. 3, which includes a race here in California to determine who will replace Gov. Gavin Newsom. On the blue side of the ticket is unremarkable Democrat Xavier Becerra, whose chief positive attribute is that he is not a Republican. On the red side is Steve Hilton, an immigrant from the U.K. who gained U.S. citizenship in 2021. Hilton’s most high-profile political experience came back in the early 2010s, when he served as an adviser to then-U.K. prime minister and alleged porcine enthusiast David Cameron. But that experience, plus a lengthy stint as a commentator for Fox News, was enough to convince Hilton that he not only should run for governor, but that he WILL be the state’s next governor.\n\nOn the surface, he makes for an attractive candidate. Hilto…",
-          "link": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php",
-          "publishedOn": "2027-01-01T09:19:29.868Z",
-          "wordCount": 177,
-          "title": "Steve Hilton is convinced he's going to win. Hahahaha.",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php-full",
-          "author": null,
-          "description": "I have made a tragic mistake in visiting House of Prime Rib’s kitchen two days before I get to actually eat at House of Prime Rib. I’m here early to meet co-owner Michael Betz, who, together with his brother Steven, took over the Nob Hill mainstay after their father, city legend Josef Betz, died in the fall of 2025. I’m also here to tour the kitchen and get a good, long look at all of the beef on display. This second part is the tactical error. I can talk about prime rib without working myself into an epicurean frenzy. But I cannot look at prime rib and maintain any sense of self-discipline. I cannot walk into the back of this restaurant, watch an HOPR chef unearth three palatial-sized rib roasts from a block of curing salt, and not want to pounce on that meat like I’m a starving puma.\n\nAl…",
-          "link": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php",
-          "publishedOn": "2027-01-01T09:19:29.866Z",
-          "wordCount": 177,
-          "title": "My brief, blinding love affair with House of Prime Rib",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php-full",
-          "author": null,
-          "description": "NOTE: This review contains spoilers for “You Can See Everything.”\n\nSometimes the best journalists are people who don’t even purport to be journalists. The late Anthony Bourdain was one such accidental herald, as was “Borat” star Sacha Baron Cohen before the gonzo comedian became recognizably famous no matter his alter ego. Let’s go ahead and add writer/performer Nathan Fielder to the list. You and I know Fielder best from “Nathan For You” and “The Rehearsal.” Everyone else is about to know him for “You Can See Everything,” a tag team effort with documentarian Lance Oppenheim that is not only the best film of 2026 so far, but also one of the finest works of journalism I’ve ever seen.\n\nThis movie arrives in theaters with plenty of deserved Oscar buzz. But in this case, a mere filmmaking awar…",
-          "link": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php",
-          "publishedOn": "2027-01-01T09:19:29.864Z",
-          "wordCount": 177,
-          "title": "Elizabeth Holmes' fiance is the worst man in America. Now we have him on tape.",
           "imageUrl": null
         },
         {
@@ -837,19 +797,19 @@
           "author": null,
           "description": "Joy. Joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy.\n\nCan you feel the joy, dear reader? I can. Tuesday night, voters nationwide handed the Democratic Party decisive power in both chambers of Congress. Democrats won in California, as they always do. But they also won in Michigan, and Georgia, and Wisconsin, and Texas. They might even win in Mississippi once all of the ballots are tallied. Mississippi! I didn’t even know they HAD voting in Mississippi! Holy crap! I wanna kiss all of you on the mouth, I’m so happy!\n\nNow, what happened Tuesday night doesn’t au…",
           "link": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php",
-          "publishedOn": "2027-01-01T09:19:29.862Z",
+          "publishedOn": "2027-01-01T17:56:38.097Z",
           "wordCount": 177,
           "title": "I've got some demands for our new woke overlords",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/collegesports/article/time-to-kill-rose-bowl-22604686.php-full",
+          "id": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php-full",
           "author": null,
-          "description": "Friday is New Year’s Day, which means that you and I get to usher in 2027 by lying around in our Underoos and watching a tripleheader of overstaged bowl games. The crown jewel of the Jan. 1 slate is, as always, the Rose Bowl, which this time around showcases the storied cross-country rivalry of … Texas vs. Wake Forest. Kicking off at … 5 p.m. Pacific time, depriving viewers at home of an extended look at Pasadena’s glorious late afternoon sunshine. And the winner of this game will be crowned … roadkill for the top-ranked Georgia Bulldogs, who face BYU in an equally vestigial Peach Bowl that same day. Oh, and Friday morning’s Tournament of Roses Parade has already been postponed at least a day because the morning’s weather forecast calls for the wrath of God to come down all across SoCal. I…",
-          "link": "https://www.sfgate.com/collegesports/article/time-to-kill-rose-bowl-22604686.php",
-          "publishedOn": "2027-01-01T09:19:29.854Z",
+          "description": "The NFL’s Coach of the Year is an inherently stupid award. Unless you’re 1989 George Seifert, a great head coaching job is one that’s performed over the span of many years. Isolating the honor to a single season often ends up rewarding men who, often owing to good fortune, coax a winning season out of a formerly losing team. Matt Nagy, who sucked, has won Coach of the Year. Brian Daboll, who also sucks, has won Coach of the Year. Kevin Stefanski, who sucks but is handsome, has also won Coach of the Year. Twice. Meanwhile, 49ers head coach Kyle Shanahan, who is far superior to the three men I just listed, has never won it.\n\nThat will change this winter, because Shanny will finally get his due. He may not win the Super Bowl — that’s an honor that has also eluded him thus far — but go ahead a…",
+          "link": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php",
+          "publishedOn": "2027-01-01T17:56:38.083Z",
           "wordCount": 177,
-          "title": "It's time to kill the Rose Bowl",
+          "title": "Kyle Shanahan is insane, unlikable and the best coach in the NFL",
           "imageUrl": null
         },
         {
@@ -857,9 +817,49 @@
           "author": null,
           "description": "Come with me to Amy Tan’s house for a brief moment, won’t you? We won’t be there long; just enough to time to sit down with the author of “The Joy Luck Club” and have a deeply enlightening chat that leaves you and me spiritually revived.\n\nIt’s not an arduous journey to Tan’s home. She lives just across the Golden Gate bridge in Sausalito, along a tight hillside road that feels a bit more LA than San Francisco. Tan and her husband Lou moved here after living in San Francisco proper for over 30 years. Here on a steep hillside overlooking the bay, the couple built a house that looks nothing like the custom-built McMansions the average celebrity is likely to erect in their own honor. The Tan home feels like a home, all warm woods, open-air architecture, and an array of elaborate bird feeders t…",
           "link": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php",
-          "publishedOn": "2027-01-01T09:19:29.847Z",
+          "publishedOn": "2027-01-01T17:56:38.080Z",
           "wordCount": 177,
           "title": "A visit to author Amy Tan’s gorgeous Sausalito home",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php-full",
+          "author": null,
+          "description": "If you’re an American man of a certain age, the pedigree behind “The Further Mis-Adventures of Cliff Booth” (which opens theatrically this week before streaming on Netflix in late December) had you downing Big Kahuna Burgers in celebration before the trailer had even dropped. Here’s a movie directed by the legendary David Fincher, who was also behind the camera for “Fight Club,” one of the defining bro movies of my generation. Better yet, this movie was scripted by Quentin Tarantino, who wrote and directed every other defining bro movie of my generation: “Reservoir Dogs,” “Pulp Fiction,” the “Kill Bill” saga, and on and on. Tarantino rarely lets other directors shoot his credited scripts. One previous example, 1993’s “True Romance,” just happens to be one of my favorite movies of all time.…",
+          "link": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php",
+          "publishedOn": "2027-01-01T17:56:38.073Z",
+          "wordCount": 177,
+          "title": "Quentin Tarantino goes back to his bad old habits in his new sequel",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php-full",
+          "author": null,
+          "description": "I have made a tragic mistake in visiting House of Prime Rib’s kitchen two days before I get to actually eat at House of Prime Rib. I’m here early to meet co-owner Michael Betz, who, together with his brother Steven, took over the Nob Hill mainstay after their father, city legend Josef Betz, died in the fall of 2025. I’m also here to tour the kitchen and get a good, long look at all of the beef on display. This second part is the tactical error. I can talk about prime rib without working myself into an epicurean frenzy. But I cannot look at prime rib and maintain any sense of self-discipline. I cannot walk into the back of this restaurant, watch an HOPR chef unearth three palatial-sized rib roasts from a block of curing salt, and not want to pounce on that meat like I’m a starving puma.\n\nAl…",
+          "link": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php",
+          "publishedOn": "2027-01-01T17:56:38.065Z",
+          "wordCount": 177,
+          "title": "My brief, blinding love affair with House of Prime Rib",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/collegesports/article/time-to-kill-rose-bowl-22604686.php-full",
+          "author": null,
+          "description": "Friday is New Year’s Day, which means that you and I get to usher in 2027 by lying around in our Underoos and watching a tripleheader of overstaged bowl games. The crown jewel of the Jan. 1 slate is, as always, the Rose Bowl, which this time around showcases the storied cross-country rivalry of … Texas vs. Wake Forest. Kicking off at … 5 p.m. Pacific time, depriving viewers at home of an extended look at Pasadena’s glorious late afternoon sunshine. And the winner of this game will be crowned … roadkill for the top-ranked Georgia Bulldogs, who face BYU in an equally vestigial Peach Bowl that same day. Oh, and Friday morning’s Tournament of Roses Parade has already been postponed at least a day because the morning’s weather forecast calls for the wrath of God to come down all across SoCal. I…",
+          "link": "https://www.sfgate.com/collegesports/article/time-to-kill-rose-bowl-22604686.php",
+          "publishedOn": "2027-01-01T17:56:38.060Z",
+          "wordCount": 177,
+          "title": "It's time to kill the Rose Bowl",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/dune-doomsday-movie-review-22569595.php-full",
+          "author": null,
+          "description": "Three years ago, Americans were treated to the cinematic phenomenon that was Barbenheimer: two blockbuster studio films released on the same day. Both “Barbie” and “Oppenheimer” would go on to earn hundreds of millions at the box office and amass widespread critical acclaim, with Christopher Nolan’s nuclear bomb epic snagging a Best Picture Oscar a few months later. It turned out that pitting those two movies against one another benefited all parties involved. And so Hollywood, always eager to copy itself, asked, “What if, in 2026, we did another portmanteau?” And thus the arrival of Dunesday is upon us.\n\nWhat IS “Dunesday,” you ask, because I’m pretending you’ve been locked in a fruit cellar for years on end? It’s the concurrent release of two new huge franchise movies. The first, “Dune: …",
+          "link": "https://www.sfgate.com/sf-culture/article/dune-doomsday-movie-review-22569595.php",
+          "publishedOn": "2027-01-01T17:56:38.056Z",
+          "wordCount": 177,
+          "title": "I saw 'Dune 3' and 'Doomsday.' One is a clear money grab.",
           "imageUrl": null
         }
       ]
@@ -875,7 +875,7 @@
           "description": "The incredible shrinking secretary of state has further soiled his reputation in the wake of the Cuba bombing.",
           "link": "https://www.esquire.com/news-politics/politics/a74812641/marco-rubio-cuba-bombing/",
           "publishedOn": "2026-12-29T20:45:57.000Z",
-          "wordCount": 19888,
+          "wordCount": 19882,
           "title": "Remember When Marco Rubio Was a Respectable Politician? Well, Those Days Are Far Behind Us.",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/ba202b62-364e-4af7-8ce4-e15272d6f488.jpeg?crop=1xw:0.75xh;center,top&resize=1200:*"
         },
@@ -885,7 +885,7 @@
           "description": "The whole Cuba situation is reminding me too much of aughts-era Republican policies.",
           "link": "https://www.esquire.com/news-politics/politics/a74812450/trump-cuba-iraq-bush-administration/",
           "publishedOn": "2026-12-29T20:02:05.000Z",
-          "wordCount": 21261,
+          "wordCount": 20052,
           "title": "Trump Must Have Learned Something About Pointless Wars from the George W. Bush Administration",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/9a501018-2d17-408a-a1eb-9bbb2e73fc3b.jpeg?crop=0.678xw:0.509xh;0.27xw,0xh&resize=1200:*"
         },
@@ -895,7 +895,7 @@
           "description": "Our president wants to get his grubby hands on the island nation’s key resource.",
           "link": "https://www.esquire.com/news-politics/politics/a74804005/cuba-cobalt-trump-bombing/",
           "publishedOn": "2026-12-28T16:29:48.000Z",
-          "wordCount": 20494,
+          "wordCount": 20497,
           "title": "Trump’s Reason for Bombing Cuba Is So Disgustingly Obvious: Money, Money, Money",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/615863b9-e4bf-4701-b520-fe431058c7db.jpeg?crop=1xw:0.75xh;center,top&resize=1200:*"
         },
@@ -915,7 +915,7 @@
           "description": "A story of hope, history, tradition, gratitude, and charity—all of which we could stand to remind ourselves of this year.",
           "link": "https://www.esquire.com/news-politics/politics/a74782544/christmas-tree-boston-halifax-history-tradition-hope/",
           "publishedOn": "2026-12-24T11:00:00.000Z",
-          "wordCount": 21044,
+          "wordCount": 21047,
           "title": "What One Special Christmas Tree in Boston Can Teach Us About the Spirit of the Holiday",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/27bc97e5-6fe8-4e1e-abf3-95ab888be349.jpeg?crop=1xw:0.751xh;0xw,0xh&resize=1200:*"
         }
