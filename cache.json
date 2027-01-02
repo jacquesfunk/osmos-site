@@ -173,6 +173,26 @@
       "siteUrl": "https://planet.emacslife.com/",
       "articles": [
         {
+          "id": "https://irreal.org/blog/?p=14322",
+          "author": null,
+          "description": "post on XEmacs. In my recent post on XEmacs, XEmacs: Still Among the Living, I wrote that although its day is certainly over and none but the die hards are still using it, XEmacs is still a very usable editor.\n\n\nYerzin reports on some actual evidence for the usability of XEmacs. Partly out of curiosity and partly just to show it could be done, he built a working version of the editor. The build and installation process seems pretty much like that for GNU Emacs: configure, make, make install. The configure options are a bit different but you can use Yerzin’s as a go by if you want to build your own.\n\n\nThe real problem is 3rd party packages. Most of the new ones probably won’t work with XEmacs. The XEmacs distribution comes with a large repository of packages so this may or may not be a problem for you. The most important package to worry about is, of course, Org mode. It turns out that for a long time Org mode tried to maintain compatibility with both GNU Emacs and XEmacs but over time that effort waned. Yerzin arbitrarily chose Org 7.9.3f and after a bit of effort was able to build a working version.\n\n\nHe doesn’t mention Magit but I wouldn’t be surprised if there were problems with getting it to work with XEmacs. All-in-all it appears that using XEmacs now is possible but probably not worth the effort and missing functionality. Still, it’s nice to know it’s there if you want it.",
+          "link": "https://irreal.org/blog/?p=14322",
+          "publishedOn": "2027-01-02T14:55:45.000Z",
+          "wordCount": 1510,
+          "title": "Irreal: Using XEmacs In 2026",
+          "imageUrl": null
+        },
+        {
+          "id": "https://martinschell.eu/blog/org_to_pdf/",
+          "author": null,
+          "description": "At work I occasionally create documents as outcomes of my work like meeting protocols or documentations. Because Emacs is my daily driver, both at work and for my private projects, I wanted to know how to create PDF file from Org buffer. During my investigation, I discovered the export through the LaTeX and its Beamer package.\nDuring the export, Emacs exports the Org buffer into a LaTeX file following by the conversion of the latter into a PDF file.\n\n\nWith this post, I want to share my findings to make it easier for you to get started.\nAt first, we’ll install TeX Live to get everything required for the Beamer export. Then we’ll create an Org file to export our first PDF, followed by changing the theme and using Beamer environments to create slides containing blocks, similar to a PowerPoint…",
+          "link": "https://martinschell.eu/blog/org_to_pdf/",
+          "publishedOn": "2027-01-02T14:00:00.000Z",
+          "wordCount": 2696,
+          "title": "Martin Schell: PDF Export From Emacs With Beamer",
+          "imageUrl": "https://martinschell.eu/images/org-to-pdf-1.png"
+        },
+        {
           "id": "https://protesilaos.com/codelog/2027-01-02-chatprot-ai-episode-1/",
           "author": null,
           "description": "Raw link: https://www.youtube.com/watch?v=n_MDTNnGUKQ\n[ The stream will be recorded. You can watch it later. ]\nThis is the first episode of my sophisticated “AI” service. I answer\nANY QUESTION live. Send me your question via email and I will cover\nit. No tricks; no gimmicks! Details on the announcement page:\nhttps://protesilaos.com/codelog/2026-12-26-chatprot-ai-introduction/.\nBackronyms (ChatPROT AI): Chat…Prot Realistically Obviates The…\nAI; Connect Human Agent To…PROT…Act Immediately; ChatPROT…All\nInclusive.",
@@ -228,7 +248,7 @@
           "description": "points at a very nice Org mode structure editing tutorial by Slawomir Grochowski. It’s web based and runs in your browser so you don’t need Emacs to try it out. It’s interactive so you perform the actual steps needed at each stage.\n\n\nThe tutorial covers:\n\n\nHeadings\nFolding\nReorder\nSubheadings\nTODO/Done\nPriority\nLists\nChecklist\norg-metadown for moving a subtree down—so it’s nice to have a place where you can drill these motions until they get burned into your muscle memory.\n\n\nOrg mode has a very rich set of structure editing commands but, as I say, it’s not at all obvious how to invoke them. Grochowski’s tutorial is a nice way to discover and internalize them. Take a look at the tutorial and play around with it a bit. There’s a Reset button to return the buffer to the starting state so you don’t have to worry about making mistakes or messing things up.",
           "link": "https://irreal.org/blog/?p=14318",
           "publishedOn": "2026-12-31T15:29:34.000Z",
-          "wordCount": 1477,
+          "wordCount": 1472,
           "title": "Irreal: Org Structure Editing Tutorial",
           "imageUrl": null
         },
@@ -258,7 +278,7 @@
           "description": "The Art Of Not Asking Why has a nifty trick that you might find useful in his or other contexts. The problem is that he wants to display the date, time, and week number in the frame title but those quantities are always changing. The question, then, is how to arrange for the frame title to be updated each time it’s displayed.\n\n\nThe TL;DR is that he embedded an eval in the format string for the frame title. It’s a simple and effective trick that doesn’t require writing any Elisp. Take a look at JTR’s post for the details.",
           "link": "https://irreal.org/blog/?p=14316",
           "publishedOn": "2026-12-30T15:46:48.000Z",
-          "wordCount": 1361,
+          "wordCount": 1356,
           "title": "Irreal: Dynamically Adjusting The Frame Title",
           "imageUrl": null
         },
@@ -278,7 +298,7 @@
           "description": "[request] flags:--- replies:0",
           "link": "https://list.orgmode.org/CA+hmBpMJ7DsL528aMq4wYOeq7c1qQgfvDDujN4xgcAKsXECP4Q@mail.gmail.com",
           "publishedOn": "2026-12-30T00:15:04.000Z",
-          "wordCount": 256,
+          "wordCount": null,
           "title": "Org Mode requests: [FR] Add `js-json-mode' to `org-src-lang-modes'",
           "imageUrl": null
         },
@@ -378,7 +398,7 @@
           "description": "light pen consoles. The military loved them and there were a lot of companies formed to make and sell them to the government. If that was too long ago for you, you may remember Minority Report with Tom Cruise standing in front of huge wall screen manipulating the display much like you would a tablet or phone today but vertically instead of horizontally.\n\n\nNow Apple is reportedly planning to introduce a touch screen Mac. Steve Jobs famously dismissed all of these technologies by observing that while they demo well and look cool, they’re horrible to use because of something called gorilla arm. It turns out that holding your arm straight out and making small movements is very fatiguing. As Jobs put it, “…after an extended period of time, your arm wants to fall off.”\n\n\nSince we’re a community of nerds, of course we had coin the humorous term for it: gorilla arm. It appears we never learn our lesson so Apple has decided to ignore Jobs’ warning and introduce the concept of a vertical entry screen again.\n\n\nSo how is this an Emacs post? All of these technologies are are basically replacing the mouse with some sort of action on a vertical screen. But we Emacs users don’t have to worry because we don’t—or at least don’t have to—use the mouse. We do it all from the keyboard so our arms don’t feel like they’re going to fall off and we we never suffer from gorilla arm.",
           "link": "https://irreal.org/blog/?p=14312",
           "publishedOn": "2026-12-28T15:36:27.000Z",
-          "wordCount": 1528,
+          "wordCount": 1523,
           "title": "Irreal: Gorilla Arm And Why Emacs Users Don’t Have It",
           "imageUrl": null
         },
@@ -408,7 +428,7 @@
           "description": "This time it’s Dired, which he describes as “the file manager inside Emacs”. That is, I think, a perfect characterization. One thing I learned from his post is that Dired actually predates GNU Emacs. It was first written at the Stanford AI lab and its idea was later imported into Emacs.\n\n\nThe thing about Dired is that it can be intimidating. The cheat sheet is a two column typeset page and has a seemingly endless number of options and commands. As with Ediff, though, you can vastly simplify things by ignoring most of those commands. Murad has his own, much shorter (20 lines), cheat sheet but that still has everything you’re going to need for its day-to-day use.\n\n\nOne of the things I like the most is wdired. With it, you can make the Dired buffer writable and arrange for any changes you make to be applied to the actual on-disk files. It’s perfect for things like renaming files, especially when combined with some of the other Dired commands. Murad has a nice example of this.\n\n\nAs I’ve set before, I’m an old time command line guy but I hardly ever do file operations that way anymore. These days I simply use Dired. I always have Emacs open so it’s as easy to switch to it as it is to open a new shell window. An added benefit is that I can see the whole directory I’m working in, which often makes things easier.\n\n\nSo the takeaway from this post is to read Murad’s post and to start using Dired for your file operations.",
           "link": "https://irreal.org/blog/?p=14310",
           "publishedOn": "2026-12-27T18:23:42.000Z",
-          "wordCount": 1549,
+          "wordCount": 1544,
           "title": "Irreal: The File Manager Inside Emacs",
           "imageUrl": null
         },
@@ -448,7 +468,7 @@
           "description": "he has a Git script to check for too many deleted lines and that it just saved him from not noticing. He has everything in Git so of course any missing lines can be recovered but you have to notice that they’re gone so that you can recover. It’s especially easy to miss that fact in Org files where folding both makes it easy to delete more than you intended and also hides the fact that they’ve been deleted.\n\n\nHis script is a Git post-commit script that basically diffs the version being committed to the previous one and compares the line count. You can see a couple versions of the script in this previous post of his. The script arranges for a warning to appear in your Org agenda. The number of deleted lines necessary to trigger a warning is, of course, configurable. The script is a normal shell script so installation is trivial.\n\n\nThis is a nice solution to a small problem but once you install the script, it’s basically free. And who knows, one day it may alert you to inadvertently deleted lines and give you a timely opportunity to fix the problem before it gets buried in a mass of other changes and their commits.",
           "link": "https://irreal.org/blog/?p=14308",
           "publishedOn": "2026-12-26T15:21:20.000Z",
-          "wordCount": 1471,
+          "wordCount": 1466,
           "title": "Irreal: Warning About Too Many Deleted Lines",
           "imageUrl": null
         },
@@ -715,19 +735,29 @@
         {
           "id": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php-full",
           "author": null,
-          "description": "I am not a rock star, although I like to imagine myself as one. I imagine it so, so hard: packed stadiums, crowds numbering five figures going wild as I take my shirt off, shady managers hanging out backstage ready to ply me with Hefty bags full of pharmaceutical cocaine. But it’s too late for me, on the cusp of 50, to actually become a rock star — it certainly couldn’t be a skill or charisma issue, no sir — which is why there’s a tiny slice of the hospitality industry that exists to make patrons like me FEEL like rock stars, if only for a brief moment. \n\nThis is where the legendary Phoenix Hotel, plopped down on Eddy Street right in the middle of San Francisco’s Tenderloin neighborhood, comes in.\n\nI have stayed at many hotels in San Francisco, but all of them were hotel hotels. Elevator b…",
+          "description": "I am not a rock star, although I like to imagine myself as one. I imagine it so, so hard: packed stadiums, crowds numbering five figures going wild as I take my shirt off, shady managers hanging out backstage ready to ply me with Hefty bags full of pharmaceutical cocaine. But it’s too late for me, on the cusp of 50, to actually become a rock star — it certainly couldn’t be a skill or charisma issue, no sir — which is why there’s a tiny slice of the hospitality industry that exists to make patrons like me FEEL like rock stars, if only for a brief moment. \nThis is where the legendary Phoenix Hotel, plopped down on Eddy Street right in the middle of San Francisco’s Tenderloin neighborhood, comes in.\nI have stayed at many hotels in San Francisco, but all of them were hotel hotels. Elevator ban…",
           "link": "https://www.sfgate.com/local/article/phoenix-hotel-review-22458136.php",
-          "publishedOn": "2027-01-02T13:01:42.224Z",
+          "publishedOn": "2027-01-02T19:13:33.047Z",
           "wordCount": 177,
           "title": "San Francisco's best hotel cannot be killed",
           "imageUrl": null
         },
         {
+          "id": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php-full",
+          "author": null,
+          "description": "There’s a good chance you’ve heard of Tadich Grill, given that the restaurant is older than San Francisco itself. It’s existed in one form or another since 1849, when it opened under the name Coffee Stand. That was one year before the city of San Francisco was formally incorporated, and 118 years before the restaurant moved to its current location on California Street in the Financial District. Tadich has been doling out fresh seafood and mesquite-grilled slabs of meat to patrons through a lifespan that has included multiple earthquakes, two world wars, Prohibition and multiple pandemics. It’s not merely the oldest restaurant in San Francisco, but in all of California. An eternal landmark. I only needed to walk through its doors on an early evening this August to understand why.\nActually, …",
+          "link": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php",
+          "publishedOn": "2027-01-02T19:13:33.046Z",
+          "wordCount": 177,
+          "title": "I tried the $60 cioppino at San Francisco's oldest restaurant",
+          "imageUrl": null
+        },
+        {
           "id": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php-full",
           "author": null,
-          "description": "NOTE: This review contains spoilers for “You Can See Everything.”\n\nSometimes the best journalists are people who don’t even purport to be journalists. The late Anthony Bourdain was one such accidental herald, as was “Borat” star Sacha Baron Cohen before the gonzo comedian became recognizably famous no matter his alter ego. Let’s go ahead and add writer/performer Nathan Fielder to the list. You and I know Fielder best from “Nathan For You” and “The Rehearsal.” Everyone else is about to know him for “You Can See Everything,” a tag team effort with documentarian Lance Oppenheim that is not only the best film of 2026 so far, but also one of the finest works of journalism I’ve ever seen.\n\nThis movie arrives in theaters with plenty of deserved Oscar buzz. But in this case, a mere filmmaking awar…",
+          "description": "NOTE: This review contains spoilers for “You Can See Everything.”\nSometimes the best journalists are people who don’t even purport to be journalists. The late Anthony Bourdain was one such accidental herald, as was “Borat” star Sacha Baron Cohen before the gonzo comedian became recognizably famous no matter his alter ego. Let’s go ahead and add writer/performer Nathan Fielder to the list. You and I know Fielder best from “Nathan For You” and “The Rehearsal.” Everyone else is about to know him for “You Can See Everything,” a tag team effort with documentarian Lance Oppenheim that is not only the best film of 2026 so far, but also one of the finest works of journalism I’ve ever seen.\nThis movie arrives in theaters with plenty of deserved Oscar buzz. But in this case, a mere filmmaking award …",
           "link": "https://www.sfgate.com/sf-culture/article/you-can-see-everything-review-22475954.php",
-          "publishedOn": "2027-01-02T13:01:42.221Z",
+          "publishedOn": "2027-01-02T19:13:33.037Z",
           "wordCount": 177,
           "title": "Elizabeth Holmes' fiance is the worst man in America. Now we have him on tape.",
           "imageUrl": null
@@ -735,39 +765,29 @@
         {
           "id": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php-full",
           "author": null,
-          "description": "Quick: name the best croissant filling. If you’re a basic American like me, you only encounter basic croissant flavors: chocolate, almond, and ham and cheese. These are the norm, and they do the job well if you’re hungry and want to feel 10% more French. But surely, you’ve thought, there must be room for more fillings than that in the American croissant repertoire. Surely there must be a, like, fourth thing we can put into one. \n\nReader, I’m pleased to report that I have found one such worthy croissant filling, and it’s nothing you’d guess off the top of your head. But take one bite of it, and you’ll know I’m right. \n\nThe croissant in question is dubbed “brown butter cornmeal twice-baked,” and the bakery that sells it is San Francisco’s Butter & Crumble, owned by chef and self-dubbed “girl…",
+          "description": "Quick: name the best croissant filling. If you’re a basic American like me, you only encounter basic croissant flavors: chocolate, almond, and ham and cheese. These are the norm, and they do the job well if you’re hungry and want to feel 10% more French. But surely, you’ve thought, there must be room for more fillings than that in the American croissant repertoire. Surely there must be a, like, fourth thing we can put into one. \nReader, I’m pleased to report that I have found one such worthy croissant filling, and it’s nothing you’d guess off the top of your head. But take one bite of it, and you’ll know I’m right. \nThe croissant in question is dubbed “brown butter cornmeal twice-baked,” and the bakery that sells it is San Francisco’s Butter & Crumble, owned by chef and self-dubbed “girl b…",
           "link": "https://www.sfgate.com/food/article/butter-crumble-best-croissants-sf-22438825.php",
-          "publishedOn": "2027-01-02T13:01:42.220Z",
+          "publishedOn": "2027-01-02T19:13:33.030Z",
           "wordCount": 177,
           "title": "I found one of America's best croissants in San Francisco",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php-full",
+          "id": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php-full",
           "author": null,
-          "description": "There’s a good chance you’ve heard of Tadich Grill, given that the restaurant is older than San Francisco itself. It’s existed in one form or another since 1849, when it opened under the name Coffee Stand. That was one year before the city of San Francisco was formally incorporated, and 118 years before the restaurant moved to its current location on California Street in the Financial District. Tadich has been doling out fresh seafood and mesquite-grilled slabs of meat to patrons through a lifespan that has included multiple earthquakes, two world wars, Prohibition and multiple pandemics. It’s not merely the oldest restaurant in San Francisco, but in all of California. An eternal landmark. I only needed to walk through its doors on an early evening this August to understand why.\n\nActually,…",
-          "link": "https://www.sfgate.com/food/article/tadich-grill-review-22445672.php",
-          "publishedOn": "2027-01-02T13:01:42.219Z",
+          "description": "There’s an election next week, which means that you and I are currently being bombarded, ceaselessly, with unwanted voices. Here’s one such voice that, alas, we cannot vote out of office come Tuesday:\n\nThat’s ESPN commentator and one-man pandemic Pat McAfee. If you’re unfamiliar with McAfee’s work, I envy you. No seriously, if I could trade bodies with you right now, I’d do it in a heartbeat. I don’t even care if you’re 85 and dying of gonorrhea, I’d still do it. That’s just how much I can’t stand Pat McAfee.\n\nArticle continues below this ad\n\nAnd I’m hardly alone. The clip you see up above is McAfee’s response to the harassment (NOTE: term used with ultimate generosity) he endured before co-hosting “College GameDay” for the four-letter live from the Salt Lake City campus of the University …",
+          "link": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php",
+          "publishedOn": "2027-01-02T19:13:33.023Z",
           "wordCount": 177,
-          "title": "I tried the $60 cioppino at San Francisco's oldest restaurant",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php-full",
-          "author": null,
-          "description": "Joy. Joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy.\n\nCan you feel the joy, dear reader? I can. Tuesday night, voters nationwide handed the Democratic Party decisive power in both chambers of Congress. Democrats won in California, as they always do. But they also won in Michigan, and Georgia, and Wisconsin, and Texas. They might even win in Mississippi once all of the ballots are tallied. Mississippi! I didn’t even know they HAD voting in Mississippi! Holy crap! I wanna kiss all of you on the mouth, I’m so happy!\n\nNow, what happened Tuesday night doesn’t au…",
-          "link": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php",
-          "publishedOn": "2027-01-02T13:01:42.218Z",
-          "wordCount": 177,
-          "title": "I've got some demands for our new woke overlords",
+          "title": "Everybody hates Pat McAfee",
           "imageUrl": null
         },
         {
           "id": "https://www.sfgate.com/food/article/californios-review-22484061.php-full",
           "author": null,
-          "description": "There is exactly one three-starred Michelin-rated Mexican restaurant in the world, and somewhat rudely, it’s not in Mexico. It’s Californios, a $450 prix fixe gastronomic temple tucked away on 11th Street in the SoMa neighborhood of San Francisco. \n\nYou already know this kind of restaurant simply from the price point (which rose $50 since my visit, from $325 to $375 before tax/tip/drinks), and from the fact that it got the notice of the fabled Michelin judges this year, who went so far as to declare it the best Mexican restaurant in the world. Is this the kind of place custom made for its patrons to boast about having dined there? Of course. Does the 12-course tasting menu include fantasy novel ingredients such as “chickweed”? You bet it does. Do certain dishes come with tweezers? Bitch, y…",
+          "description": "There is exactly one three-starred Michelin-rated Mexican restaurant in the world, and somewhat rudely, it’s not in Mexico. It’s Californios, a $450 prix fixe gastronomic temple tucked away on 11th Street in the SoMa neighborhood of San Francisco. \nYou already know this kind of restaurant simply from the price point (which rose $50 since my visit, from $325 to $375 before tax/tip/drinks), and from the fact that it got the notice of the fabled Michelin judges this year, who went so far as to declare it the best Mexican restaurant in the world. Is this the kind of place custom made for its patrons to boast about having dined there? Of course. Does the 12-course tasting menu include fantasy novel ingredients such as “chickweed”? You bet it does. Do certain dishes come with tweezers? Bitch, yo…",
           "link": "https://www.sfgate.com/food/article/californios-review-22484061.php",
-          "publishedOn": "2027-01-02T13:01:42.217Z",
+          "publishedOn": "2027-01-02T19:13:33.020Z",
           "wordCount": 177,
           "title": "The 'best Mexican restaurant in the world' is in SF. It only cost me $500.",
           "imageUrl": null
@@ -775,59 +795,29 @@
         {
           "id": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php-full",
           "author": null,
-          "description": "There’s a midterm election coming on Nov. 3, which includes a race here in California to determine who will replace Gov. Gavin Newsom. On the blue side of the ticket is unremarkable Democrat Xavier Becerra, whose chief positive attribute is that he is not a Republican. On the red side is Steve Hilton, an immigrant from the U.K. who gained U.S. citizenship in 2021. Hilton’s most high-profile political experience came back in the early 2010s, when he served as an adviser to then-U.K. prime minister and alleged porcine enthusiast David Cameron. But that experience, plus a lengthy stint as a commentator for Fox News, was enough to convince Hilton that he not only should run for governor, but that he WILL be the state’s next governor.\n\nOn the surface, he makes for an attractive candidate. Hilto…",
+          "description": "There’s a midterm election coming on Nov. 3, which includes a race here in California to determine who will replace Gov. Gavin Newsom. On the blue side of the ticket is unremarkable Democrat Xavier Becerra, whose chief positive attribute is that he is not a Republican. On the red side is Steve Hilton, an immigrant from the U.K. who gained U.S. citizenship in 2021. Hilton’s most high-profile political experience came back in the early 2010s, when he served as an adviser to then-U.K. prime minister and alleged porcine enthusiast David Cameron. But that experience, plus a lengthy stint as a commentator for Fox News, was enough to convince Hilton that he not only should run for governor, but that he WILL be the state’s next governor.\nOn the surface, he makes for an attractive candidate. Hilton…",
           "link": "https://www.sfgate.com/politics/article/steve-hilton-interview-22466880.php",
-          "publishedOn": "2027-01-02T13:01:42.215Z",
+          "publishedOn": "2027-01-02T19:13:33.019Z",
           "wordCount": 177,
           "title": "Steve Hilton is convinced he's going to win. Hahahaha.",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php-full",
-          "author": null,
-          "description": "There’s an election next week, which means that you and I are currently being bombarded, ceaselessly, with unwanted voices. Here’s one such voice that, alas, we cannot vote out of office come Tuesday:\n\nThat’s ESPN commentator and one-man pandemic Pat McAfee. If you’re unfamiliar with McAfee’s work, I envy you. No seriously, if I could trade bodies with you right now, I’d do it in a heartbeat. I don’t even care if you’re 85 and dying of gonorrhea, I’d still do it. That’s just how much I can’t stand Pat McAfee.\n\n\nAdvertisement\nArticle continues below this ad\n\n\nAnd I’m hardly alone. The clip you see up above is McAfee’s response to the harassment (NOTE: term used with ultimate generosity) he endured before co-hosting “College GameDay” for the four-letter live from the Salt Lake City campus of…",
-          "link": "https://www.sfgate.com/sports/article/pat-mcafee-gameday-22497391.php",
-          "publishedOn": "2027-01-02T13:01:42.213Z",
-          "wordCount": 177,
-          "title": "Everybody hates Pat McAfee",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php-full",
-          "author": null,
-          "description": "If you’re an American man of a certain age, the pedigree behind “The Further Mis-Adventures of Cliff Booth” (which opens theatrically this week before streaming on Netflix in late December) had you downing Big Kahuna Burgers in celebration before the trailer had even dropped. Here’s a movie directed by the legendary David Fincher, who was also behind the camera for “Fight Club,” one of the defining bro movies of my generation. Better yet, this movie was scripted by Quentin Tarantino, who wrote and directed every other defining bro movie of my generation: “Reservoir Dogs,” “Pulp Fiction,” the “Kill Bill” saga, and on and on. Tarantino rarely lets other directors shoot his credited scripts. One previous example, 1993’s “True Romance,” just happens to be one of my favorite movies of all time.…",
-          "link": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php",
-          "publishedOn": "2027-01-02T13:01:42.212Z",
-          "wordCount": 177,
-          "title": "Quentin Tarantino goes back to his bad old habits in his new sequel",
-          "imageUrl": null
-        },
-        {
           "id": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php-full",
           "author": null,
-          "description": "A few days ago, you were minding your own business, unconcerned about Jensen Huang or his penis. Perhaps you were still celebrating last week’s election results, and the mild improvement to civilization those results portended. When suddenly, out of nowhere, the name JENSEN HUANG was all over your internet, your nightly news, perhaps even your group text chains. Now you can’t stop hearing about this man, or about how he and his libido got trapped in a byzantine web of international intrigue that involves multitrillion-dollar companies, Silicon Valley, China, the president of the United States, and the growing scourge of artificial intelligence. Who is this Jensen Huang fella, and what exactly has he gotten America into?\n\nReader, fear not. I am a licensed journaltician, and I have a penis o…",
+          "description": "A few days ago, you were minding your own business, unconcerned about Jensen Huang or his penis. Perhaps you were still celebrating last week’s election results, and the mild improvement to civilization those results portended. When suddenly, out of nowhere, the name JENSEN HUANG was all over your internet, your nightly news, perhaps even your group text chains. Now you can’t stop hearing about this man, or about how he and his libido got trapped in a byzantine web of international intrigue that involves multitrillion-dollar companies, Silicon Valley, China, the president of the United States, and the growing scourge of artificial intelligence. Who is this Jensen Huang fella, and what exactly has he gotten America into?\nReader, fear not. I am a licensed journaltician, and I have a penis of…",
           "link": "https://www.sfgate.com/tech/article/jensen-huang-spy-scandal-22522145.php",
-          "publishedOn": "2027-01-02T13:01:42.211Z",
+          "publishedOn": "2027-01-02T19:13:33.018Z",
           "wordCount": 177,
           "title": "It turns out Jensen Huang is just as awful as the other tech overlords",
           "imageUrl": null
         },
         {
-          "id": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php-full",
-          "author": null,
-          "description": "Come with me to Amy Tan’s house for a brief moment, won’t you? We won’t be there long; just enough to time to sit down with the author of “The Joy Luck Club” and have a deeply enlightening chat that leaves you and me spiritually revived.\n\nIt’s not an arduous journey to Tan’s home. She lives just across the Golden Gate bridge in Sausalito, along a tight hillside road that feels a bit more LA than San Francisco. Tan and her husband Lou moved here after living in San Francisco proper for over 30 years. Here on a steep hillside overlooking the bay, the couple built a house that looks nothing like the custom-built McMansions the average celebrity is likely to erect in their own honor. The Tan home feels like a home, all warm woods, open-air architecture, and an array of elaborate bird feeders t…",
-          "link": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php",
-          "publishedOn": "2027-01-02T13:01:42.209Z",
-          "wordCount": 177,
-          "title": "A visit to author Amy Tan’s gorgeous Sausalito home",
-          "imageUrl": null
-        },
-        {
           "id": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php-full",
           "author": null,
-          "description": "I have made a tragic mistake in visiting House of Prime Rib’s kitchen two days before I get to actually eat at House of Prime Rib. I’m here early to meet co-owner Michael Betz, who, together with his brother Steven, took over the Nob Hill mainstay after their father, city legend Josef Betz, died in the fall of 2025. I’m also here to tour the kitchen and get a good, long look at all of the beef on display. This second part is the tactical error. I can talk about prime rib without working myself into an epicurean frenzy. But I cannot look at prime rib and maintain any sense of self-discipline. I cannot walk into the back of this restaurant, watch an HOPR chef unearth three palatial-sized rib roasts from a block of curing salt, and not want to pounce on that meat like I’m a starving puma.\n\nAl…",
+          "description": "I have made a tragic mistake in visiting House of Prime Rib’s kitchen two days before I get to actually eat at House of Prime Rib. I’m here early to meet co-owner Michael Betz, who, together with his brother Steven, took over the Nob Hill mainstay after their father, city legend Josef Betz, died in the fall of 2025. I’m also here to tour the kitchen and get a good, long look at all of the beef on display. This second part is the tactical error. I can talk about prime rib without working myself into an epicurean frenzy. But I cannot look at prime rib and maintain any sense of self-discipline. I cannot walk into the back of this restaurant, watch an HOPR chef unearth three palatial-sized rib roasts from a block of curing salt, and not want to pounce on that meat like I’m a starving puma.\nAla…",
           "link": "https://www.sfgate.com/food/article/house-of-prime-rib-review-22569586.php",
-          "publishedOn": "2027-01-02T13:01:42.206Z",
+          "publishedOn": "2027-01-02T19:13:33.013Z",
           "wordCount": 177,
           "title": "My brief, blinding love affair with House of Prime Rib",
           "imageUrl": null
@@ -835,11 +825,51 @@
         {
           "id": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php-full",
           "author": null,
-          "description": "The NFL’s Coach of the Year is an inherently stupid award. Unless you’re 1989 George Seifert, a great head coaching job is one that’s performed over the span of many years. Isolating the honor to a single season often ends up rewarding men who, often owing to good fortune, coax a winning season out of a formerly losing team. Matt Nagy, who sucked, has won Coach of the Year. Brian Daboll, who also sucks, has won Coach of the Year. Kevin Stefanski, who sucks but is handsome, has also won Coach of the Year. Twice. Meanwhile, 49ers head coach Kyle Shanahan, who is far superior to the three men I just listed, has never won it.\n\nThat will change this winter, because Shanny will finally get his due. He may not win the Super Bowl — that’s an honor that has also eluded him thus far — but go ahead a…",
+          "description": "The NFL’s Coach of the Year is an inherently stupid award. Unless you’re 1989 George Seifert, a great head coaching job is one that’s performed over the span of many years. Isolating the honor to a single season often ends up rewarding men who, often owing to good fortune, coax a winning season out of a formerly losing team. Matt Nagy, who sucked, has won Coach of the Year. Brian Daboll, who also sucks, has won Coach of the Year. Kevin Stefanski, who sucks but is handsome, has also won Coach of the Year. Twice. Meanwhile, 49ers head coach Kyle Shanahan, who is far superior to the three men I just listed, has never won it.\nThat will change this winter, because Shanny will finally get his due. He may not win the Super Bowl — that’s an honor that has also eluded him thus far — but go ahead an…",
           "link": "https://www.sfgate.com/49ers/article/kyle-shanahan-best-coach-22561312.php",
-          "publishedOn": "2027-01-02T13:01:42.203Z",
+          "publishedOn": "2027-01-02T19:13:33.012Z",
           "wordCount": 177,
           "title": "Kyle Shanahan is insane, unlikable and the best coach in the NFL",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php-full",
+          "author": null,
+          "description": "If you’re an American man of a certain age, the pedigree behind “The Further Mis-Adventures of Cliff Booth” (which opens theatrically this week before streaming on Netflix in late December) had you downing Big Kahuna Burgers in celebration before the trailer had even dropped. Here’s a movie directed by the legendary David Fincher, who was also behind the camera for “Fight Club,” one of the defining bro movies of my generation. Better yet, this movie was scripted by Quentin Tarantino, who wrote and directed every other defining bro movie of my generation: “Reservoir Dogs,” “Pulp Fiction,” the “Kill Bill” saga, and on and on. Tarantino rarely lets other directors shoot his credited scripts. One previous example, 1993’s “True Romance,” just happens to be one of my favorite movies of all time.…",
+          "link": "https://www.sfgate.com/sf-culture/article/further-misadventures-cliff-booth-review-22548253.php",
+          "publishedOn": "2027-01-02T19:13:33.008Z",
+          "wordCount": 177,
+          "title": "Quentin Tarantino goes back to his bad old habits in his new sequel",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php-full",
+          "author": null,
+          "description": "Joy. Joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy joy.\nCan you feel the joy, dear reader? I can. Tuesday night, voters nationwide handed the Democratic Party decisive power in both chambers of Congress. Democrats won in California, as they always do. But they also won in Michigan, and Georgia, and Wisconsin, and Texas. They might even win in Mississippi once all of the ballots are tallied. Mississippi! I didn’t even know they HAD voting in Mississippi! Holy crap! I wanna kiss all of you on the mouth, I’m so happy!\nNow, what happened Tuesday night doesn’t auto…",
+          "link": "https://www.sfgate.com/politics/article/democrats-midterm-sweep-column-22512069.php",
+          "publishedOn": "2027-01-02T19:13:33.008Z",
+          "wordCount": 177,
+          "title": "I've got some demands for our new woke overlords",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php-full",
+          "author": null,
+          "description": "Come with me to Amy Tan’s house for a brief moment, won’t you? We won’t be there long; just enough to time to sit down with the author of “The Joy Luck Club” and have a deeply enlightening chat that leaves you and me spiritually revived.\nIt’s not an arduous journey to Tan’s home. She lives just across the Golden Gate bridge in Sausalito, along a tight hillside road that feels a bit more LA than San Francisco. Tan and her husband Lou moved here after living in San Francisco proper for over 30 years. Here on a steep hillside overlooking the bay, the couple built a house that looks nothing like the custom-built McMansions the average celebrity is likely to erect in their own honor. The Tan home feels like a home, all warm woods, open-air architecture, and an array of elaborate bird feeders to…",
+          "link": "https://www.sfgate.com/sf-culture/article/amy-tan-interview-22538100.php",
+          "publishedOn": "2027-01-02T19:13:33.005Z",
+          "wordCount": 177,
+          "title": "A visit to author Amy Tan’s gorgeous Sausalito home",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.sfgate.com/sf-culture/article/dune-doomsday-movie-review-22569595.php-full",
+          "author": null,
+          "description": "Three years ago, Americans were treated to the cinematic phenomenon that was Barbenheimer: two blockbuster studio films released on the same day. Both “Barbie” and “Oppenheimer” would go on to earn hundreds of millions at the box office and amass widespread critical acclaim, with Christopher Nolan’s nuclear bomb epic snagging a Best Picture Oscar a few months later. It turned out that pitting those two movies against one another benefited all parties involved. And so Hollywood, always eager to copy itself, asked, “What if, in 2026, we did another portmanteau?” And thus the arrival of Dunesday is upon us.\nWhat IS “Dunesday,” you ask, because I’m pretending you’ve been locked in a fruit cellar for years on end? It’s the concurrent release of two new huge franchise movies. The first, “Dune: P…",
+          "link": "https://www.sfgate.com/sf-culture/article/dune-doomsday-movie-review-22569595.php",
+          "publishedOn": "2027-01-02T19:13:32.996Z",
+          "wordCount": 177,
+          "title": "I saw 'Dune 3' and 'Doomsday.' One is a clear money grab.",
           "imageUrl": null
         },
         {
@@ -847,19 +877,9 @@
           "author": null,
           "description": "Friday is New Year’s Day, which means that you and I get to usher in 2027 by lying around in our Underoos and watching a tripleheader of overstaged bowl games. The crown jewel of the Jan. 1 slate is, as always, the Rose Bowl, which this time around showcases the storied cross-country rivalry of … Texas vs. Wake Forest. Kicking off at … 5 p.m. Pacific time, depriving viewers at home of an extended look at Pasadena’s glorious late afternoon sunshine. And the winner of this game will be crowned … roadkill for the top-ranked Georgia Bulldogs, who face BYU in an equally vestigial Peach Bowl that same day. Oh, and Friday morning’s Tournament of Roses Parade has already been postponed at least a day because the morning’s weather forecast calls for the wrath of God to come down all across SoCal. I…",
           "link": "https://www.sfgate.com/collegesports/article/time-to-kill-rose-bowl-22604686.php",
-          "publishedOn": "2027-01-02T13:01:42.197Z",
+          "publishedOn": "2027-01-02T19:13:32.987Z",
           "wordCount": 177,
           "title": "It's time to kill the Rose Bowl",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.sfgate.com/sf-culture/article/dune-doomsday-movie-review-22569595.php-full",
-          "author": null,
-          "description": "Three years ago, Americans were treated to the cinematic phenomenon that was Barbenheimer: two blockbuster studio films released on the same day. Both “Barbie” and “Oppenheimer” would go on to earn hundreds of millions at the box office and amass widespread critical acclaim, with Christopher Nolan’s nuclear bomb epic snagging a Best Picture Oscar a few months later. It turned out that pitting those two movies against one another benefited all parties involved. And so Hollywood, always eager to copy itself, asked, “What if, in 2026, we did another portmanteau?” And thus the arrival of Dunesday is upon us.\n\nWhat IS “Dunesday,” you ask, because I’m pretending you’ve been locked in a fruit cellar for years on end? It’s the concurrent release of two new huge franchise movies. The first, “Dune: …",
-          "link": "https://www.sfgate.com/sf-culture/article/dune-doomsday-movie-review-22569595.php",
-          "publishedOn": "2027-01-02T13:01:42.193Z",
-          "wordCount": 177,
-          "title": "I saw 'Dune 3' and 'Doomsday.' One is a clear money grab.",
           "imageUrl": null
         }
       ]
@@ -875,7 +895,7 @@
           "description": "The incredible shrinking secretary of state has further soiled his reputation in the wake of the Cuba bombing.",
           "link": "https://www.esquire.com/news-politics/politics/a74812641/marco-rubio-cuba-bombing/",
           "publishedOn": "2026-12-29T20:45:57.000Z",
-          "wordCount": 19917,
+          "wordCount": 19931,
           "title": "Remember When Marco Rubio Was a Respectable Politician? Well, Those Days Are Far Behind Us.",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/ba202b62-364e-4af7-8ce4-e15272d6f488.jpeg?crop=1xw:0.75xh;center,top&resize=1200:*"
         },
@@ -885,7 +905,7 @@
           "description": "The whole Cuba situation is reminding me too much of aughts-era Republican policies.",
           "link": "https://www.esquire.com/news-politics/politics/a74812450/trump-cuba-iraq-bush-administration/",
           "publishedOn": "2026-12-29T20:02:05.000Z",
-          "wordCount": 21430,
+          "wordCount": 20051,
           "title": "Trump Must Have Learned Something About Pointless Wars from the George W. Bush Administration",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/9a501018-2d17-408a-a1eb-9bbb2e73fc3b.jpeg?crop=0.678xw:0.509xh;0.27xw,0xh&resize=1200:*"
         },
@@ -895,7 +915,7 @@
           "description": "Our president wants to get his grubby hands on the island nation’s key resource.",
           "link": "https://www.esquire.com/news-politics/politics/a74804005/cuba-cobalt-trump-bombing/",
           "publishedOn": "2026-12-28T16:29:48.000Z",
-          "wordCount": 20450,
+          "wordCount": 20447,
           "title": "Trump’s Reason for Bombing Cuba Is So Disgustingly Obvious: Money, Money, Money",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/615863b9-e4bf-4701-b520-fe431058c7db.jpeg?crop=1xw:0.75xh;center,top&resize=1200:*"
         },
@@ -905,7 +925,7 @@
           "description": "I hope you enjoy that coal in your stocking, Mr. President.",
           "link": "https://www.esquire.com/news-politics/politics/a74784663/trump-red-cross-building-sale-failure/",
           "publishedOn": "2026-12-25T11:00:00.000Z",
-          "wordCount": 22551,
+          "wordCount": 22548,
           "title": "Trump’s Attempt to Stake His Claim on a Historic Washington, D.C., Building Is Failing! It’s a Christmas Miracle!",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/18467da7-49fb-45e5-afb3-2adb67569232.jpeg?crop=1xw:0.75xh;center,top&resize=1200:*"
         },
@@ -915,7 +935,7 @@
           "description": "A story of hope, history, tradition, gratitude, and charity—all of which we could stand to remind ourselves of this year.",
           "link": "https://www.esquire.com/news-politics/politics/a74782544/christmas-tree-boston-halifax-history-tradition-hope/",
           "publishedOn": "2026-12-24T11:00:00.000Z",
-          "wordCount": 20996,
+          "wordCount": 20993,
           "title": "What One Special Christmas Tree in Boston Can Teach Us About the Spirit of the Holiday",
           "imageUrl": "https://hips.hearstapps.com/hmg-prod/images/27bc97e5-6fe8-4e1e-abf3-95ab888be349.jpeg?crop=1xw:0.751xh;0xw,0xh&resize=1200:*"
         }
